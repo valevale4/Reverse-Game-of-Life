@@ -1,0 +1,419 @@
+{
+  "seed": 12026,
+  "source_probabilities": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9
+  ],
+  "original": 8099,
+  "total": 32396,
+  "rule": "Keep A, add unique targets from equal draws per source probability. Match 10 target-density bins, reallocate shortages to nearest available bin. Exclude held-out targets of both boundaries.",
+  "groups": [
+    {
+      "n": 5,
+      "condition": "torus",
+      "draws_per_probability": 80000,
+      "available_new": [
+        136,
+        8524,
+        67048,
+        64366,
+        77267,
+        22884,
+        7317,
+        408,
+        20,
+        0
+      ],
+      "desired": [
+        504,
+        4252,
+        9432,
+        6888,
+        8104,
+        2376,
+        796,
+        44,
+        0,
+        0
+      ],
+      "actual": [
+        262,
+        4494,
+        9432,
+        6888,
+        8104,
+        2376,
+        796,
+        44,
+        0,
+        0
+      ],
+      "shifted": 242,
+      "mean_density_before": 0.32662303988146685,
+      "mean_density_after": 0.3298592418817138,
+      "original_sha256": "96cc7f37aa08e01cb95e160b06592bc7c162629e5745f97fb1813a12b6e85b8b",
+      "hashes": {
+        "train": "e94f8fd81f41ff754416515dc15ed4e474a0e08145449ea31a3fd89c8083ae34",
+        "validation": "79973b9681034ffef6d5dea4774ebde8b8e4d912b03c8838ef78615e2c0fbba6",
+        "test": "02be23b0fce4f7078c9ee31dab9ee6e9d102f863809e78c71a528fd8f24ae248"
+      }
+    },
+    {
+      "n": 5,
+      "condition": "fixed_live",
+      "draws_per_probability": 80000,
+      "available_new": [
+        10,
+        2596,
+        19201,
+        7386,
+        1148,
+        9,
+        1,
+        0,
+        0,
+        0
+      ],
+      "desired": [
+        708,
+        7808,
+        19072,
+        4212,
+        596,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actual": [
+        187,
+        4548,
+        22853,
+        4212,
+        596,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shifted": 3781,
+      "mean_density_before": 0.2266106926781084,
+      "mean_density_after": 0.2427657735522904,
+      "original_sha256": "791d0f25b677e3c71e3600b2d371feb9c4983bdfc41bd6264482c80cf6b3bfe1",
+      "hashes": {
+        "train": "9f13be911a336e48817c65d269db7746870f41fcf3f2e73596d8529e087f7263",
+        "validation": "5d67bd33b0dafded4d7c5fc0c796db7042628d4281fcb55e254dee21bd7801ae",
+        "test": "bba70cd95c06661237523c026dfface4ec87b1e7067803c43cd24403a09ec22c"
+      }
+    },
+    {
+      "n": 10,
+      "condition": "torus",
+      "draws_per_probability": 10000,
+      "available_new": [
+        15442,
+        13783,
+        14664,
+        15487,
+        5608,
+        345,
+        3,
+        0,
+        0,
+        0
+      ],
+      "desired": [
+        8180,
+        6668,
+        7128,
+        7532,
+        2700,
+        188,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actual": [
+        8180,
+        6668,
+        7128,
+        7532,
+        2700,
+        188,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shifted": 0,
+      "mean_density_before": 0.2151833559698728,
+      "mean_density_after": 0.21576768736881097,
+      "original_sha256": "a4a782df22643765fe5eeb9b31905d1785c646b71cb7ec21035c2492c748621c",
+      "hashes": {
+        "train": "0d1a781cae58bc91590101e7d1198c52c2d4df789f7c1eeede70ea9fc8e4df47",
+        "validation": "4d5cde79a31b980a6522f72a18347c6d7b3079365aaaa90d0c3fe3dce2bb2505",
+        "test": "90a1bff6e1fdce8f7b4ad18e09fe573a89bd7b7f5bb2dc8d23caceb4b31c6110"
+      }
+    },
+    {
+      "n": 10,
+      "condition": "fixed_live",
+      "draws_per_probability": 10000,
+      "available_new": [
+        11733,
+        17238,
+        29427,
+        7838,
+        166,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "desired": [
+        6084,
+        8360,
+        14100,
+        3780,
+        72,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actual": [
+        6084,
+        8360,
+        14100,
+        3780,
+        72,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shifted": 0,
+      "mean_density_before": 0.19385726632917644,
+      "mean_density_after": 0.19382084207926906,
+      "original_sha256": "909128b34ca811c59f73c72f0c2f7c4bdf17cfdc584063a84653571d27ab66d1",
+      "hashes": {
+        "train": "59bb3d67aa02c9bac6cd945948815b38571a55a896fee77a2fe3c038e2f5bb62",
+        "validation": "072cc4c7b023307b7dc20613431594c9b4cface2d35bde2d36d5633f86c2ddd5",
+        "test": "2f294003a7d33194db3626f2730866ed735b66bdcecb01af23ba942340920c8a"
+      }
+    },
+    {
+      "n": 15,
+      "condition": "torus",
+      "draws_per_probability": 10000,
+      "available_new": [
+        24924,
+        13431,
+        15294,
+        17419,
+        3442,
+        11,
+        0,
+        0,
+        0,
+        0
+      ],
+      "desired": [
+        10996,
+        5832,
+        6556,
+        7532,
+        1476,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actual": [
+        10996,
+        5832,
+        6556,
+        7532,
+        1476,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shifted": 0,
+      "mean_density_before": 0.1921598002496879,
+      "mean_density_after": 0.19264449657708085,
+      "original_sha256": "671a7190b3f5133b8e1f22f8da5f46a4aa83966ad8b49f3313ce06602af1e4dd",
+      "hashes": {
+        "train": "bb57d6161e86bc6baba15135dae9c6b3baa1dcc615f68a4496f553b1f6aeafa1",
+        "validation": "2b9a368c78ca006fdd8e4c2cc37f5364c568f81697565ff30b609a5b6178949d",
+        "test": "89c5865264a58d49fc2987e7c381826265ba7b7abe79bedf737f3e29f19dc0ba"
+      }
+    },
+    {
+      "n": 15,
+      "condition": "fixed_live",
+      "draws_per_probability": 10000,
+      "available_new": [
+        17354,
+        20308,
+        26599,
+        9397,
+        62,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "desired": [
+        7812,
+        8852,
+        11616,
+        4088,
+        28,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actual": [
+        7812,
+        8852,
+        11616,
+        4088,
+        28,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shifted": 0,
+      "mean_density_before": 0.18320890096170994,
+      "mean_density_after": 0.1837416141910524,
+      "original_sha256": "3edce51eb9126f391f6bb40241510a3bcc36f441c3f7e861ff19ac19815f74a0",
+      "hashes": {
+        "train": "7dd08eb218ea0bf109cd99cec2974d6ab2aed3d6e63960c983fc8c19528543fd",
+        "validation": "511a23bb3b628e81c9dd27aba7f95fddc4fb31354a87d28d8d0a2ed0ad076c83",
+        "test": "99ab39054332386f8b2a8ca5c6d23062302f563d072c745a93a58ae488e9a983"
+      }
+    },
+    {
+      "n": 20,
+      "condition": "torus",
+      "draws_per_probability": 10000,
+      "available_new": [
+        28517,
+        13733,
+        14835,
+        19377,
+        1867,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "desired": [
+        11908,
+        5740,
+        6008,
+        7948,
+        792,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actual": [
+        11908,
+        5740,
+        6008,
+        7948,
+        792,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shifted": 0,
+      "mean_density_before": 0.18299419681442153,
+      "mean_density_after": 0.18348445795777257,
+      "original_sha256": "bed2b4f75d54d15ca0e074cbb73bf8d2996545dece49aa903703bc3799fa7dce",
+      "hashes": {
+        "train": "957597d3e93b8d3d7614eefdb723eec8a099edc5659ef6c4ec287041860915c2",
+        "validation": "c63ed3ccf117d72692d09eff2c6b26ea0034640c775e1c2c3ed38e7bfaf12615",
+        "test": "ae91336c648fa48bc1922a661635d5fb71cdd7138ef0d9d504aa01c93942bee6"
+      }
+    },
+    {
+      "n": 20,
+      "condition": "fixed_live",
+      "draws_per_probability": 10000,
+      "available_new": [
+        19612,
+        21786,
+        23301,
+        12683,
+        23,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "desired": [
+        8356,
+        9104,
+        9652,
+        5272,
+        12,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actual": [
+        8356,
+        9104,
+        9652,
+        5272,
+        12,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shifted": 0,
+      "mean_density_before": 0.17769076429188788,
+      "mean_density_after": 0.17791733547351524,
+      "original_sha256": "fb36c32acaf1ae536ff6861746588cd37a8a51b29ea0db498e6909d4fb60c2aa",
+      "hashes": {
+        "train": "915b08bf4a844f9a4d757337af635ff75012af44faabfe5bcab8590356f6db77",
+        "validation": "1690aed50400a8c5b2ff3a2a636363833093dc6e16c2612c5ee30b23cc0e581e",
+        "test": "063dd735d537911a6642bf01bf1aea6de9d1ed7d296c01739d9debdd3fb73377"
+      }
+    }
+  ]
+}

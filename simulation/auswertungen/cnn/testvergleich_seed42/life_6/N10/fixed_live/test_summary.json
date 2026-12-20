@@ -1,0 +1,94 @@
+{
+  "cnn": {
+    "n": 3367,
+    "valid_boards": 596,
+    "validity": 0.177012177012177,
+    "mean_wrong_target_cells": 5.498663498663499,
+    "target_cell_accuracy": 0.945013365013365,
+    "predecessor_label_cell_accuracy": 0.6709058509058509
+  },
+  "repeat_target_baseline": {
+    "n": 3367,
+    "valid_boards": 0,
+    "validity": 0.0,
+    "mean_wrong_target_cells": 30.49005049005049,
+    "target_cell_accuracy": 0.6950994950994951,
+    "predecessor_label_cell_accuracy": 0.588045738045738
+  },
+  "zero_predecessor_baseline": {
+    "n": 3367,
+    "valid_boards": 1,
+    "validity": 0.000297000297000297,
+    "mean_wrong_target_cells": 39.60528660528661,
+    "target_cell_accuracy": 0.6039471339471338,
+    "predecessor_label_cell_accuracy": 0.6144639144639145
+  },
+  "density_groups": [
+    {
+      "lower": 0.0,
+      "upper": 0.1,
+      "n": 632,
+      "validity": 0.7927215189873418
+    },
+    {
+      "lower": 0.1,
+      "upper": 0.2,
+      "n": 869,
+      "validity": 0.10126582278481013
+    },
+    {
+      "lower": 0.2,
+      "upper": 0.3,
+      "n": 1466,
+      "validity": 0.0034106412005457027
+    },
+    {
+      "lower": 0.3,
+      "upper": 0.4,
+      "n": 393,
+      "validity": 0.005089058524173028
+    },
+    {
+      "lower": 0.4,
+      "upper": 0.5,
+      "n": 7,
+      "validity": 0.0
+    },
+    {
+      "lower": 0.5,
+      "upper": 0.6,
+      "n": 0,
+      "validity": null
+    },
+    {
+      "lower": 0.6,
+      "upper": 0.7,
+      "n": 0,
+      "validity": null
+    },
+    {
+      "lower": 0.7,
+      "upper": 0.8,
+      "n": 0,
+      "validity": null
+    },
+    {
+      "lower": 0.8,
+      "upper": 0.9,
+      "n": 0,
+      "validity": null
+    },
+    {
+      "lower": 0.9,
+      "upper": 1.0,
+      "n": 0,
+      "validity": null
+    }
+  ],
+  "checkpoint_epoch": 100,
+  "checkpoint_sha256": "6cf221ff7e2412e4711189b11b4a96a86ad6dc9aaf4f70ce850370fd2b5dfb3e",
+  "evaluation_device": "cpu",
+  "evaluation_threads": 4,
+  "torch_version": "2.15.0+cpu",
+  "median_inference_and_check_seconds": 0.00030399998649954796
+}

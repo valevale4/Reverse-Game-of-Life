@@ -1,0 +1,492 @@
+{
+  "groups": [
+    {
+      "n": 5,
+      "condition": "torus",
+      "variant": "cnn",
+      "boards": 2004,
+      "valid": 727,
+      "validity": 0.3627744510978044,
+      "target_cell_accuracy": 0.9398403193612774,
+      "mean_seconds": 0.000648103792250213
+    },
+    {
+      "n": 5,
+      "condition": "torus",
+      "variant": "greedy",
+      "boards": 2004,
+      "valid": 835,
+      "validity": 0.4166666666666667,
+      "target_cell_accuracy": 0.957624750499002,
+      "mean_seconds": 0.00084789356284552
+    },
+    {
+      "n": 5,
+      "condition": "torus",
+      "variant": "local",
+      "boards": 2004,
+      "valid": 861,
+      "validity": 0.4296407185628742,
+      "target_cell_accuracy": 0.9581437125748503,
+      "mean_seconds": 0.001436030189493639
+    },
+    {
+      "n": 5,
+      "condition": "torus",
+      "variant": "sat",
+      "boards": 2004,
+      "valid": 2004,
+      "validity": 1.0,
+      "target_cell_accuracy": null,
+      "mean_seconds": 0.028705343712588188
+    },
+    {
+      "n": 5,
+      "condition": "fixed_live",
+      "variant": "cnn",
+      "boards": 1012,
+      "valid": 721,
+      "validity": 0.7124505928853755,
+      "target_cell_accuracy": 0.9854150197628458,
+      "mean_seconds": 0.0006119787549862745
+    },
+    {
+      "n": 5,
+      "condition": "fixed_live",
+      "variant": "greedy",
+      "boards": 1012,
+      "valid": 837,
+      "validity": 0.8270750988142292,
+      "target_cell_accuracy": 0.9925296442687747,
+      "mean_seconds": 0.0007369116602592969
+    },
+    {
+      "n": 5,
+      "condition": "fixed_live",
+      "variant": "local",
+      "boards": 1012,
+      "valid": 862,
+      "validity": 0.8517786561264822,
+      "target_cell_accuracy": 0.9935177865612648,
+      "mean_seconds": 0.001078159486209001
+    },
+    {
+      "n": 5,
+      "condition": "fixed_live",
+      "variant": "sat",
+      "boards": 1012,
+      "valid": 1012,
+      "validity": 1.0,
+      "target_cell_accuracy": null,
+      "mean_seconds": 0.010006228458122976
+    },
+    {
+      "n": 10,
+      "condition": "torus",
+      "variant": "cnn",
+      "boards": 3333,
+      "valid": 1177,
+      "validity": 0.35313531353135313,
+      "target_cell_accuracy": 0.9592199219921992,
+      "mean_seconds": 0.0007677846084225701
+    },
+    {
+      "n": 10,
+      "condition": "torus",
+      "variant": "greedy",
+      "boards": 3333,
+      "valid": 1378,
+      "validity": 0.41344134413441347,
+      "target_cell_accuracy": 0.9712961296129613,
+      "mean_seconds": 0.001003287068548331
+    },
+    {
+      "n": 10,
+      "condition": "torus",
+      "variant": "local",
+      "boards": 3333,
+      "valid": 1849,
+      "validity": 0.5547554755475548,
+      "target_cell_accuracy": 0.9732463246324633,
+      "mean_seconds": 0.007559879387841967
+    },
+    {
+      "n": 10,
+      "condition": "torus",
+      "variant": "sat",
+      "boards": 3333,
+      "valid": 3333,
+      "validity": 1.0,
+      "target_cell_accuracy": null,
+      "mean_seconds": 0.1968476930396986
+    },
+    {
+      "n": 10,
+      "condition": "fixed_live",
+      "variant": "cnn",
+      "boards": 3367,
+      "valid": 1250,
+      "validity": 0.37125037125037125,
+      "target_cell_accuracy": 0.9769408969408969,
+      "mean_seconds": 0.0007024049005392477
+    },
+    {
+      "n": 10,
+      "condition": "fixed_live",
+      "variant": "greedy",
+      "boards": 3367,
+      "valid": 1633,
+      "validity": 0.485001485001485,
+      "target_cell_accuracy": 0.987986337986338,
+      "mean_seconds": 0.000943022750303425
+    },
+    {
+      "n": 10,
+      "condition": "fixed_live",
+      "variant": "local",
+      "boards": 3367,
+      "valid": 2532,
+      "validity": 0.752004752004752,
+      "target_cell_accuracy": 0.9919453519453519,
+      "mean_seconds": 0.009185648381157607
+    },
+    {
+      "n": 10,
+      "condition": "fixed_live",
+      "variant": "sat",
+      "boards": 3367,
+      "valid": 3367,
+      "validity": 1.0,
+      "target_cell_accuracy": null,
+      "mean_seconds": 0.05384518167548102
+    },
+    {
+      "n": 15,
+      "condition": "torus",
+      "variant": "cnn",
+      "boards": 3756,
+      "valid": 1311,
+      "validity": 0.3490415335463259,
+      "target_cell_accuracy": 0.9686309312507395,
+      "mean_seconds": 0.0009952139509543012
+    },
+    {
+      "n": 15,
+      "condition": "torus",
+      "variant": "greedy",
+      "boards": 3756,
+      "valid": 1509,
+      "validity": 0.40175718849840253,
+      "target_cell_accuracy": 0.9766228848656964,
+      "mean_seconds": 0.001298083679400355
+    },
+    {
+      "n": 15,
+      "condition": "torus",
+      "variant": "local",
+      "boards": 3756,
+      "valid": 2140,
+      "validity": 0.56975505857295,
+      "target_cell_accuracy": 0.9784037392024613,
+      "mean_seconds": 0.018933549174630644
+    },
+    {
+      "n": 15,
+      "condition": "torus",
+      "variant": "sat",
+      "boards": 3756,
+      "valid": 3755,
+      "validity": 0.9997337593184239,
+      "target_cell_accuracy": null,
+      "mean_seconds": 1.2391511137115747
+    },
+    {
+      "n": 15,
+      "condition": "fixed_live",
+      "variant": "cnn",
+      "boards": 3710,
+      "valid": 936,
+      "validity": 0.2522911051212938,
+      "target_cell_accuracy": 0.9728840970350404,
+      "mean_seconds": 0.0008779121294196863
+    },
+    {
+      "n": 15,
+      "condition": "fixed_live",
+      "variant": "greedy",
+      "boards": 3710,
+      "valid": 1110,
+      "validity": 0.2991913746630728,
+      "target_cell_accuracy": 0.9820377358490566,
+      "mean_seconds": 0.0011908173044954272
+    },
+    {
+      "n": 15,
+      "condition": "fixed_live",
+      "variant": "local",
+      "boards": 3710,
+      "valid": 1932,
+      "validity": 0.5207547169811321,
+      "target_cell_accuracy": 0.9846588799041629,
+      "mean_seconds": 0.026518412371996175
+    },
+    {
+      "n": 15,
+      "condition": "fixed_live",
+      "variant": "sat",
+      "boards": 3710,
+      "valid": 3710,
+      "validity": 1.0,
+      "target_cell_accuracy": null,
+      "mean_seconds": 0.1613531935042068
+    },
+    {
+      "n": 20,
+      "condition": "torus",
+      "variant": "cnn",
+      "boards": 3941,
+      "valid": 1310,
+      "validity": 0.3324029434153768,
+      "target_cell_accuracy": 0.9712484141080944,
+      "mean_seconds": 0.0013400019790633813
+    },
+    {
+      "n": 20,
+      "condition": "torus",
+      "variant": "greedy",
+      "boards": 3941,
+      "valid": 1472,
+      "validity": 0.37350926160872877,
+      "target_cell_accuracy": 0.9785111646790154,
+      "mean_seconds": 0.0017860590710890565
+    },
+    {
+      "n": 20,
+      "condition": "torus",
+      "variant": "local",
+      "boards": 3941,
+      "valid": 2306,
+      "validity": 0.5851306774930221,
+      "target_cell_accuracy": 0.9803362090839889,
+      "mean_seconds": 0.04034406280117016
+    },
+    {
+      "n": 20,
+      "condition": "torus",
+      "variant": "sat",
+      "boards": 3941,
+      "valid": 3875,
+      "validity": 0.9832529814767825,
+      "target_cell_accuracy": null,
+      "mean_seconds": 3.8935129914237847
+    },
+    {
+      "n": 20,
+      "condition": "fixed_live",
+      "variant": "cnn",
+      "boards": 3897,
+      "valid": 968,
+      "validity": 0.24839620220682576,
+      "target_cell_accuracy": 0.9742584039004363,
+      "mean_seconds": 0.001246670438844829
+    },
+    {
+      "n": 20,
+      "condition": "fixed_live",
+      "variant": "greedy",
+      "boards": 3897,
+      "valid": 1137,
+      "validity": 0.29176289453425713,
+      "target_cell_accuracy": 0.9821330510649218,
+      "mean_seconds": 0.0017129069537610904
+    },
+    {
+      "n": 20,
+      "condition": "fixed_live",
+      "variant": "local",
+      "boards": 3897,
+      "valid": 1963,
+      "validity": 0.5037208108801642,
+      "target_cell_accuracy": 0.9841275340005132,
+      "mean_seconds": 0.05127429874263067
+    },
+    {
+      "n": 20,
+      "condition": "fixed_live",
+      "variant": "sat",
+      "boards": 3897,
+      "valid": 3896,
+      "validity": 0.9997433923530922,
+      "target_cell_accuracy": null,
+      "mean_seconds": 0.4308193879908536
+    }
+  ],
+  "all": {
+    "(0, 0)": [
+      8400,
+      33.573,
+      97.1345,
+      0.9583,
+      0.8944
+    ],
+    "(0, 1)": [
+      9911,
+      39.612,
+      97.9786,
+      1.2778,
+      1.1967
+    ],
+    "(0, 2)": [
+      14445,
+      57.734,
+      98.1892,
+      23.5173,
+      5.2381
+    ],
+    "(0, 3)": [
+      24952,
+      99.728,
+      null,
+      926.5049,
+      176.4412
+    ],
+    "(5, 0)": [
+      1448,
+      48.011,
+      95.5133,
+      0.636,
+      0.6549
+    ],
+    "(5, 1)": [
+      1672,
+      55.438,
+      96.9337,
+      0.8107,
+      0.7968
+    ],
+    "(5, 2)": [
+      1723,
+      57.129,
+      97.0013,
+      1.3159,
+      0.9296
+    ],
+    "(5, 3)": [
+      3016,
+      100.0,
+      null,
+      22.431,
+      22.7793
+    ],
+    "(10, 0)": [
+      2427,
+      36.224,
+      96.8125,
+      0.7349,
+      0.7237
+    ],
+    "(10, 1)": [
+      3011,
+      44.94,
+      97.9684,
+      0.973,
+      0.9427
+    ],
+    "(10, 2)": [
+      4381,
+      65.388,
+      98.2643,
+      8.3769,
+      1.4048
+    ],
+    "(10, 3)": [
+      6700,
+      100.0,
+      null,
+      124.9836,
+      66.0515
+    ],
+    "(15, 0)": [
+      2247,
+      30.096,
+      97.0744,
+      0.9369,
+      0.9194
+    ],
+    "(15, 1)": [
+      2619,
+      35.079,
+      97.9314,
+      1.2448,
+      1.2134
+    ],
+    "(15, 2)": [
+      4072,
+      54.541,
+      98.1512,
+      22.7026,
+      16.4969
+    ],
+    "(15, 3)": [
+      7465,
+      99.987,
+      null,
+      703.5725,
+      178.5668
+    ],
+    "(20, 0)": [
+      2278,
+      29.064,
+      97.2745,
+      1.2936,
+      1.2996
+    ],
+    "(20, 1)": [
+      2609,
+      33.287,
+      98.0312,
+      1.7497,
+      1.7036
+    ],
+    "(20, 2)": [
+      4269,
+      54.465,
+      98.2221,
+      45.7785,
+      34.163
+    ],
+    "(20, 3)": [
+      7771,
+      99.145,
+      null,
+      2171.8854,
+      379.5677
+    ]
+  },
+  "fehler": {
+    "0": [
+      8400,
+      8400,
+      8400,
+      8400
+    ],
+    "1": [
+      2325,
+      993,
+      1848,
+      2325
+    ],
+    "2": [
+      5165,
+      507,
+      3061,
+      5165
+    ],
+    "6": [
+      9130,
+      11,
+      1136,
+      9062
+    ]
+  }
+}

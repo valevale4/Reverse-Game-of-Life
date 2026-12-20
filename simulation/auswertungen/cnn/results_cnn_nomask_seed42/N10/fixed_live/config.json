@@ -1,0 +1,60 @@
+{
+  "mode": "train",
+  "input": [
+    "data_cnn_equal"
+  ],
+  "sizes": [
+    5,
+    10,
+    15,
+    20
+  ],
+  "conditions": [
+    "fixed_live"
+  ],
+  "output_dir": "auswertungen/cnn/results_cnn_nomask_seed42",
+  "seed": 42,
+  "epochs": 100,
+  "patience": 15,
+  "batch_size": 128,
+  "width": 32,
+  "depth": 12,
+  "use_mask": false,
+  "lr": 0.001,
+  "device": "cpu",
+  "threads": 4,
+  "live": false,
+  "objective": "rule",
+  "binary_weight": 0.01,
+  "density_plan": null,
+  "train_count": null,
+  "n": 10,
+  "condition": "fixed_live",
+  "original_train_count": 8099,
+  "maximum_target_density_exclusive": null,
+  "density_plan_sha256": null,
+  "input_folder": "simulation/data_cnn_equal/N10/fixed_live",
+  "torch_version": "2.15.0+cpu",
+  "numpy_version": "2.4.6",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "parameters": 102081,
+  "sources": {
+    "train": "909128b34ca811c59f73c72f0c2f7c4bdf17cfdc584063a84653571d27ab66d1",
+    "validation": "072cc4c7b023307b7dc20613431594c9b4cface2d35bde2d36d5633f86c2ddd5",
+    "test": "2f294003a7d33194db3626f2730866ed735b66bdcecb01af23ba942340920c8a"
+  },
+  "code_sha256": {
+    "run_cnn.py": "c420eb971885fcfa907cfb3e70c6dde2b7726d3c2b278651b69dc0ad02a02059",
+    "cnn.py": "eb5dc86ebc1716b30a03bc8d94740f962d6774ef88f36584ad89c443a2d3014d",
+    "core.py": "1c8789bd705e75d211e590f976abd1d39fa630f35096a9da3de87d7a9724c6c4",
+    "differentiable_life.py": "fe99376e384760abcaa1cdbf3963e3ade2deb0353bbccd27eb03b03d127f5921",
+    "cnn_monitor.py": "0fa800ce44cad06713aecd31e0b332b717041e03450804c6def30afa4efd1c68",
+    "experiment_data.py": "e0a430e8a66c00723f8bece9547d91d4b1f476d24334abdb41dcacb9cb6f696b"
+  },
+  "split_counts": {
+    "train": 8099,
+    "validation": 3372,
+    "test": 3367
+  }
+}

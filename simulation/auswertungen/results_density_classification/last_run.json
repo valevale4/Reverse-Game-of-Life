@@ -1,0 +1,8 @@
+{
+  "methods": [
+    "bruteforce",
+    "sat"
+  ],
+  "jobs": 3600,
+  "failures": []
+}

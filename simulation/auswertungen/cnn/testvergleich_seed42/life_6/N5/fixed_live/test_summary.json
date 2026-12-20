@@ -1,0 +1,94 @@
+{
+  "cnn": {
+    "n": 1012,
+    "valid_boards": 470,
+    "validity": 0.4644268774703557,
+    "mean_wrong_target_cells": 0.8142292490118577,
+    "target_cell_accuracy": 0.9674308300395257,
+    "predecessor_label_cell_accuracy": 0.7591699604743083
+  },
+  "repeat_target_baseline": {
+    "n": 1012,
+    "valid_boards": 0,
+    "validity": 0.0,
+    "mean_wrong_target_cells": 6.781620553359684,
+    "target_cell_accuracy": 0.7287351778656126,
+    "predecessor_label_cell_accuracy": 0.658102766798419
+  },
+  "zero_predecessor_baseline": {
+    "n": 1012,
+    "valid_boards": 0,
+    "validity": 0.0,
+    "mean_wrong_target_cells": 11.849802371541502,
+    "target_cell_accuracy": 0.52600790513834,
+    "predecessor_label_cell_accuracy": 0.7258498023715415
+  },
+  "density_groups": [
+    {
+      "lower": 0.0,
+      "upper": 0.1,
+      "n": 22,
+      "validity": 0.5454545454545454
+    },
+    {
+      "lower": 0.1,
+      "upper": 0.2,
+      "n": 244,
+      "validity": 0.5163934426229508
+    },
+    {
+      "lower": 0.2,
+      "upper": 0.3,
+      "n": 596,
+      "validity": 0.4563758389261745
+    },
+    {
+      "lower": 0.3,
+      "upper": 0.4,
+      "n": 131,
+      "validity": 0.3969465648854962
+    },
+    {
+      "lower": 0.4,
+      "upper": 0.5,
+      "n": 19,
+      "validity": 0.42105263157894735
+    },
+    {
+      "lower": 0.5,
+      "upper": 0.6,
+      "n": 0,
+      "validity": null
+    },
+    {
+      "lower": 0.6,
+      "upper": 0.7,
+      "n": 0,
+      "validity": null
+    },
+    {
+      "lower": 0.7,
+      "upper": 0.8,
+      "n": 0,
+      "validity": null
+    },
+    {
+      "lower": 0.8,
+      "upper": 0.9,
+      "n": 0,
+      "validity": null
+    },
+    {
+      "lower": 0.9,
+      "upper": 1.0,
+      "n": 0,
+      "validity": null
+    }
+  ],
+  "checkpoint_epoch": 56,
+  "checkpoint_sha256": "c322ac8e60d03a31387ab1d10c10ae9cd6818075afcd4c2da3bcb061b295f201",
+  "evaluation_device": "cpu",
+  "evaluation_threads": 4,
+  "torch_version": "2.15.0+cpu",
+  "median_inference_and_check_seconds": 0.0002622001338750124
+}

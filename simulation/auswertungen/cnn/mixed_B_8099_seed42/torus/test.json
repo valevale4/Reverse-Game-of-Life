@@ -1,0 +1,34 @@
+{
+  "5": {
+    "n": 2004,
+    "valid_boards": 519,
+    "validity": 0.25898203592814373,
+    "mean_wrong_target_cells": 2.0469061876247503,
+    "target_cell_accuracy": 0.91812375249501,
+    "predecessor_label_cell_accuracy": 0.5900798403193612
+  },
+  "10": {
+    "n": 3333,
+    "valid_boards": 856,
+    "validity": 0.25682568256825683,
+    "mean_wrong_target_cells": 5.945694569456946,
+    "target_cell_accuracy": 0.9405430543054305,
+    "predecessor_label_cell_accuracy": 0.5676267626762677
+  },
+  "15": {
+    "n": 3756,
+    "valid_boards": 945,
+    "validity": 0.2515974440894569,
+    "mean_wrong_target_cells": 11.292066027689032,
+    "target_cell_accuracy": 0.9498130398769377,
+    "predecessor_label_cell_accuracy": 0.5716506922257721
+  },
+  "20": {
+    "n": 3941,
+    "valid_boards": 897,
+    "validity": 0.22760720629281908,
+    "mean_wrong_target_cells": 19.090332402943414,
+    "target_cell_accuracy": 0.9522741689926415,
+    "predecessor_label_cell_accuracy": 0.5727943415376808
+  }
+}

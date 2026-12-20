@@ -1,0 +1,8467 @@
+{
+  "schema": "life_density_targets_v1",
+  "created_at_utc": "2026-10-07T14:33:57.327725+00:00",
+  "generation": "PCG64(seed), uniform < density; fixed_live: target corners set to 0",
+  "cases": [
+    {
+      "case_id": "N5_d0p1_seed0_torus",
+      "grid_size": 5,
+      "density": 0.1,
+      "actual_density": 0.2,
+      "seed": 0,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "ca78aa47faa179ab12032f769e4d84438163bb07c926eb40a96aaa5b2390f255"
+    },
+    {
+      "case_id": "N5_d0p1_seed0_fixed_live",
+      "grid_size": 5,
+      "density": 0.1,
+      "actual_density": 0.16,
+      "seed": 0,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "aabcc43bdc0d8e55b9b6295bcc16a0dc83266d32b0da43d79a2912aaf8934eea"
+    },
+    {
+      "case_id": "N5_d0p1_seed1_torus",
+      "grid_size": 5,
+      "density": 0.1,
+      "actual_density": 0.04,
+      "seed": 1,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "f26af814af01c72d24a850ab2bfdfbd91a56062f306a522fdd1a074b61fd24c1"
+    },
+    {
+      "case_id": "N5_d0p1_seed1_fixed_live",
+      "grid_size": 5,
+      "density": 0.1,
+      "actual_density": 0.04,
+      "seed": 1,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "f26af814af01c72d24a850ab2bfdfbd91a56062f306a522fdd1a074b61fd24c1"
+    },
+    {
+      "case_id": "N5_d0p1_seed2_torus",
+      "grid_size": 5,
+      "density": 0.1,
+      "actual_density": 0.08,
+      "seed": 2,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "1231d4c35861830019cbec4a16404b9039618be2e5f85150be9e65256ad5ab5b"
+    },
+    {
+      "case_id": "N5_d0p1_seed2_fixed_live",
+      "grid_size": 5,
+      "density": 0.1,
+      "actual_density": 0.08,
+      "seed": 2,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "1231d4c35861830019cbec4a16404b9039618be2e5f85150be9e65256ad5ab5b"
+    },
+    {
+      "case_id": "N5_d0p1_seed3_torus",
+      "grid_size": 5,
+      "density": 0.1,
+      "actual_density": 0.12,
+      "seed": 3,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "ad5e7bac7cf70ef6936e357235a12d449f7c3b5fcd832b1c53a62202c845f0e7"
+    },
+    {
+      "case_id": "N5_d0p1_seed3_fixed_live",
+      "grid_size": 5,
+      "density": 0.1,
+      "actual_density": 0.0,
+      "seed": 3,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "61126de1b795b976f3ac878f48e88fa77a87d7308ba57c7642b9e1068403a496"
+    },
+    {
+      "case_id": "N5_d0p1_seed4_torus",
+      "grid_size": 5,
+      "density": 0.1,
+      "actual_density": 0.04,
+      "seed": 4,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "d92ba2e3b625c0230d6c00a7dc204de6a16107517c1eeeb6f11279ff025205f4"
+    },
+    {
+      "case_id": "N5_d0p1_seed4_fixed_live",
+      "grid_size": 5,
+      "density": 0.1,
+      "actual_density": 0.04,
+      "seed": 4,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "d92ba2e3b625c0230d6c00a7dc204de6a16107517c1eeeb6f11279ff025205f4"
+    },
+    {
+      "case_id": "N5_d0p1_seed5_torus",
+      "grid_size": 5,
+      "density": 0.1,
+      "actual_density": 0.2,
+      "seed": 5,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "73131fcae98abb8e83a99afea9e7045e3ce3e41e4d0be8d25f4962df27b3366d"
+    },
+    {
+      "case_id": "N5_d0p1_seed5_fixed_live",
+      "grid_size": 5,
+      "density": 0.1,
+      "actual_density": 0.16,
+      "seed": 5,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "c7363b7fce24bf3b0f815ad9fe9d45051b5e4ebec2286172e173896cd055e409"
+    },
+    {
+      "case_id": "N5_d0p1_seed6_torus",
+      "grid_size": 5,
+      "density": 0.1,
+      "actual_density": 0.12,
+      "seed": 6,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "29ccf70ce997d1aa6542852877951d7881d26bd2ee177ae7125b7061ef8c43cf"
+    },
+    {
+      "case_id": "N5_d0p1_seed6_fixed_live",
+      "grid_size": 5,
+      "density": 0.1,
+      "actual_density": 0.12,
+      "seed": 6,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "29ccf70ce997d1aa6542852877951d7881d26bd2ee177ae7125b7061ef8c43cf"
+    },
+    {
+      "case_id": "N5_d0p1_seed7_torus",
+      "grid_size": 5,
+      "density": 0.1,
+      "actual_density": 0.12,
+      "seed": 7,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "6c46d39e94e5c73411e7519135e8e07b11e002138b5c7443002c3557f812f549"
+    },
+    {
+      "case_id": "N5_d0p1_seed7_fixed_live",
+      "grid_size": 5,
+      "density": 0.1,
+      "actual_density": 0.08,
+      "seed": 7,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "00c6de3fb3324412d97b4fba85cd51e1511a65f58254260101961fc707852676"
+    },
+    {
+      "case_id": "N5_d0p1_seed8_torus",
+      "grid_size": 5,
+      "density": 0.1,
+      "actual_density": 0.04,
+      "seed": 8,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "target_sha256": "ea72712e10c3ad613a0b9d6fa25b0d92a531981d4974570198d01a5c1fd2eaa2"
+    },
+    {
+      "case_id": "N5_d0p1_seed8_fixed_live",
+      "grid_size": 5,
+      "density": 0.1,
+      "actual_density": 0.0,
+      "seed": 8,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "61126de1b795b976f3ac878f48e88fa77a87d7308ba57c7642b9e1068403a496"
+    },
+    {
+      "case_id": "N5_d0p1_seed9_torus",
+      "grid_size": 5,
+      "density": 0.1,
+      "actual_density": 0.12,
+      "seed": 9,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "6eec660f3b4255911e1049eb4ed188a5dcb9853d8c7b3bbd007ed1b176f502dd"
+    },
+    {
+      "case_id": "N5_d0p1_seed9_fixed_live",
+      "grid_size": 5,
+      "density": 0.1,
+      "actual_density": 0.12,
+      "seed": 9,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "6eec660f3b4255911e1049eb4ed188a5dcb9853d8c7b3bbd007ed1b176f502dd"
+    },
+    {
+      "case_id": "N5_d0p2_seed0_torus",
+      "grid_size": 5,
+      "density": 0.2,
+      "actual_density": 0.28,
+      "seed": 0,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "bedd43ca0157e2f4944fca64f1a24d0cf696e5bc8fb38492013694fec44a4abd"
+    },
+    {
+      "case_id": "N5_d0p2_seed0_fixed_live",
+      "grid_size": 5,
+      "density": 0.2,
+      "actual_density": 0.24,
+      "seed": 0,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "f2f198d3b59d4b8c65613abb86598de7f8da36ea4d1a12928b89f11483a2091c"
+    },
+    {
+      "case_id": "N5_d0p2_seed1_torus",
+      "grid_size": 5,
+      "density": 0.2,
+      "actual_density": 0.12,
+      "seed": 1,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "331f4eea211883e61a9cc8fe450edfc0d4365ae2c5a2ee726491e103d0be7863"
+    },
+    {
+      "case_id": "N5_d0p2_seed1_fixed_live",
+      "grid_size": 5,
+      "density": 0.2,
+      "actual_density": 0.12,
+      "seed": 1,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "331f4eea211883e61a9cc8fe450edfc0d4365ae2c5a2ee726491e103d0be7863"
+    },
+    {
+      "case_id": "N5_d0p2_seed2_torus",
+      "grid_size": 5,
+      "density": 0.2,
+      "actual_density": 0.2,
+      "seed": 2,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "67f0ed96b0a4024012a4b9db69845f7bc787958dfa17f9e63388939bf8c2547c"
+    },
+    {
+      "case_id": "N5_d0p2_seed2_fixed_live",
+      "grid_size": 5,
+      "density": 0.2,
+      "actual_density": 0.2,
+      "seed": 2,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "67f0ed96b0a4024012a4b9db69845f7bc787958dfa17f9e63388939bf8c2547c"
+    },
+    {
+      "case_id": "N5_d0p2_seed3_torus",
+      "grid_size": 5,
+      "density": 0.2,
+      "actual_density": 0.2,
+      "seed": 3,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "7e8a2990d34c7463aa5289348f29d20c93ed648dc3a4c3fb3192136325c4dad7"
+    },
+    {
+      "case_id": "N5_d0p2_seed3_fixed_live",
+      "grid_size": 5,
+      "density": 0.2,
+      "actual_density": 0.08,
+      "seed": 3,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "bf6e1823ab089de1ae5f8bc9f41e76ecada438b944577949454ecb68823a203b"
+    },
+    {
+      "case_id": "N5_d0p2_seed4_torus",
+      "grid_size": 5,
+      "density": 0.2,
+      "actual_density": 0.16,
+      "seed": 4,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "ddf3e64ee791aa623b3a652224b76d6f0ab8fccf506dc0156d4433e4ae385aa0"
+    },
+    {
+      "case_id": "N5_d0p2_seed4_fixed_live",
+      "grid_size": 5,
+      "density": 0.2,
+      "actual_density": 0.16,
+      "seed": 4,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "ddf3e64ee791aa623b3a652224b76d6f0ab8fccf506dc0156d4433e4ae385aa0"
+    },
+    {
+      "case_id": "N5_d0p2_seed5_torus",
+      "grid_size": 5,
+      "density": 0.2,
+      "actual_density": 0.2,
+      "seed": 5,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "73131fcae98abb8e83a99afea9e7045e3ce3e41e4d0be8d25f4962df27b3366d"
+    },
+    {
+      "case_id": "N5_d0p2_seed5_fixed_live",
+      "grid_size": 5,
+      "density": 0.2,
+      "actual_density": 0.16,
+      "seed": 5,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "c7363b7fce24bf3b0f815ad9fe9d45051b5e4ebec2286172e173896cd055e409"
+    },
+    {
+      "case_id": "N5_d0p2_seed6_torus",
+      "grid_size": 5,
+      "density": 0.2,
+      "actual_density": 0.24,
+      "seed": 6,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "a1bc7d1d0d5c29df67660f4300b639211e269027e7be0c8776476b79abd884b1"
+    },
+    {
+      "case_id": "N5_d0p2_seed6_fixed_live",
+      "grid_size": 5,
+      "density": 0.2,
+      "actual_density": 0.24,
+      "seed": 6,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "a1bc7d1d0d5c29df67660f4300b639211e269027e7be0c8776476b79abd884b1"
+    },
+    {
+      "case_id": "N5_d0p2_seed7_torus",
+      "grid_size": 5,
+      "density": 0.2,
+      "actual_density": 0.16,
+      "seed": 7,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "0f6236f79ec20e9d9b0d91089bfd4e1d15e6f2bb19b7c0846dee94b35204c542"
+    },
+    {
+      "case_id": "N5_d0p2_seed7_fixed_live",
+      "grid_size": 5,
+      "density": 0.2,
+      "actual_density": 0.12,
+      "seed": 7,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "917f8a67fdd88ed6236835bf1b979196424516e6d263fa96613aa8db0b3ad6ca"
+    },
+    {
+      "case_id": "N5_d0p2_seed8_torus",
+      "grid_size": 5,
+      "density": 0.2,
+      "actual_density": 0.2,
+      "seed": 8,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "target_sha256": "5ef98ba9f0d491a9a24a62819ac05df7484de3adedabf65629b74259af1c77e9"
+    },
+    {
+      "case_id": "N5_d0p2_seed8_fixed_live",
+      "grid_size": 5,
+      "density": 0.2,
+      "actual_density": 0.16,
+      "seed": 8,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "c9e0a8568305df2ab7d9c2c2cf913f97294d32fb5dc2018697ea3bc88ad9a789"
+    },
+    {
+      "case_id": "N5_d0p2_seed9_torus",
+      "grid_size": 5,
+      "density": 0.2,
+      "actual_density": 0.12,
+      "seed": 9,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "6eec660f3b4255911e1049eb4ed188a5dcb9853d8c7b3bbd007ed1b176f502dd"
+    },
+    {
+      "case_id": "N5_d0p2_seed9_fixed_live",
+      "grid_size": 5,
+      "density": 0.2,
+      "actual_density": 0.12,
+      "seed": 9,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "6eec660f3b4255911e1049eb4ed188a5dcb9853d8c7b3bbd007ed1b176f502dd"
+    },
+    {
+      "case_id": "N5_d0p3_seed0_torus",
+      "grid_size": 5,
+      "density": 0.3,
+      "actual_density": 0.36,
+      "seed": 0,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "118dc7ab11855f5b9e07f556c7fcac5333b0eb50db71c897d19aed854e249d80"
+    },
+    {
+      "case_id": "N5_d0p3_seed0_fixed_live",
+      "grid_size": 5,
+      "density": 0.3,
+      "actual_density": 0.32,
+      "seed": 0,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "8ebcb7d6ce7ea9df128054484087fb85a649dcf198a42522ec4dca3fad165db7"
+    },
+    {
+      "case_id": "N5_d0p3_seed1_torus",
+      "grid_size": 5,
+      "density": 0.3,
+      "actual_density": 0.24,
+      "seed": 1,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "9db5b555a1c7093e1157cd77c885084dc79b93b198f5f98304b3d944a7d0644a"
+    },
+    {
+      "case_id": "N5_d0p3_seed1_fixed_live",
+      "grid_size": 5,
+      "density": 0.3,
+      "actual_density": 0.24,
+      "seed": 1,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "9db5b555a1c7093e1157cd77c885084dc79b93b198f5f98304b3d944a7d0644a"
+    },
+    {
+      "case_id": "N5_d0p3_seed2_torus",
+      "grid_size": 5,
+      "density": 0.3,
+      "actual_density": 0.32,
+      "seed": 2,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "d7984083c5b2a4fe2af0e9923e7b64ca0bb5efb014b4efd2a732f9eccc913672"
+    },
+    {
+      "case_id": "N5_d0p3_seed2_fixed_live",
+      "grid_size": 5,
+      "density": 0.3,
+      "actual_density": 0.28,
+      "seed": 2,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "0c228e96ed654b544e00859c12bc2479068c2940dbce49c5c27e362b117bbcb1"
+    },
+    {
+      "case_id": "N5_d0p3_seed3_torus",
+      "grid_size": 5,
+      "density": 0.3,
+      "actual_density": 0.36,
+      "seed": 3,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "db969d5907a8e49dc7477c0417344bc23fea1d339ccfa13aa7581cd44e2dea7a"
+    },
+    {
+      "case_id": "N5_d0p3_seed3_fixed_live",
+      "grid_size": 5,
+      "density": 0.3,
+      "actual_density": 0.24,
+      "seed": 3,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "9821def256e50148694fcbfffe8c02896ddb9d7519b4c9cea65a3a778101a814"
+    },
+    {
+      "case_id": "N5_d0p3_seed4_torus",
+      "grid_size": 5,
+      "density": 0.3,
+      "actual_density": 0.16,
+      "seed": 4,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "ddf3e64ee791aa623b3a652224b76d6f0ab8fccf506dc0156d4433e4ae385aa0"
+    },
+    {
+      "case_id": "N5_d0p3_seed4_fixed_live",
+      "grid_size": 5,
+      "density": 0.3,
+      "actual_density": 0.16,
+      "seed": 4,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "ddf3e64ee791aa623b3a652224b76d6f0ab8fccf506dc0156d4433e4ae385aa0"
+    },
+    {
+      "case_id": "N5_d0p3_seed5_torus",
+      "grid_size": 5,
+      "density": 0.3,
+      "actual_density": 0.32,
+      "seed": 5,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "012fbf7917ff8ac36af554e824533b12c8444087820c146d0a2d39c62a0d5ff8"
+    },
+    {
+      "case_id": "N5_d0p3_seed5_fixed_live",
+      "grid_size": 5,
+      "density": 0.3,
+      "actual_density": 0.28,
+      "seed": 5,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "98f6cfd6c0ec2bfed867dea68ba287287ec05beed8be9b038f30169bded702c7"
+    },
+    {
+      "case_id": "N5_d0p3_seed6_torus",
+      "grid_size": 5,
+      "density": 0.3,
+      "actual_density": 0.28,
+      "seed": 6,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "27903a41aca040721e09ebfa8aa823dd1e54572b5e90495dd5c70446c3285aea"
+    },
+    {
+      "case_id": "N5_d0p3_seed6_fixed_live",
+      "grid_size": 5,
+      "density": 0.3,
+      "actual_density": 0.28,
+      "seed": 6,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "27903a41aca040721e09ebfa8aa823dd1e54572b5e90495dd5c70446c3285aea"
+    },
+    {
+      "case_id": "N5_d0p3_seed7_torus",
+      "grid_size": 5,
+      "density": 0.3,
+      "actual_density": 0.32,
+      "seed": 7,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "997fc6623fe4f0bf034c0ae7cd270ca7ec294145f74403dbc2f5b36f534b33ba"
+    },
+    {
+      "case_id": "N5_d0p3_seed7_fixed_live",
+      "grid_size": 5,
+      "density": 0.3,
+      "actual_density": 0.24,
+      "seed": 7,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "b44e34690249ad7ab75d40cb679ddd0d58d5f60d3b05d367369c74ec600291a2"
+    },
+    {
+      "case_id": "N5_d0p3_seed8_torus",
+      "grid_size": 5,
+      "density": 0.3,
+      "actual_density": 0.36,
+      "seed": 8,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "0e8fbb2ce48fb02534f27a0138772bcc079f262c7f8cbcb8c3d64b71d24d0d96"
+    },
+    {
+      "case_id": "N5_d0p3_seed8_fixed_live",
+      "grid_size": 5,
+      "density": 0.3,
+      "actual_density": 0.32,
+      "seed": 8,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "64cf3ab31287b6cc8a991dda3c50b5d4736d7668aa2017fce5838b79f62e2b7d"
+    },
+    {
+      "case_id": "N5_d0p3_seed9_torus",
+      "grid_size": 5,
+      "density": 0.3,
+      "actual_density": 0.24,
+      "seed": 9,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "885ef63273cbe194b5f6f5217277bb5f3640c4ace38ff8782c9198bccec5d02c"
+    },
+    {
+      "case_id": "N5_d0p3_seed9_fixed_live",
+      "grid_size": 5,
+      "density": 0.3,
+      "actual_density": 0.2,
+      "seed": 9,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "339007ebe002b4165ce5dfd1d640cae076eb76d75cd6acd7074c616bb6683690"
+    },
+    {
+      "case_id": "N5_d0p4_seed0_torus",
+      "grid_size": 5,
+      "density": 0.4,
+      "actual_density": 0.36,
+      "seed": 0,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "118dc7ab11855f5b9e07f556c7fcac5333b0eb50db71c897d19aed854e249d80"
+    },
+    {
+      "case_id": "N5_d0p4_seed0_fixed_live",
+      "grid_size": 5,
+      "density": 0.4,
+      "actual_density": 0.32,
+      "seed": 0,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "8ebcb7d6ce7ea9df128054484087fb85a649dcf198a42522ec4dca3fad165db7"
+    },
+    {
+      "case_id": "N5_d0p4_seed1_torus",
+      "grid_size": 5,
+      "density": 0.4,
+      "actual_density": 0.36,
+      "seed": 1,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "88ef4c7841c1dd6a5d0154aa0ba11addb131a1466a178ea69f31071069011ccf"
+    },
+    {
+      "case_id": "N5_d0p4_seed1_fixed_live",
+      "grid_size": 5,
+      "density": 0.4,
+      "actual_density": 0.32,
+      "seed": 1,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "4ed3041c8f18034eda4d69a8efee5b013259924380f86831041c975e9fcdf1c0"
+    },
+    {
+      "case_id": "N5_d0p4_seed2_torus",
+      "grid_size": 5,
+      "density": 0.4,
+      "actual_density": 0.44,
+      "seed": 2,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "target_sha256": "e0fd3eda081b3028fbe5583cfaa7f2b9809a6e06d2091063bc73531df26d9905"
+    },
+    {
+      "case_id": "N5_d0p4_seed2_fixed_live",
+      "grid_size": 5,
+      "density": 0.4,
+      "actual_density": 0.32,
+      "seed": 2,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "cca29e3d12daff33eae588a381767d203b49f7e10a1492dc0bb329da778ac5db"
+    },
+    {
+      "case_id": "N5_d0p4_seed3_torus",
+      "grid_size": 5,
+      "density": 0.4,
+      "actual_density": 0.44,
+      "seed": 3,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "17d03bf62a2fe8fa0d439fc333f29dcbed6ec47176633c532653e396b53f9bc5"
+    },
+    {
+      "case_id": "N5_d0p4_seed3_fixed_live",
+      "grid_size": 5,
+      "density": 0.4,
+      "actual_density": 0.32,
+      "seed": 3,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "87f716d8962234bc6af2075b37ae99d83b292ad69e5ac82ca9cb1aee5c94f85e"
+    },
+    {
+      "case_id": "N5_d0p4_seed4_torus",
+      "grid_size": 5,
+      "density": 0.4,
+      "actual_density": 0.24,
+      "seed": 4,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "f55391983ba109a2c3f5b1406beb7927967d536ef2edfffe1c8bbd98060056ad"
+    },
+    {
+      "case_id": "N5_d0p4_seed4_fixed_live",
+      "grid_size": 5,
+      "density": 0.4,
+      "actual_density": 0.24,
+      "seed": 4,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "f55391983ba109a2c3f5b1406beb7927967d536ef2edfffe1c8bbd98060056ad"
+    },
+    {
+      "case_id": "N5_d0p4_seed5_torus",
+      "grid_size": 5,
+      "density": 0.4,
+      "actual_density": 0.4,
+      "seed": 5,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "c4526651cf61596799963d7f6666898ef9fa8d739ca23230dd8b43e895af1e32"
+    },
+    {
+      "case_id": "N5_d0p4_seed5_fixed_live",
+      "grid_size": 5,
+      "density": 0.4,
+      "actual_density": 0.36,
+      "seed": 5,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "1bcf786182489e3ac73a4f2420d3aa444a5b76ef5c71b5cf927dfb94df63cbf4"
+    },
+    {
+      "case_id": "N5_d0p4_seed6_torus",
+      "grid_size": 5,
+      "density": 0.4,
+      "actual_density": 0.44,
+      "seed": 6,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "3c7b3f60a77cbc93f3fa95046b1729e97b27b0e4bccb7e68b0ba0c66570acdb4"
+    },
+    {
+      "case_id": "N5_d0p4_seed6_fixed_live",
+      "grid_size": 5,
+      "density": 0.4,
+      "actual_density": 0.44,
+      "seed": 6,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "3c7b3f60a77cbc93f3fa95046b1729e97b27b0e4bccb7e68b0ba0c66570acdb4"
+    },
+    {
+      "case_id": "N5_d0p4_seed7_torus",
+      "grid_size": 5,
+      "density": 0.4,
+      "actual_density": 0.4,
+      "seed": 7,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "a26b2bf94c3a19035d9059f45be108edd7a7e5c8f7f5dd67f1b45b2132d601d0"
+    },
+    {
+      "case_id": "N5_d0p4_seed7_fixed_live",
+      "grid_size": 5,
+      "density": 0.4,
+      "actual_density": 0.28,
+      "seed": 7,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "69942f3b53b85917bb7305cd7df5b179f69c58759137cd19b33e90af3d0b9bfd"
+    },
+    {
+      "case_id": "N5_d0p4_seed8_torus",
+      "grid_size": 5,
+      "density": 0.4,
+      "actual_density": 0.56,
+      "seed": 8,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "9ad2c2884b58a4857bfc534051aecd314af5e085538ebf4b2230929a7c9660d4"
+    },
+    {
+      "case_id": "N5_d0p4_seed8_fixed_live",
+      "grid_size": 5,
+      "density": 0.4,
+      "actual_density": 0.48,
+      "seed": 8,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "617481c20dea30157a195b65062df93adb4a18a34e486300b4b2713ebad29a07"
+    },
+    {
+      "case_id": "N5_d0p4_seed9_torus",
+      "grid_size": 5,
+      "density": 0.4,
+      "actual_density": 0.28,
+      "seed": 9,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "35263b1dd70de5f76ab29c47dfa17d7b30124aabb05a7c4c2c789a1d4776b2be"
+    },
+    {
+      "case_id": "N5_d0p4_seed9_fixed_live",
+      "grid_size": 5,
+      "density": 0.4,
+      "actual_density": 0.24,
+      "seed": 9,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "023808c47c0837c7a3bca1b44a7288f035706bfa99cf061c059e16f4891dc70c"
+    },
+    {
+      "case_id": "N5_d0p5_seed0_torus",
+      "grid_size": 5,
+      "density": 0.5,
+      "actual_density": 0.4,
+      "seed": 0,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "0e0209e6c5eef8078f858b1f505823ec2467bc4839f5de31ad7ddb1a3be625be"
+    },
+    {
+      "case_id": "N5_d0p5_seed0_fixed_live",
+      "grid_size": 5,
+      "density": 0.5,
+      "actual_density": 0.36,
+      "seed": 0,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "3c669b37b0ad0562cddffc933a6f968cd928220ed173148dc66d37458f3c9665"
+    },
+    {
+      "case_id": "N5_d0p5_seed1_torus",
+      "grid_size": 5,
+      "density": 0.5,
+      "actual_density": 0.56,
+      "seed": 1,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "eb41ddc2c4033d09452d10534a715f227ab62b594ca629f55ef51420b7e26f19"
+    },
+    {
+      "case_id": "N5_d0p5_seed1_fixed_live",
+      "grid_size": 5,
+      "density": 0.5,
+      "actual_density": 0.52,
+      "seed": 1,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "ac7bb60dee3e088637038d121a9127373ad21061a5a1e0dfb46069eb91cb6b8c"
+    },
+    {
+      "case_id": "N5_d0p5_seed2_torus",
+      "grid_size": 5,
+      "density": 0.5,
+      "actual_density": 0.52,
+      "seed": 2,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "target_sha256": "dc2cc0f42692de109b9901e0e7cc63af06d6587819f7def37d355b56bd5faeb9"
+    },
+    {
+      "case_id": "N5_d0p5_seed2_fixed_live",
+      "grid_size": 5,
+      "density": 0.5,
+      "actual_density": 0.4,
+      "seed": 2,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "5ec6330d3c8cff9d2c38c52a578d45e3f70ac3a2fb1167b5c6ef7a5b6e7b94b6"
+    },
+    {
+      "case_id": "N5_d0p5_seed3_torus",
+      "grid_size": 5,
+      "density": 0.5,
+      "actual_density": 0.56,
+      "seed": 3,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "4a698154165c7e81d93d3497b5f3f06bcc4cd5b0125c988e2344d938b5eeb40b"
+    },
+    {
+      "case_id": "N5_d0p5_seed3_fixed_live",
+      "grid_size": 5,
+      "density": 0.5,
+      "actual_density": 0.44,
+      "seed": 3,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "5c506fc6977a8adb2ab0e185a78e3a7887b817b2e09b1bcd0e0d1e30f342bc7a"
+    },
+    {
+      "case_id": "N5_d0p5_seed4_torus",
+      "grid_size": 5,
+      "density": 0.5,
+      "actual_density": 0.36,
+      "seed": 4,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "5e264affde2d837faee04533e1b95fdccbafd97893e4d7520cfece6876d30678"
+    },
+    {
+      "case_id": "N5_d0p5_seed4_fixed_live",
+      "grid_size": 5,
+      "density": 0.5,
+      "actual_density": 0.32,
+      "seed": 4,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "9adee6282d192b8ff361df8f43c53f316addc5ba1c8da6d579e2d3ee555785f7"
+    },
+    {
+      "case_id": "N5_d0p5_seed5_torus",
+      "grid_size": 5,
+      "density": 0.5,
+      "actual_density": 0.52,
+      "seed": 5,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "6e3ef08e0a8232f37e8390cc6c38494a83f4aef1dfdb1eb998018f0125e2c98b"
+    },
+    {
+      "case_id": "N5_d0p5_seed5_fixed_live",
+      "grid_size": 5,
+      "density": 0.5,
+      "actual_density": 0.48,
+      "seed": 5,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "a05483d821ced733087f20b4a66ea9a945d4b28f96e3982d5cc20b90131dd8c2"
+    },
+    {
+      "case_id": "N5_d0p5_seed6_torus",
+      "grid_size": 5,
+      "density": 0.5,
+      "actual_density": 0.52,
+      "seed": 6,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "191f1654088f3c67cf77f451b1bbcb6854b44782c402720b1a039ba4611156a9"
+    },
+    {
+      "case_id": "N5_d0p5_seed6_fixed_live",
+      "grid_size": 5,
+      "density": 0.5,
+      "actual_density": 0.52,
+      "seed": 6,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "191f1654088f3c67cf77f451b1bbcb6854b44782c402720b1a039ba4611156a9"
+    },
+    {
+      "case_id": "N5_d0p5_seed7_torus",
+      "grid_size": 5,
+      "density": 0.5,
+      "actual_density": 0.48,
+      "seed": 7,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "8d83aa505da59db0dbb8d5211a9c80f0d190c6a02c55f49104855ec761ab8d08"
+    },
+    {
+      "case_id": "N5_d0p5_seed7_fixed_live",
+      "grid_size": 5,
+      "density": 0.5,
+      "actual_density": 0.36,
+      "seed": 7,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "093918411136662da9cd4c88fef950eccda7e3df5a25fde7142d528a162ef86d"
+    },
+    {
+      "case_id": "N5_d0p5_seed8_torus",
+      "grid_size": 5,
+      "density": 0.5,
+      "actual_density": 0.68,
+      "seed": 8,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "3dfac5b306ee9137d11270751bb79b2022513ed013ad27236919ea22c9d6fbb1"
+    },
+    {
+      "case_id": "N5_d0p5_seed8_fixed_live",
+      "grid_size": 5,
+      "density": 0.5,
+      "actual_density": 0.6,
+      "seed": 8,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "f9013936b640641ea3eca635c17ed0d8b92e632f784a109662133a296fab09c0"
+    },
+    {
+      "case_id": "N5_d0p5_seed9_torus",
+      "grid_size": 5,
+      "density": 0.5,
+      "actual_density": 0.36,
+      "seed": 9,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "80722c523db08ad3191cc86e8d320cc3d095edc621a37a95983bb5cde7effce8"
+    },
+    {
+      "case_id": "N5_d0p5_seed9_fixed_live",
+      "grid_size": 5,
+      "density": 0.5,
+      "actual_density": 0.32,
+      "seed": 9,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "7740167adf8eab8b811bc28593319b40b4e25844a8b13a7c77931314fd5c8889"
+    },
+    {
+      "case_id": "N5_d0p6_seed0_torus",
+      "grid_size": 5,
+      "density": 0.6,
+      "actual_density": 0.48,
+      "seed": 0,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "54d8b0286372b3d04235517952820fb2b7630805ff70c38c12b80a7f39ba85ee"
+    },
+    {
+      "case_id": "N5_d0p6_seed0_fixed_live",
+      "grid_size": 5,
+      "density": 0.6,
+      "actual_density": 0.44,
+      "seed": 0,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "ef5618b8427b519f2a50aa7965d94deec4a1b316f36a542c0a49aa60b599a702"
+    },
+    {
+      "case_id": "N5_d0p6_seed1_torus",
+      "grid_size": 5,
+      "density": 0.6,
+      "actual_density": 0.68,
+      "seed": 1,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "a8813b340ca0dc5a36fb501478175e3d9967fa0863923258f621566af9348b6e"
+    },
+    {
+      "case_id": "N5_d0p6_seed1_fixed_live",
+      "grid_size": 5,
+      "density": 0.6,
+      "actual_density": 0.6,
+      "seed": 1,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "2caf62346d0d99d65479d2ab7d2499d8d45af191cc68aed057b3fc4b96f33f4f"
+    },
+    {
+      "case_id": "N5_d0p6_seed2_torus",
+      "grid_size": 5,
+      "density": 0.6,
+      "actual_density": 0.6,
+      "seed": 2,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "target_sha256": "87c4b1fb60b6827b93d708784d2c26649b36058ec025fbf7f5466e3b525c4551"
+    },
+    {
+      "case_id": "N5_d0p6_seed2_fixed_live",
+      "grid_size": 5,
+      "density": 0.6,
+      "actual_density": 0.48,
+      "seed": 2,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "5dcfa449c9bdac42e7a8f6fa5a94d5591be46e3193835b73fb911a6c3498c75b"
+    },
+    {
+      "case_id": "N5_d0p6_seed3_torus",
+      "grid_size": 5,
+      "density": 0.6,
+      "actual_density": 0.68,
+      "seed": 3,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "9c62b2c853b4b5b5990766689decca3ca5bafa066fad4ece5c7cce621e265ed8"
+    },
+    {
+      "case_id": "N5_d0p6_seed3_fixed_live",
+      "grid_size": 5,
+      "density": 0.6,
+      "actual_density": 0.56,
+      "seed": 3,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "8c9d825534d8ae00e6ffcf7aac5c445f1e6ad2450ed474c362fa60e3f6981e40"
+    },
+    {
+      "case_id": "N5_d0p6_seed4_torus",
+      "grid_size": 5,
+      "density": 0.6,
+      "actual_density": 0.44,
+      "seed": 4,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "58798097c64e8cfd56a7d3a0927050c9f6093b34b0aba58858d1a1a27a092422"
+    },
+    {
+      "case_id": "N5_d0p6_seed4_fixed_live",
+      "grid_size": 5,
+      "density": 0.6,
+      "actual_density": 0.4,
+      "seed": 4,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "a1cff44c093835bd3e133547a80067cf610bea68ba8df14913630e714751ad25"
+    },
+    {
+      "case_id": "N5_d0p6_seed5_torus",
+      "grid_size": 5,
+      "density": 0.6,
+      "actual_density": 0.6,
+      "seed": 5,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "31a6b14eccb3aba400afe623f8bfd12727a4f9cea5a1a82ed4d6446d28ef531c"
+    },
+    {
+      "case_id": "N5_d0p6_seed5_fixed_live",
+      "grid_size": 5,
+      "density": 0.6,
+      "actual_density": 0.52,
+      "seed": 5,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "7fc00fb9c8f4e9620c0b2b67da68aa43bf4c83b2da5731c23a4fc920449abf30"
+    },
+    {
+      "case_id": "N5_d0p6_seed6_torus",
+      "grid_size": 5,
+      "density": 0.6,
+      "actual_density": 0.56,
+      "seed": 6,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "c5e8b49a680eb47b613c9ae8ab88b8b763ee245d2f4e8187e4c1f9659ab24053"
+    },
+    {
+      "case_id": "N5_d0p6_seed6_fixed_live",
+      "grid_size": 5,
+      "density": 0.6,
+      "actual_density": 0.52,
+      "seed": 6,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "191f1654088f3c67cf77f451b1bbcb6854b44782c402720b1a039ba4611156a9"
+    },
+    {
+      "case_id": "N5_d0p6_seed7_torus",
+      "grid_size": 5,
+      "density": 0.6,
+      "actual_density": 0.56,
+      "seed": 7,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "2f7e47deb1627f11ba4dd520258af590307a9ee43fc3a5289049ea17e27694b8"
+    },
+    {
+      "case_id": "N5_d0p6_seed7_fixed_live",
+      "grid_size": 5,
+      "density": 0.6,
+      "actual_density": 0.44,
+      "seed": 7,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "ef048282053920ae44c1eb3da177bb9a03d93cac4dce126385faa444090a8376"
+    },
+    {
+      "case_id": "N5_d0p6_seed8_torus",
+      "grid_size": 5,
+      "density": 0.6,
+      "actual_density": 0.72,
+      "seed": 8,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "f86e890add9ba65ad1d228c6f820922dfb450fcb06c6d18c5b37618f9b032aa1"
+    },
+    {
+      "case_id": "N5_d0p6_seed8_fixed_live",
+      "grid_size": 5,
+      "density": 0.6,
+      "actual_density": 0.64,
+      "seed": 8,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "ca30bf0e8882d49eacc19e85f7f5c918d88c1e43a88bee7e0e2b5570fb489ae5"
+    },
+    {
+      "case_id": "N5_d0p6_seed9_torus",
+      "grid_size": 5,
+      "density": 0.6,
+      "actual_density": 0.36,
+      "seed": 9,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "80722c523db08ad3191cc86e8d320cc3d095edc621a37a95983bb5cde7effce8"
+    },
+    {
+      "case_id": "N5_d0p6_seed9_fixed_live",
+      "grid_size": 5,
+      "density": 0.6,
+      "actual_density": 0.32,
+      "seed": 9,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "7740167adf8eab8b811bc28593319b40b4e25844a8b13a7c77931314fd5c8889"
+    },
+    {
+      "case_id": "N5_d0p7_seed0_torus",
+      "grid_size": 5,
+      "density": 0.7,
+      "actual_density": 0.68,
+      "seed": 0,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "45303b598faa1366e2be14daddbbd6324317549a3edcac6917b7fd11e9e456bb"
+    },
+    {
+      "case_id": "N5_d0p7_seed0_fixed_live",
+      "grid_size": 5,
+      "density": 0.7,
+      "actual_density": 0.56,
+      "seed": 0,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "40e82bce357a25b9becf2d59af1e7f0b39a1027173c1c27f85562ab6d4434808"
+    },
+    {
+      "case_id": "N5_d0p7_seed1_torus",
+      "grid_size": 5,
+      "density": 0.7,
+      "actual_density": 0.68,
+      "seed": 1,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "a8813b340ca0dc5a36fb501478175e3d9967fa0863923258f621566af9348b6e"
+    },
+    {
+      "case_id": "N5_d0p7_seed1_fixed_live",
+      "grid_size": 5,
+      "density": 0.7,
+      "actual_density": 0.6,
+      "seed": 1,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "2caf62346d0d99d65479d2ab7d2499d8d45af191cc68aed057b3fc4b96f33f4f"
+    },
+    {
+      "case_id": "N5_d0p7_seed2_torus",
+      "grid_size": 5,
+      "density": 0.7,
+      "actual_density": 0.8,
+      "seed": 2,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "target_sha256": "273b544d0dfd10b56af2cb32b77cee66e6078633825ab64fc93929a55f46428a"
+    },
+    {
+      "case_id": "N5_d0p7_seed2_fixed_live",
+      "grid_size": 5,
+      "density": 0.7,
+      "actual_density": 0.64,
+      "seed": 2,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "450d660c9770bd72e95cd46cd80cd63a71cc71d217c2be963a0cc8facdecdf99"
+    },
+    {
+      "case_id": "N5_d0p7_seed3_torus",
+      "grid_size": 5,
+      "density": 0.7,
+      "actual_density": 0.76,
+      "seed": 3,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "409b1d54caa693b27df25486f3064c7b3dccd63df5b99f64846e523e74d0e4db"
+    },
+    {
+      "case_id": "N5_d0p7_seed3_fixed_live",
+      "grid_size": 5,
+      "density": 0.7,
+      "actual_density": 0.64,
+      "seed": 3,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "2d0dc75665c158511e691ebf38f1a01e156167b0675c5913085d19b0d772d278"
+    },
+    {
+      "case_id": "N5_d0p7_seed4_torus",
+      "grid_size": 5,
+      "density": 0.7,
+      "actual_density": 0.56,
+      "seed": 4,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "74e60b63e39d233f73f050141183b719e42dd3105f2a92e224eb4a70057394ca"
+    },
+    {
+      "case_id": "N5_d0p7_seed4_fixed_live",
+      "grid_size": 5,
+      "density": 0.7,
+      "actual_density": 0.48,
+      "seed": 4,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "8eb83ba821e19a721c93d4cf0293743a6751253b9e852148e4ad9be68c41297b"
+    },
+    {
+      "case_id": "N5_d0p7_seed5_torus",
+      "grid_size": 5,
+      "density": 0.7,
+      "actual_density": 0.72,
+      "seed": 5,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "91367202eb083601a13ae21bdeec82541dcbada1015f37aab62e50f565333cf8"
+    },
+    {
+      "case_id": "N5_d0p7_seed5_fixed_live",
+      "grid_size": 5,
+      "density": 0.7,
+      "actual_density": 0.6,
+      "seed": 5,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "537caa000b363cfce49cec5d37cabc68378e06a19028a13c3953fd110e0c8917"
+    },
+    {
+      "case_id": "N5_d0p7_seed6_torus",
+      "grid_size": 5,
+      "density": 0.7,
+      "actual_density": 0.72,
+      "seed": 6,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "12a686cf79087cf755b2b57d19c39d93419d582a113770deb7312f5547e4f9a5"
+    },
+    {
+      "case_id": "N5_d0p7_seed6_fixed_live",
+      "grid_size": 5,
+      "density": 0.7,
+      "actual_density": 0.64,
+      "seed": 6,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "c58372028b79f29ed35edcb289e736553534294b03805c714ec2df799c1be861"
+    },
+    {
+      "case_id": "N5_d0p7_seed7_torus",
+      "grid_size": 5,
+      "density": 0.7,
+      "actual_density": 0.68,
+      "seed": 7,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "69db5fc6efabd739e64b1c5521d915011af72194d91c6ac25325e38c76f3d80a"
+    },
+    {
+      "case_id": "N5_d0p7_seed7_fixed_live",
+      "grid_size": 5,
+      "density": 0.7,
+      "actual_density": 0.52,
+      "seed": 7,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "003ade4fbd62ed6b7ebad8b1046509a14f7e22d20b863592a013ed50ccec281f"
+    },
+    {
+      "case_id": "N5_d0p7_seed8_torus",
+      "grid_size": 5,
+      "density": 0.7,
+      "actual_density": 0.8,
+      "seed": 8,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "7670012527d0a4939fb60b4c955ddefc554d5ca7d48bb12169623d0096323efc"
+    },
+    {
+      "case_id": "N5_d0p7_seed8_fixed_live",
+      "grid_size": 5,
+      "density": 0.7,
+      "actual_density": 0.72,
+      "seed": 8,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "63a76823a40f876456c026adcf1daf489624202d0baae462d1c8f0fdc155c535"
+    },
+    {
+      "case_id": "N5_d0p7_seed9_torus",
+      "grid_size": 5,
+      "density": 0.7,
+      "actual_density": 0.4,
+      "seed": 9,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "8f8b6e61031d7cbae63459a256799ebc257d92a74560c61e721b97a8f2834d7e"
+    },
+    {
+      "case_id": "N5_d0p7_seed9_fixed_live",
+      "grid_size": 5,
+      "density": 0.7,
+      "actual_density": 0.36,
+      "seed": 9,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "d775d000ec6787e7002b19aed301920fd783170c6aa26a91c32924975dd57bad"
+    },
+    {
+      "case_id": "N5_d0p8_seed0_torus",
+      "grid_size": 5,
+      "density": 0.8,
+      "actual_density": 0.76,
+      "seed": 0,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "50aba310beb5c5411b57de1402c44560ba1498074310d8f861b0bff20f9662cc"
+    },
+    {
+      "case_id": "N5_d0p8_seed0_fixed_live",
+      "grid_size": 5,
+      "density": 0.8,
+      "actual_density": 0.64,
+      "seed": 0,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "ceab56a420bf08e380dd9410c89d7664faea80b06b8af18f395191d6e5c708f7"
+    },
+    {
+      "case_id": "N5_d0p8_seed1_torus",
+      "grid_size": 5,
+      "density": 0.8,
+      "actual_density": 0.8,
+      "seed": 1,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "6e2a708e94a5e02f0d01b81b4f8ebcbdcd325aca5fce659c6a5e2a09af04aea5"
+    },
+    {
+      "case_id": "N5_d0p8_seed1_fixed_live",
+      "grid_size": 5,
+      "density": 0.8,
+      "actual_density": 0.68,
+      "seed": 1,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "f8915e69e5003a2350104f4c6f0c7e23fff8f376a02a991a42a12078ce39e3d4"
+    },
+    {
+      "case_id": "N5_d0p8_seed2_torus",
+      "grid_size": 5,
+      "density": 0.8,
+      "actual_density": 0.88,
+      "seed": 2,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "12ee0798422e07cdc89bcab504bc2b61689370c3a0c018d0c2b42c7f67a20596"
+    },
+    {
+      "case_id": "N5_d0p8_seed2_fixed_live",
+      "grid_size": 5,
+      "density": 0.8,
+      "actual_density": 0.72,
+      "seed": 2,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "e050dfac44e3eea1df403e45b0960baf213702f5337aa1602202cf8af27765bf"
+    },
+    {
+      "case_id": "N5_d0p8_seed3_torus",
+      "grid_size": 5,
+      "density": 0.8,
+      "actual_density": 0.84,
+      "seed": 3,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "cafea58077f2c10baf4f855552bf48fab4ab068dca09df2d73976e66002e8d29"
+    },
+    {
+      "case_id": "N5_d0p8_seed3_fixed_live",
+      "grid_size": 5,
+      "density": 0.8,
+      "actual_density": 0.72,
+      "seed": 3,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "400fdf2802fff0c103c1c2343b7e8f3425b5e5b942487bbed22663792160e9f2"
+    },
+    {
+      "case_id": "N5_d0p8_seed4_torus",
+      "grid_size": 5,
+      "density": 0.8,
+      "actual_density": 0.64,
+      "seed": 4,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "3e731ba3129a2ae016e1f21064b41592ae10b04e500b42832e35dac36e792e7f"
+    },
+    {
+      "case_id": "N5_d0p8_seed4_fixed_live",
+      "grid_size": 5,
+      "density": 0.8,
+      "actual_density": 0.52,
+      "seed": 4,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "dae3d261e27804c125f3e767d2a930657631db82231b3ffe82e836f3107590b2"
+    },
+    {
+      "case_id": "N5_d0p8_seed5_torus",
+      "grid_size": 5,
+      "density": 0.8,
+      "actual_density": 0.72,
+      "seed": 5,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "91367202eb083601a13ae21bdeec82541dcbada1015f37aab62e50f565333cf8"
+    },
+    {
+      "case_id": "N5_d0p8_seed5_fixed_live",
+      "grid_size": 5,
+      "density": 0.8,
+      "actual_density": 0.6,
+      "seed": 5,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "537caa000b363cfce49cec5d37cabc68378e06a19028a13c3953fd110e0c8917"
+    },
+    {
+      "case_id": "N5_d0p8_seed6_torus",
+      "grid_size": 5,
+      "density": 0.8,
+      "actual_density": 0.8,
+      "seed": 6,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "e438eaee495d05492af6c7879aa12e16b729557169af2345743c1311e26920cd"
+    },
+    {
+      "case_id": "N5_d0p8_seed6_fixed_live",
+      "grid_size": 5,
+      "density": 0.8,
+      "actual_density": 0.68,
+      "seed": 6,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "3eb374bd43e5d0c9dfab3b8d41a6c451ecbcdbc5b9deddc5a3d962ab49189688"
+    },
+    {
+      "case_id": "N5_d0p8_seed7_torus",
+      "grid_size": 5,
+      "density": 0.8,
+      "actual_density": 0.8,
+      "seed": 7,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "670e7e58942a17878bab8a6c56a4925d676a01998852cbf5df64997eebf46ac1"
+    },
+    {
+      "case_id": "N5_d0p8_seed7_fixed_live",
+      "grid_size": 5,
+      "density": 0.8,
+      "actual_density": 0.64,
+      "seed": 7,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "f2170482ee60c56427b0b3fe2687d5c302dc48d0e6c80a5f0ef81a5cc0443d78"
+    },
+    {
+      "case_id": "N5_d0p8_seed8_torus",
+      "grid_size": 5,
+      "density": 0.8,
+      "actual_density": 0.84,
+      "seed": 8,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "45b9f0be6eb284e4df2f1b44831ce43d2f0ba633ddc7f74b4d71fb20ae15d224"
+    },
+    {
+      "case_id": "N5_d0p8_seed8_fixed_live",
+      "grid_size": 5,
+      "density": 0.8,
+      "actual_density": 0.76,
+      "seed": 8,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "f62b456ed1163814d0fac59a6271ada1b9e20f2873fa60ff992fdbf7b0a9887d"
+    },
+    {
+      "case_id": "N5_d0p8_seed9_torus",
+      "grid_size": 5,
+      "density": 0.8,
+      "actual_density": 0.64,
+      "seed": 9,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "fb5e25746140b68b367aa519aa86907ac161cdb840e8893a50e8347c1ba86611"
+    },
+    {
+      "case_id": "N5_d0p8_seed9_fixed_live",
+      "grid_size": 5,
+      "density": 0.8,
+      "actual_density": 0.56,
+      "seed": 9,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "02d5df0244dcfe6146129c2b07c21ab311c05f96af543a70f2b531f907910166"
+    },
+    {
+      "case_id": "N5_d0p9_seed0_torus",
+      "grid_size": 5,
+      "density": 0.9,
+      "actual_density": 0.92,
+      "seed": 0,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "0795c603b4a92b9fb14b159ada38d65d45691e6cc4aa29d2869ffb29714f36f5"
+    },
+    {
+      "case_id": "N5_d0p9_seed0_fixed_live",
+      "grid_size": 5,
+      "density": 0.9,
+      "actual_density": 0.76,
+      "seed": 0,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "e846c877a1785f3928fe14ce6374f1dfac94b694a1e84b5a0628f02685dc35ea"
+    },
+    {
+      "case_id": "N5_d0p9_seed1_torus",
+      "grid_size": 5,
+      "density": 0.9,
+      "actual_density": 0.84,
+      "seed": 1,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "be07487e234cf3a89e921144b79fc11bf24479dea6468bda44dcaeb4fb7666c8"
+    },
+    {
+      "case_id": "N5_d0p9_seed1_fixed_live",
+      "grid_size": 5,
+      "density": 0.9,
+      "actual_density": 0.72,
+      "seed": 1,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "02acd353ec4bc2727f2131c7369448400b69cd2257a4a89be5e91223502d2209"
+    },
+    {
+      "case_id": "N5_d0p9_seed2_torus",
+      "grid_size": 5,
+      "density": 0.9,
+      "actual_density": 0.96,
+      "seed": 2,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "6a48e89a3914a343ca483a593e48e587751dd5685c3f31aca96583204fef5949"
+    },
+    {
+      "case_id": "N5_d0p9_seed2_fixed_live",
+      "grid_size": 5,
+      "density": 0.9,
+      "actual_density": 0.8,
+      "seed": 2,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "7e0f8f2887e58cb48240ad303b16c294c344c5d4dfcae486374c3ef1f42dc6a7"
+    },
+    {
+      "case_id": "N5_d0p9_seed3_torus",
+      "grid_size": 5,
+      "density": 0.9,
+      "actual_density": 0.92,
+      "seed": 3,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "a9fc22ed0f7cdfcc3f1133a2428bb9d65578c841bcd14c9d408df5a67201b65a"
+    },
+    {
+      "case_id": "N5_d0p9_seed3_fixed_live",
+      "grid_size": 5,
+      "density": 0.9,
+      "actual_density": 0.76,
+      "seed": 3,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "a3c2c594bfc02eeab63e2eaaeda3a02445c9cda7c66bb55394d9bfecb1611b99"
+    },
+    {
+      "case_id": "N5_d0p9_seed4_torus",
+      "grid_size": 5,
+      "density": 0.9,
+      "actual_density": 0.72,
+      "seed": 4,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "42684bb1f20571488b2fe6e260fbfe6f838ed0e439cd6f2aafb063abd487adf1"
+    },
+    {
+      "case_id": "N5_d0p9_seed4_fixed_live",
+      "grid_size": 5,
+      "density": 0.9,
+      "actual_density": 0.6,
+      "seed": 4,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "0e2cc3dc72d7c81127f04d031247aa3482eb2c1c4caaa61c53c74bdb3ffde699"
+    },
+    {
+      "case_id": "N5_d0p9_seed5_torus",
+      "grid_size": 5,
+      "density": 0.9,
+      "actual_density": 0.92,
+      "seed": 5,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "dc5a7086b5d984fca4f0c0558bc9883a4ef2fda0e0f4da5f100497e9dd0dc55b"
+    },
+    {
+      "case_id": "N5_d0p9_seed5_fixed_live",
+      "grid_size": 5,
+      "density": 0.9,
+      "actual_density": 0.76,
+      "seed": 5,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "05d13c723e86dc231d93b05530b8e26c497d5c39fc7cba543e6917c74f15c788"
+    },
+    {
+      "case_id": "N5_d0p9_seed6_torus",
+      "grid_size": 5,
+      "density": 0.9,
+      "actual_density": 0.92,
+      "seed": 6,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "340a2a0c19ed55e3c26fe3cded6ce3d998959ec400c31a9cc8a7f7f7edd66963"
+    },
+    {
+      "case_id": "N5_d0p9_seed6_fixed_live",
+      "grid_size": 5,
+      "density": 0.9,
+      "actual_density": 0.8,
+      "seed": 6,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "26913644981b8aa3df07ab614dd81fd2362db1ad27c92e78ae4d767fc2958317"
+    },
+    {
+      "case_id": "N5_d0p9_seed7_torus",
+      "grid_size": 5,
+      "density": 0.9,
+      "actual_density": 0.92,
+      "seed": 7,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "e262cd46cb689527f5435f672819bb0f1f104a9c29987f339f4e367fc0afd039"
+    },
+    {
+      "case_id": "N5_d0p9_seed7_fixed_live",
+      "grid_size": 5,
+      "density": 0.9,
+      "actual_density": 0.76,
+      "seed": 7,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "1b3807a2b2657d0f3e5033426b96b41268059ef856726713c4b20ca9cabccc97"
+    },
+    {
+      "case_id": "N5_d0p9_seed8_torus",
+      "grid_size": 5,
+      "density": 0.9,
+      "actual_density": 0.92,
+      "seed": 8,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "target_sha256": "ba72d958bd212f2232afe71afd5df8219d2b6c3fa88b35890ab3ce6e31ef3f6f"
+    },
+    {
+      "case_id": "N5_d0p9_seed8_fixed_live",
+      "grid_size": 5,
+      "density": 0.9,
+      "actual_density": 0.8,
+      "seed": 8,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "target_sha256": "2db3d8a4aef57663bb9a7bc17bbb3bee1b60e4ab4736d7d3bc6589c66c516029"
+    },
+    {
+      "case_id": "N5_d0p9_seed9_torus",
+      "grid_size": 5,
+      "density": 0.9,
+      "actual_density": 0.8,
+      "seed": 9,
+      "boundary": "torus",
+      "force_zero_corners": false,
+      "target_board": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "target_sha256": "b847b31002725824c5cf3caa61824d617accb253aa0286cce579b472fd7b1d7a"
+    },
+    {
+      "case_id": "N5_d0p9_seed9_fixed_live",
+      "grid_size": 5,
+      "density": 0.9,
+      "actual_density": 0.64,
+      "seed": 9,
+      "boundary": "fixed_live",
+      "force_zero_corners": true,
+      "target_board": [
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_sha256": "5115a0cc21279b141234f78399cdc322144c78b17a8c0ff7d13718365c329369"
+    }
+  ]
+}

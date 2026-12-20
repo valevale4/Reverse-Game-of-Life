@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "solver": "cadical300",
+  "timeout_seconds": 60,
+  "limit_per_dataset": null,
+  "seed": 42,
+  "datasets": [
+    {
+      "n": 5,
+      "condition": "fixed_live",
+      "source": "simulation/data_cnn_equal/N5/fixed_live/test.npz",
+      "source_sha256": "bba70cd95c06661237523c026dfface4ec87b1e7067803c43cd24403a09ec22c",
+      "available": 1012,
+      "selected": 1012
+    },
+    {
+      "n": 5,
+      "condition": "torus",
+      "source": "simulation/data_cnn_equal/N5/torus/test.npz",
+      "source_sha256": "02be23b0fce4f7078c9ee31dab9ee6e9d102f863809e78c71a528fd8f24ae248",
+      "available": 2004,
+      "selected": 2004
+    },
+    {
+      "n": 10,
+      "condition": "fixed_live",
+      "source": "simulation/data_cnn_equal/N10/fixed_live/test.npz",
+      "source_sha256": "2f294003a7d33194db3626f2730866ed735b66bdcecb01af23ba942340920c8a",
+      "available": 3367,
+      "selected": 3367
+    },
+    {
+      "n": 10,
+      "condition": "torus",
+      "source": "simulation/data_cnn_equal/N10/torus/test.npz",
+      "source_sha256": "90a1bff6e1fdce8f7b4ad18e09fe573a89bd7b7f5bb2dc8d23caceb4b31c6110",
+      "available": 3333,
+      "selected": 3333
+    },
+    {
+      "n": 15,
+      "condition": "fixed_live",
+      "source": "simulation/data_cnn_equal/N15/fixed_live/test.npz",
+      "source_sha256": "99ab39054332386f8b2a8ca5c6d23062302f563d072c745a93a58ae488e9a983",
+      "available": 3710,
+      "selected": 3710
+    },
+    {
+      "n": 15,
+      "condition": "torus",
+      "source": "simulation/data_cnn_equal/N15/torus/test.npz",
+      "source_sha256": "89c5865264a58d49fc2987e7c381826265ba7b7abe79bedf737f3e29f19dc0ba",
+      "available": 3756,
+      "selected": 3756
+    },
+    {
+      "n": 20,
+      "condition": "fixed_live",
+      "source": "simulation/data_cnn_equal/N20/fixed_live/test.npz",
+      "source_sha256": "063dd735d537911a6642bf01bf1aea6de9d1ed7d296c01739d9debdd3fb73377",
+      "available": 3897,
+      "selected": 3897
+    },
+    {
+      "n": 20,
+      "condition": "torus",
+      "source": "simulation/data_cnn_equal/N20/torus/test.npz",
+      "source_sha256": "ae91336c648fa48bc1922a661635d5fb71cdd7138ef0d9d504aa01c93942bee6",
+      "available": 3941,
+      "selected": 3941
+    }
+  ],
+  "python_version": "3.11.9",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "numpy_version": "2.4.6",
+  "pysat_version": "1.9.dev15",
+  "worker_count": 10,
+  "first_predecessor_only": true,
+  "encoding_sha256": "513aa37c5fe2f8daed1039097bb5e50ba5b06734bd812ad7f42a772d657e89d8",
+  "forward_sha256": "1c8789bd705e75d211e590f976abd1d39fa630f35096a9da3de87d7a9724c6c4",
+  "measurement_script_sha256": "86bfa3baa5c4b01544305b4110cef9d242be87f11061c930cc695e893191f343",
+  "data_helper_sha256": "e0a430e8a66c00723f8bece9547d91d4b1f476d24334abdb41dcacb9cb6f696b",
+  "fingerprint": "b44932554cbc1a1c6b0ebef8031c12b311a409a29cc3de852197a313d4fcd0b0",
+  "planned_boards": 25020
+}

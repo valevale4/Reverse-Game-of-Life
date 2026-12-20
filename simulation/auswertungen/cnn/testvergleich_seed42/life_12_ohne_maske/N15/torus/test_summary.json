@@ -1,0 +1,94 @@
+{
+  "cnn": {
+    "n": 3756,
+    "valid_boards": 1037,
+    "validity": 0.2760915867944622,
+    "mean_wrong_target_cells": 9.617678381256656,
+    "target_cell_accuracy": 0.9572547627499705,
+    "predecessor_label_cell_accuracy": 0.5706673766418175
+  },
+  "repeat_target_baseline": {
+    "n": 3756,
+    "valid_boards": 4,
+    "validity": 0.0010649627263045794,
+    "mean_wrong_target_cells": 41.35090521831736,
+    "target_cell_accuracy": 0.8162181990297006,
+    "predecessor_label_cell_accuracy": 0.5800780972665956
+  },
+  "zero_predecessor_baseline": {
+    "n": 3756,
+    "valid_boards": 0,
+    "validity": 0.0,
+    "mean_wrong_target_cells": 43.20047923322684,
+    "target_cell_accuracy": 0.8079978700745474,
+    "predecessor_label_cell_accuracy": 0.5640007099751508
+  },
+  "density_groups": [
+    {
+      "lower": 0.0,
+      "upper": 0.1,
+      "n": 1275,
+      "validity": 0.7709803921568628
+    },
+    {
+      "lower": 0.1,
+      "upper": 0.2,
+      "n": 676,
+      "validity": 0.07988165680473373
+    },
+    {
+      "lower": 0.2,
+      "upper": 0.3,
+      "n": 760,
+      "validity": 0.0
+    },
+    {
+      "lower": 0.3,
+      "upper": 0.4,
+      "n": 873,
+      "validity": 0.0
+    },
+    {
+      "lower": 0.4,
+      "upper": 0.5,
+      "n": 171,
+      "validity": 0.0
+    },
+    {
+      "lower": 0.5,
+      "upper": 0.6,
+      "n": 1,
+      "validity": 0.0
+    },
+    {
+      "lower": 0.6,
+      "upper": 0.7,
+      "n": 0,
+      "validity": null
+    },
+    {
+      "lower": 0.7,
+      "upper": 0.8,
+      "n": 0,
+      "validity": null
+    },
+    {
+      "lower": 0.8,
+      "upper": 0.9,
+      "n": 0,
+      "validity": null
+    },
+    {
+      "lower": 0.9,
+      "upper": 1.0,
+      "n": 0,
+      "validity": null
+    }
+  ],
+  "checkpoint_epoch": 99,
+  "checkpoint_sha256": "e3a1bdba7871cc13217c6fe0c70039ffba5349feef680bdb6056114126f9994a",
+  "evaluation_device": "cpu",
+  "evaluation_threads": 4,
+  "torch_version": "2.15.0+cpu",
+  "median_inference_and_check_seconds": 0.0006858500419184566
+}

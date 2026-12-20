@@ -1,0 +1,33 @@
+<!doctype html><html lang="de-CH"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reverse Game of Life – Kurzhandbuch</title>
+<style>
+body{font:16px/1.52 "Segoe UI",Arial,sans-serif;color:#18354b;margin:3em auto;max-width:950px;padding:0 4%}h1,h2,h3{line-height:1.15}h1{margin:.15em 0 .45em;font-size:2.25em}h2{margin:1.3em 0 .3em}h3{color:#006f66}p{margin:.45em 0}b,a,small,strong{color:#006f66}small{font-weight:bold;letter-spacing:.07em}img{width:100%;border:1px solid #cfdae1}figure{margin:1em 0}figcaption{font-size:.87em;color:#496779}article{border-left:4px solid #008077;padding-left:1.1em;margin:1.6em 0;break-inside:avoid}li{margin:.4em 0}@media print{body{font-size:10.5pt;margin:0;padding:0}figure{break-inside:avoid}section{break-before:page}img{max-height:92mm;object-fit:contain}}
+</style>
+<small>WIPRO &nbsp; / &nbsp; VALENTIN VOLLENWEIDER &nbsp; / &nbsp; KURZHANDBUCH</small>
+<h1>Reverse Game of Life</h1>
+<p>Finde ein Brett, das nach genau einem Life-Schritt das gewünschte Muster erzeugt. Es kann mehrere passende Vorgänger geben.</p>
+<h2>Einrichten und starten</h2>
+<ol><li>Das ZIP vollständig entpacken. Windows mit Python 3.11 (64 Bit), Tcl/Tk und Python Launcher verwenden.</li>
+<li>Im Ordner <b>Prototyp</b> einmal <b>Einrichten.bat</b> doppelklicken. Für die Installation und den Selbsttest sind Schreibrechte im Ordner und Internetzugang erforderlich.</li>
+<li>Mit <b>Start.bat</b> die Oberfläche öffnen. Ab jetzt ist kein Internetzugang mehr erforderlich. Hinweise bei Problemen stehen in <a href="README.md">README.md</a>.</li></ol>
+<figure><img src="Ansicht.png" alt="Links und rechts steht HSLU. In der Mitte liegt der vom CNN gefundene Vorgänger."><figcaption>Abbildung 1. Der erste Versuch unter Fixed Live nach Klick auf «CNN + Reparaturen».</figcaption></figure>
+<h2>Ergebnis lesen</h2>
+<p>Links steht das <b>Ziel</b>. Ein Klick schaltet eine Zelle um. Halte die linke Maustaste gedrückt und ziehe über das Zielbrett. Beginnst du auf einer leeren Zelle, zeichnest du lebende Zellen. Beginnst du auf einer lebenden Zelle, löschst du. Die Richtung bleibt bis zum Loslassen gleich. Die Mitte zeigt den <b>Vorgänger</b>. Rechts siehst du das Ergebnis seiner Vorwärtsprüfung. Vergleiche links und rechts. Grün bedeutet lebendig, Weiss tot und Orange markiert eine Abweichung. Nur null Fehler ergeben einen gültigen Vorgänger.</p>
+<p>«CNN + Reparaturen» berechnet drei Stufen. Wähle unten die gewünschte Stufe. Die Fehlerzahl gibt an, wie viele Zielzellen nach einem Life-Schritt noch falsch sind. Bei einem bereits gültigen Vorschlag bleibt das Brett unverändert.</p>
+<section><h2>Drei Beispiele für die Vorführung</h2>
+<article><h3>1. HSLU direkt mit dem CNN rekonstruieren</h3>
+<p>Wähle <b>Fixed Live</b>, Zwischenraum <b>2</b> und Randabstand <b>1</b>. Klicke auf «Schriftzug laden» und dann «CNN + Reparaturen». Wähle unten «CNN».</p>
+<p>Das 20×20-Modell erzeugt für das 7×20-Ziel einen gültigen Vorgänger. Alle 140 Zellen stimmen. Weder Zellkorrektur noch lokale Suche müssen etwas ändern.</p></article>
+<article><h3>2. Einen Fehler auf dem Torus beheben</h3>
+<p>Wechsle auf <b>Torus</b>, Zwischenraum <b>1</b> und Randabstand <b>2</b>. Lade den Schriftzug und starte «CNN + Reparaturen». Vergleiche die drei Schaltflächen unten.</p>
+<p>Auf dem 9×19-Brett stimmen zuerst 170 von 171 Zellen. Auch nach der Zellkorrektur bleibt ein Fehler. Die lokale SAT-Reparatur findet einen gültigen Vorgänger. Sie kann mehrere Zellen gemeinsam ändern.</p></article>
+<article><h3>3. Zeigen, dass kein Vorgänger existiert</h3>
+<p>Wähle <b>Fixed Live</b> und bei «Brettgrösse» die <b>5</b>. Drücke «Neues Quadrat». Aktiviere nur die Ecke oben links und starte «SAT global».</p>
+<p>Eine Ecke hat mindestens fünf lebende Aussennachbarn. Sie ist nach dem nächsten Schritt immer tot. Für dieses Ziel kann daher kein Vorgänger existieren. Ein erfolgloser CNN-Versuch allein könnte dies nicht beweisen.</p></article>
+<h2>Eigene Muster testen</h2>
+<p>Für eine kurze Prüfung wähle bei «Brettgrösse» die <b>3</b> und bei «Rand» <b>Torus</b>. Aktiviere die vier Ecken und klicke auf «SAT global». Das Muster bleibt nach einem Life-Schritt gleich und ist damit sein eigener Vorgänger. Wechsle zu <b>Fixed Live</b> und prüfe dasselbe Ziel erneut. Jetzt ist es unerreichbar. Für 3×3 ist «CNN + Reparaturen» deaktiviert, da für diese Grösse kein CNN trainiert wurde.</p>
+<p>Wähle neben «Rand» die Seitenlänge des Quadrats. «Neues Quadrat» setzt alle Zellen dieses Quadrats auf tot. «1 Life Schritt» entwickelt das aktuelle Brett um eine Generation weiter. Die HSLU-Einstellungen stehen rechts. Die Abstände gelten erst nach einem Klick auf «Schriftzug laden». Der Knopf zeigt kurz «✓ Geladen». Ein erneuter Klick stellt den Schriftzug auch nach manuellen Änderungen wieder her. Die Suche nach dem Vorgänger startest du separat. Bei jeder Änderung des Ziels oder der Randbedingung werden die bisherigen Resultate zurückgesetzt.</p>
+<p>Für ein <b>Zufallsziel</b> trägst du unter «Zieldichte ≈» den gewünschten Anteil lebender Zielzellen in Prozent ein (0 bis 100). Klicke dann auf «Zufallsziel» oder drücke im Eingabefeld die Eingabetaste. Die Anwendung sucht unter den Folgezuständen zufälliger Quadrate ein möglichst passendes Brett. Dadurch ist ein Vorgänger bekannt. Die tatsächliche Dichte steht oben rechts. Auf einem 5×5-Brett entspricht jede lebende Zelle vier Prozentpunkten. Auch die Life-Regeln können bestimmte Dichten ausschliessen.</p>
+<p>Beim Torus treffen gegenüberliegende Seiten aufeinander. Unter Fixed Live leben alle Zellen ausserhalb des Bretts dauerhaft. Die äusserste sichtbare Zellreihe gehört zum veränderlichen Brett.</p>
+<p>Nach 60 Sekunden bricht die Anwendung sie automatisch ab. Ein Abbruch, ein technischer Fehler oder eine erfolglose lokale Reparatur lässt die Existenz eines Vorgängers offen. Nur «SAT global» kann die Nichtexistenz nachweisen.</p></section></html>

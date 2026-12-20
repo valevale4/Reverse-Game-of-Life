@@ -1,0 +1,97 @@
+﻿n;rand;stufe;variante;bretter;gueltig;zellen;fehler
+5;torus;CNN;A;2004;457;50100;4786
+5;torus;CNN;B;2004;519;50100;4102
+5;torus;CNN;C;2004;727;50100;3014
+5;torus;CNN;D;2004;726;50100;2896
+5;torus;+ Zellkorrektur;A;2004;673;50100;2432
+5;torus;+ Zellkorrektur;B;2004;706;50100;2422
+5;torus;+ Zellkorrektur;C;2004;835;50100;2123
+5;torus;+ Zellkorrektur;D;2004;822;50100;2175
+5;torus;+ lokale SAT-Reparatur;A;2004;723;50100;2378
+5;torus;+ lokale SAT-Reparatur;B;2004;751;50100;2373
+5;torus;+ lokale SAT-Reparatur;C;2004;861;50100;2097
+5;torus;+ lokale SAT-Reparatur;D;2004;854;50100;2140
+5;fixed_live;CNN;A;1012;605;25300;607
+5;fixed_live;CNN;B;1012;575;25300;648
+5;fixed_live;CNN;C;1012;721;25300;369
+5;fixed_live;CNN;D;1012;767;25300;301
+5;fixed_live;+ Zellkorrektur;A;1012;806;25300;229
+5;fixed_live;+ Zellkorrektur;B;1012;822;25300;217
+5;fixed_live;+ Zellkorrektur;C;1012;837;25300;189
+5;fixed_live;+ Zellkorrektur;D;1012;895;25300;119
+5;fixed_live;+ lokale SAT-Reparatur;A;1012;848;25300;186
+5;fixed_live;+ lokale SAT-Reparatur;B;1012;853;25300;186
+5;fixed_live;+ lokale SAT-Reparatur;C;1012;862;25300;164
+5;fixed_live;+ lokale SAT-Reparatur;D;1012;918;25300;95
+10;torus;CNN;A;3333;975;333300;18275
+10;torus;CNN;B;3333;856;333300;19817
+10;torus;CNN;C;3333;1177;333300;13592
+10;torus;CNN;D;3333;1130;333300;14246
+10;torus;+ Zellkorrektur;A;3333;1273;333300;10422
+10;torus;+ Zellkorrektur;B;3333;1231;333300;10469
+10;torus;+ Zellkorrektur;C;3333;1378;333300;9567
+10;torus;+ Zellkorrektur;D;3333;1348;333300;9936
+10;torus;+ lokale SAT-Reparatur;A;3333;1797;333300;9652
+10;torus;+ lokale SAT-Reparatur;B;3333;1798;333300;9648
+10;torus;+ lokale SAT-Reparatur;C;3333;1849;333300;8917
+10;torus;+ lokale SAT-Reparatur;D;3333;1812;333300;9289
+10;fixed_live;CNN;A;3367;811;336700;14054
+10;fixed_live;CNN;B;3367;850;336700;12244
+10;fixed_live;CNN;C;3367;1250;336700;7764
+10;fixed_live;CNN;D;3367;938;336700;10121
+10;fixed_live;+ Zellkorrektur;A;3367;1363;336700;5530
+10;fixed_live;+ Zellkorrektur;B;3367;1378;336700;5068
+10;fixed_live;+ Zellkorrektur;C;3367;1633;336700;4045
+10;fixed_live;+ Zellkorrektur;D;3367;1156;336700;6344
+10;fixed_live;+ lokale SAT-Reparatur;A;3367;2355;336700;3899
+10;fixed_live;+ lokale SAT-Reparatur;B;3367;2409;336700;3452
+10;fixed_live;+ lokale SAT-Reparatur;C;3367;2532;336700;2712
+10;fixed_live;+ lokale SAT-Reparatur;D;3367;1957;336700;5058
+15;torus;CNN;A;3756;1137;845100;32421
+15;torus;CNN;B;3756;945;845100;42413
+15;torus;CNN;C;3756;1311;845100;26510
+15;torus;CNN;D;3756;1224;845100;29530
+15;torus;+ Zellkorrektur;A;3756;1404;845100;20859
+15;torus;+ Zellkorrektur;B;3756;1313;845100;22555
+15;torus;+ Zellkorrektur;C;3756;1509;845100;19756
+15;torus;+ Zellkorrektur;D;3756;1443;845100;20854
+15;torus;+ lokale SAT-Reparatur;A;3756;2105;845100;19211
+15;torus;+ lokale SAT-Reparatur;B;3756;2083;845100;20652
+15;torus;+ lokale SAT-Reparatur;C;3756;2140;845100;18251
+15;torus;+ lokale SAT-Reparatur;D;3756;2144;845100;19149
+15;fixed_live;CNN;A;3710;747;834750;32716
+15;fixed_live;CNN;B;3710;664;834750;36857
+15;fixed_live;CNN;C;3710;936;834750;22635
+15;fixed_live;CNN;D;3710;863;834750;26306
+15;fixed_live;+ Zellkorrektur;A;3710;1000;834750;17729
+15;fixed_live;+ Zellkorrektur;B;3710;1092;834750;16205
+15;fixed_live;+ Zellkorrektur;C;3710;1110;834750;14994
+15;fixed_live;+ Zellkorrektur;D;3710;1048;834750;16476
+15;fixed_live;+ lokale SAT-Reparatur;A;3710;1798;834750;15436
+15;fixed_live;+ lokale SAT-Reparatur;B;3710;2223;834750;12984
+15;fixed_live;+ lokale SAT-Reparatur;C;3710;1932;834750;12806
+15;fixed_live;+ lokale SAT-Reparatur;D;3710;1904;834750;14002
+20;torus;CNN;A;3941;1152;1576400;53665
+20;torus;CNN;B;3941;897;1576400;75235
+20;torus;CNN;C;3941;1310;1576400;45324
+20;torus;CNN;D;3941;1170;1576400;52453
+20;torus;+ Zellkorrektur;A;3941;1408;1576400;36553
+20;torus;+ Zellkorrektur;B;3941;1289;1576400;40148
+20;torus;+ Zellkorrektur;C;3941;1472;1576400;33875
+20;torus;+ Zellkorrektur;D;3941;1394;1576400;36869
+20;torus;+ lokale SAT-Reparatur;A;3941;2266;1576400;33485
+20;torus;+ lokale SAT-Reparatur;B;3941;2232;1576400;36394
+20;torus;+ lokale SAT-Reparatur;C;3941;2306;1576400;30998
+20;torus;+ lokale SAT-Reparatur;D;3941;2262;1576400;33718
+20;fixed_live;CNN;A;3897;743;1558800;61243
+20;fixed_live;CNN;B;3897;619;1558800;74014
+20;fixed_live;CNN;C;3897;968;1558800;40126
+20;fixed_live;CNN;D;3897;842;1558800;48817
+20;fixed_live;+ Zellkorrektur;A;3897;1000;1558800;34389
+20;fixed_live;+ Zellkorrektur;B;3897;972;1558800;33189
+20;fixed_live;+ Zellkorrektur;C;3897;1137;1558800;27851
+20;fixed_live;+ Zellkorrektur;D;3897;1035;1558800;30966
+20;fixed_live;+ lokale SAT-Reparatur;A;3897;1872;1558800;30791
+20;fixed_live;+ lokale SAT-Reparatur;B;3897;2181;1558800;27826
+20;fixed_live;+ lokale SAT-Reparatur;C;3897;1963;1558800;24742
+20;fixed_live;+ lokale SAT-Reparatur;D;3897;1953;1558800;27441

@@ -1,0 +1,9 @@
+# Prüfsummen in den Versuchsdaten beziehen sich auf die ursprünglichen Bytes.
+# Auch unter Windows beim Ein- und Auschecken keine Zeilenenden umwandeln.
+* -text
+*.pt binary
+*.npz binary
+*.npy binary
+*.png binary
+*.zip binary
+*.gz binary

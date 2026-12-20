@@ -1,0 +1,28 @@
+{
+  "n": 5,
+  "condition": "torus",
+  "variant": "C",
+  "seed": 42,
+  "depth": 12,
+  "width": 32,
+  "activation": "leaky_relu",
+  "negative_slope": 0.01,
+  "use_mask": true,
+  "batch_size": 128,
+  "lr": 0.001,
+  "objective": "rule",
+  "binary_weight": 0.01,
+  "epochs": 100,
+  "patience": 15,
+  "sources": {
+    "train": "e94f8fd81f41ff754416515dc15ed4e474a0e08145449ea31a3fd89c8083ae34",
+    "validation": "79973b9681034ffef6d5dea4774ebde8b8e4d912b03c8838ef78615e2c0fbba6",
+    "test": "02be23b0fce4f7078c9ee31dab9ee6e9d102f863809e78c71a528fd8f24ae248"
+  },
+  "torch": "2.11.0+cu128",
+  "device": "NVIDIA GeForce RTX 5070",
+  "examples": 32396,
+  "updates_per_epoch": 254,
+  "code_sha256": "cae28e2419a27a7f933c1f8c54b46e51fcc58cbbac81e80520cc5ada723f8f57",
+  "shifted": 242
+}

@@ -1,0 +1,151 @@
+﻿Grösse;Rand;Zieldichte in %;Bretter;Verfahren;gültig;gültig %;richtige Zielzellen %
+alle;beide;0–<10;6151;CNN;5516;89.676;99.944
+alle;beide;0–<10;6151;+ Zellkorrektur;5906;96.017;99.982
+alle;beide;0–<10;6151;+ lokale SAT-Reparatur;6149;99.967;100.0
+alle;beide;10–<20;5545;CNN;1608;28.999;98.789
+alle;beide;10–<20;5545;+ Zellkorrektur;2326;41.948;99.239
+alle;beide;10–<20;5545;+ lokale SAT-Reparatur;4719;85.104;99.69
+alle;beide;20–<30;7362;CNN;1041;14.14;96.339
+alle;beide;20–<30;7362;+ Zellkorrektur;1384;18.799;97.523
+alle;beide;20–<30;7362;+ lokale SAT-Reparatur;3160;42.923;97.896
+alle;beide;30–<40;4667;CNN;171;3.664;92.952
+alle;beide;30–<40;4667;+ Zellkorrektur;218;4.671;94.803
+alle;beide;30–<40;4667;+ lokale SAT-Reparatur;337;7.221;94.824
+alle;beide;≥40;1295;CNN;64;4.942;89.375
+alle;beide;≥40;1295;+ Zellkorrektur;77;5.946;91.979
+alle;beide;≥40;1295;+ lokale SAT-Reparatur;80;6.178;91.981
+10 bis 20;beide;0–<10;6098;CNN;5467;89.652;99.945
+10 bis 20;beide;0–<10;6098;+ Zellkorrektur;5853;95.982;99.982
+10 bis 20;beide;0–<10;6098;+ lokale SAT-Reparatur;6096;99.967;100.0
+10 bis 20;beide;10–<20;5038;CNN;1164;23.104;98.782
+10 bis 20;beide;10–<20;5038;+ Zellkorrektur;1844;36.602;99.234
+10 bis 20;beide;10–<20;5038;+ lokale SAT-Reparatur;4234;84.041;99.688
+10 bis 20;beide;20–<30;6182;CNN;311;5.031;96.307
+10 bis 20;beide;20–<30;6182;+ Zellkorrektur;517;8.363;97.496
+10 bis 20;beide;20–<30;6182;+ lokale SAT-Reparatur;2256;36.493;97.874
+10 bis 20;beide;30–<40;4110;CNN;10;0.243;92.937
+10 bis 20;beide;30–<40;4110;+ Zellkorrektur;25;0.608;94.788
+10 bis 20;beide;30–<40;4110;+ lokale SAT-Reparatur;136;3.309;94.808
+10 bis 20;beide;≥40;576;CNN;0;0.0;89.354
+10 bis 20;beide;≥40;576;+ Zellkorrektur;0;0.0;91.926
+10 bis 20;beide;≥40;576;+ lokale SAT-Reparatur;0;0.0;91.926
+5;torus;0–<10;31;CNN;31;100.0;100.0
+5;torus;0–<10;31;+ Zellkorrektur;31;100.0;100.0
+5;torus;0–<10;31;+ lokale SAT-Reparatur;31;100.0;100.0
+5;torus;10–<20;263;CNN;252;95.817;99.833
+5;torus;10–<20;263;+ Zellkorrektur;260;98.859;99.954
+5;torus;10–<20;263;+ lokale SAT-Reparatur;261;99.24;99.97
+5;torus;20–<30;584;CNN;318;54.452;97.445
+5;torus;20–<30;584;+ Zellkorrektur;382;65.411;98.466
+5;torus;20–<30;584;+ lokale SAT-Reparatur;399;68.322;98.582
+5;torus;30–<40;426;CNN;76;17.84;92.967
+5;torus;30–<40;426;+ Zellkorrektur;101;23.709;95.164
+5;torus;30–<40;426;+ lokale SAT-Reparatur;106;24.883;95.211
+5;torus;≥40;700;CNN;50;7.143;89.251
+5;torus;≥40;700;+ Zellkorrektur;61;8.714;92.109
+5;torus;≥40;700;+ lokale SAT-Reparatur;64;9.143;92.126
+5;fixed_live;0–<10;22;CNN;18;81.818;99.273
+5;fixed_live;0–<10;22;+ Zellkorrektur;22;100.0;100.0
+5;fixed_live;0–<10;22;+ lokale SAT-Reparatur;22;100.0;100.0
+5;fixed_live;10–<20;244;CNN;192;78.689;99.033
+5;fixed_live;10–<20;244;+ Zellkorrektur;222;90.984;99.607
+5;fixed_live;10–<20;244;+ lokale SAT-Reparatur;224;91.803;99.639
+5;fixed_live;20–<30;596;CNN;412;69.128;98.436
+5;fixed_live;20–<30;596;+ Zellkorrektur;485;81.376;99.221
+5;fixed_live;20–<30;596;+ lokale SAT-Reparatur;505;84.732;99.356
+5;fixed_live;30–<40;131;CNN;85;64.885;97.954
+5;fixed_live;30–<40;131;+ Zellkorrektur;92;70.229;98.626
+5;fixed_live;30–<40;131;+ lokale SAT-Reparatur;95;72.519;98.718
+5;fixed_live;≥40;19;CNN;14;73.684;98.737
+5;fixed_live;≥40;19;+ Zellkorrektur;16;84.211;99.158
+5;fixed_live;≥40;19;+ lokale SAT-Reparatur;16;84.211;99.158
+10;torus;0–<10;841;CNN;797;94.768;99.936
+10;torus;0–<10;841;+ Zellkorrektur;831;98.811;99.986
+10;torus;0–<10;841;+ lokale SAT-Reparatur;841;100.0;100.0
+10;torus;10–<20;686;CNN;346;50.437;99.168
+10;torus;10–<20;686;+ Zellkorrektur;471;68.659;99.599
+10;torus;10–<20;686;+ lokale SAT-Reparatur;676;98.542;99.962
+10;torus;20–<30;734;CNN;33;4.496;96.151
+10;torus;20–<30;734;+ Zellkorrektur;73;9.946;97.343
+10;torus;20–<30;734;+ lokale SAT-Reparatur;310;42.234;97.828
+10;torus;30–<40;775;CNN;1;0.129;91.608
+10;torus;30–<40;775;+ Zellkorrektur;3;0.387;93.952
+10;torus;30–<40;775;+ lokale SAT-Reparatur;22;2.839;93.995
+10;torus;≥40;297;CNN;0;0.0;87.751
+10;torus;≥40;297;+ Zellkorrektur;0;0.0;91.101
+10;torus;≥40;297;+ lokale SAT-Reparatur;0;0.0;91.101
+10;fixed_live;0–<10;632;CNN;590;93.354;99.91
+10;fixed_live;0–<10;632;+ Zellkorrektur;625;98.892;99.989
+10;fixed_live;0–<10;632;+ lokale SAT-Reparatur;632;100.0;100.0
+10;fixed_live;10–<20;869;CNN;381;43.843;98.785
+10;fixed_live;10–<20;869;+ Zellkorrektur;568;65.362;99.516
+10;fixed_live;10–<20;869;+ lokale SAT-Reparatur;839;96.548;99.915
+10;fixed_live;20–<30;1466;CNN;270;18.417;96.903
+10;fixed_live;20–<30;1466;+ Zellkorrektur;418;28.513;98.387
+10;fixed_live;20–<30;1466;+ lokale SAT-Reparatur;954;65.075;98.959
+10;fixed_live;30–<40;393;CNN;9;2.29;94.725
+10;fixed_live;30–<40;393;+ Zellkorrektur;22;5.598;96.883
+10;fixed_live;30–<40;393;+ lokale SAT-Reparatur;107;27.226;97.242
+10;fixed_live;≥40;7;CNN;0;0.0;94.571
+10;fixed_live;≥40;7;+ Zellkorrektur;0;0.0;96.0
+10;fixed_live;≥40;7;+ lokale SAT-Reparatur;0;0.0;96.0
+15;torus;0–<10;1275;CNN;1144;89.725;99.938
+15;torus;0–<10;1275;+ Zellkorrektur;1230;96.471;99.983
+15;torus;0–<10;1275;+ lokale SAT-Reparatur;1275;100.0;100.0
+15;torus;10–<20;676;CNN;165;24.408;99.1
+15;torus;10–<20;676;+ Zellkorrektur;271;40.089;99.469
+15;torus;10–<20;676;+ lokale SAT-Reparatur;639;94.527;99.936
+15;torus;20–<30;760;CNN;2;0.263;96.395
+15;torus;20–<30;760;+ Zellkorrektur;8;1.053;97.396
+15;torus;20–<30;760;+ lokale SAT-Reparatur;225;29.605;97.832
+15;torus;30–<40;873;CNN;0;0.0;92.443
+15;torus;30–<40;873;+ Zellkorrektur;0;0.0;94.219
+15;torus;30–<40;873;+ lokale SAT-Reparatur;1;0.115;94.219
+15;torus;≥40;172;CNN;0;0.0;89.78
+15;torus;≥40;172;+ Zellkorrektur;0;0.0;92.013
+15;torus;≥40;172;+ lokale SAT-Reparatur;0;0.0;92.013
+15;fixed_live;0–<10;895;CNN;802;89.609;99.937
+15;fixed_live;0–<10;895;+ Zellkorrektur;853;95.307;99.977
+15;fixed_live;0–<10;895;+ lokale SAT-Reparatur;895;100.0;100.0
+15;fixed_live;10–<20;1014;CNN;129;12.722;98.423
+15;fixed_live;10–<20;1014;+ Zellkorrektur;241;23.767;98.956
+15;fixed_live;10–<20;1014;+ lokale SAT-Reparatur;702;69.231;99.416
+15;fixed_live;20–<30;1330;CNN;5;0.376;95.934
+15;fixed_live;20–<30;1330;+ Zellkorrektur;16;1.203;97.338
+15;fixed_live;20–<30;1330;+ lokale SAT-Reparatur;332;24.962;97.699
+15;fixed_live;30–<40;468;CNN;0;0.0;93.641
+15;fixed_live;30–<40;468;+ Zellkorrektur;0;0.0;95.667
+15;fixed_live;30–<40;468;+ lokale SAT-Reparatur;3;0.641;95.68
+15;fixed_live;≥40;3;CNN;0;0.0;93.333
+15;fixed_live;≥40;3;+ Zellkorrektur;0;0.0;94.37
+15;fixed_live;≥40;3;+ lokale SAT-Reparatur;0;0.0;94.37
+20;torus;0–<10;1449;CNN;1248;86.128;99.95
+20;torus;0–<10;1449;+ Zellkorrektur;1354;93.444;99.98
+20;torus;0–<10;1449;+ lokale SAT-Reparatur;1449;100.0;100.0
+20;torus;10–<20;698;CNN;62;8.883;98.992
+20;torus;10–<20;698;+ Zellkorrektur;118;16.905;99.356
+20;torus;10–<20;698;+ lokale SAT-Reparatur;644;92.264;99.901
+20;torus;20–<30;731;CNN;0;0.0;96.773
+20;torus;20–<30;731;+ Zellkorrektur;0;0.0;97.63
+20;torus;20–<30;731;+ lokale SAT-Reparatur;211;28.865;98.049
+20;torus;30–<40;967;CNN;0;0.0;92.522
+20;torus;30–<40;967;+ Zellkorrektur;0;0.0;94.289
+20;torus;30–<40;967;+ lokale SAT-Reparatur;2;0.207;94.294
+20;torus;≥40;96;CNN;0;0.0;89.961
+20;torus;≥40;96;+ Zellkorrektur;0;0.0;92.333
+20;torus;≥40;96;+ lokale SAT-Reparatur;0;0.0;92.333
+20;fixed_live;0–<10;1006;CNN;886;88.072;99.953
+20;fixed_live;0–<10;1006;+ Zellkorrektur;960;95.427;99.984
+20;fixed_live;0–<10;1006;+ lokale SAT-Reparatur;1004;99.801;99.999
+20;fixed_live;10–<20;1095;CNN;81;7.397;98.665
+20;fixed_live;10–<20;1095;+ Zellkorrektur;175;15.982;99.105
+20;fixed_live;10–<20;1095;+ lokale SAT-Reparatur;734;67.032;99.521
+20;fixed_live;20–<30;1161;CNN;1;0.086;96.057
+20;fixed_live;20–<30;1161;+ Zellkorrektur;2;0.172;97.293
+20;fixed_live;20–<30;1161;+ lokale SAT-Reparatur;224;19.294;97.556
+20;fixed_live;30–<40;634;CNN;0;0.0;93.788
+20;fixed_live;30–<40;634;+ Zellkorrektur;0;0.0;95.554
+20;fixed_live;30–<40;634;+ lokale SAT-Reparatur;1;0.158;95.556
+20;fixed_live;≥40;1;CNN;0;0.0;93.0
+20;fixed_live;≥40;1;+ Zellkorrektur;0;0.0;94.5
+20;fixed_live;≥40;1;+ lokale SAT-Reparatur;0;0.0;94.5

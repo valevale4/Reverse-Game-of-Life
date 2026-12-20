@@ -1,0 +1,15 @@
+Variante C – Einzeltraining mit 32’396 verschiedenen Zielen je Grösse und Rand
+
+Zweck
+A und C vergleichen die Zahl der Beispiele beim Einzeltraining. C und D vergleichen bei jeweils 32’396 Beispielen pro Modell die Spezialisierung auf eine Grösse mit dem gemeinsamen Training. Die insgesamt verfügbare Zahl an Zielen über alle Modelle unterscheidet sich. Die Zahl der Trainingsschritte ist zusätzlich auszuweisen. Bei Batchgrösse 128 hat C 254 Batches pro Epoche und D wegen der vier getrennten Grössen 256. Ein Vergleich bei gleichen Schritten und eine Wiederholung mit weiteren Seeds würden die Interpretation absichern.
+
+Auswahl
+Die bisherigen 8’099 Trainingspaare aus A bilden den Anfang jedes Trainingsbestands. Die 24’297 zusätzlichen Ziele entstehen jeweils aus neu gezogenen Vorgängern mit Startwahrscheinlichkeiten 0,1 bis 0,9 und einem exakten Life-Schritt. Gleiche Kandidaten werden für beide Randbedingungen ausgewertet. Je Startwahrscheinlichkeit wurden 10’000 Kandidaten gezogen, bei 5×5 wegen der vielen Duplikate 80’000. Die Startwahrscheinlichkeit ist von der tatsächlichen Zieldichte zu unterscheiden. Pro Rand und Grösse bleibt jedes Ziel höchstens einmal enthalten. Ziele der bisherigen Validierung und Tests beider Ränder bleiben ausgeschlossen. Die ursprünglichen Validierungs- und Testdateien wurden unverändert übernommen.
+
+Die Ziehung erfolgt ohne Zurücklegen nach der Dichte des Zielbretts in Zehntelklassen. Die Sollzahl jeder Klasse beträgt das Vierfache des bisherigen Bestands. Das erhält die Aufgabenverteilung besser als eine gleich grosse Quote je Startwahrscheinlichkeit. Nicht verfügbare Plätze wandern in die nächstgelegene Klasse mit freien Kandidaten. Die tatsächlichen Zahlen und Prüfsummen stehen in manifest.json. Alle 259’168 Trainingspaare wurden vorwärts geprüft.
+
+Auswertung
+Für 10×10, 15×15 und 20×20 stimmen die Klassenzahlen exakt mit den Sollwerten überein. Diese sechs Gruppen bilden den Hauptvergleich. Die mittleren Dichten können innerhalb der Klassen leicht abweichen. Bei 5×5 mussten auf dem Torus 242 Plätze und unter Fixed Live 3’781 Plätze umverteilt werden. Diese beiden Gruppen separat ausweisen. Der Einfluss der Datenmenge lässt sich dort nicht von der veränderten Verteilung trennen. Auch bei grösseren Brettern garantiert die gleiche Dichteverteilung keine identische Schwierigkeit.
+
+Erzeugung im Ordner simulation mit python prepare_control_C.py --output NEUER_ORDNER
+Für die ersten 8’099 Zeilen verweist original_train_index auf den Bestand A. Für die Zusatzbeispiele bezeichnet new_candidate_index die Zeile im neuen Kandidatenstrom. Die jeweils andere Spalte enthält den Wert -1. Zufallsstartwert 12026. Die Erzeugung benötigt keine HSLU-Ziele und keine Modellvorhersagen.

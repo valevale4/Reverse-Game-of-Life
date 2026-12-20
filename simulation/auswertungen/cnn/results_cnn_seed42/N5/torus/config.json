@@ -1,0 +1,50 @@
+{
+  "mode": "train",
+  "input": [
+    "data_cnn_equal"
+  ],
+  "sizes": [
+    5,
+    10,
+    15,
+    20
+  ],
+  "conditions": [
+    "torus",
+    "fixed_live"
+  ],
+  "output_dir": "results_cnn_seed42",
+  "seed": 42,
+  "epochs": 100,
+  "patience": 15,
+  "batch_size": 128,
+  "width": 32,
+  "depth": 12,
+  "lr": 0.001,
+  "device": "cpu",
+  "threads": 4,
+  "n": 5,
+  "condition": "torus",
+  "input_folder": "simulation/data_cnn_equal/N5/torus",
+  "torch_version": "2.15.0+cpu",
+  "numpy_version": "2.4.6",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "parameters": 102369,
+  "sources": {
+    "train": "96cc7f37aa08e01cb95e160b06592bc7c162629e5745f97fb1813a12b6e85b8b",
+    "validation": "79973b9681034ffef6d5dea4774ebde8b8e4d912b03c8838ef78615e2c0fbba6",
+    "test": "02be23b0fce4f7078c9ee31dab9ee6e9d102f863809e78c71a528fd8f24ae248"
+  },
+  "code_sha256": {
+    "run_cnn.py": "864aca571fcf0e809ecdb094a248d0ef3eb728ac12fd52e0f21db23decf248bb",
+    "cnn.py": "b499c2246657d58614a246ec3b8c5a02ab97344f2ae58e35a084b349cade153e",
+    "core.py": "1c8789bd705e75d211e590f976abd1d39fa630f35096a9da3de87d7a9724c6c4",
+    "experiment_data.py": "e0a430e8a66c00723f8bece9547d91d4b1f476d24334abdb41dcacb9cb6f696b"
+  },
+  "split_counts": {
+    "train": 8099,
+    "validation": 2008,
+    "test": 2004
+  }
+}

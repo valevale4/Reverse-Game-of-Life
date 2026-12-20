@@ -1,0 +1,17 @@
+﻿Rand;Buchstabenabstand;Randabstand;Brett;Zellen;Fehler CNN;Fehler Zellkorrektur;Fehler lokal;Status;SAT-Versuche
+torus;2;1;7x20;140;6;4;4;LOCAL_UNSAT;1
+torus;2;2;9x22;198;2;2;0;REPAIRED;2
+torus;2;3;11x24;264;2;2;0;REPAIRED;1
+torus;2;4;13x26;338;2;2;0;REPAIRED;2
+torus;1;1;7x17;119;5;3;3;LOCAL_UNSAT;2
+torus;1;2;9x19;171;1;1;0;REPAIRED;2
+torus;1;3;11x21;231;3;2;0;REPAIRED;2
+torus;1;4;13x23;299;3;2;0;REPAIRED;2
+fixed_live;2;1;7x20;140;0;0;0;ALREADY_VALID;0
+fixed_live;2;2;9x22;198;1;0;0;REPAIRED;0
+fixed_live;2;3;11x24;264;0;0;0;ALREADY_VALID;0
+fixed_live;2;4;13x26;338;1;1;0;REPAIRED;2
+fixed_live;1;1;7x17;119;3;2;2;LOCAL_UNSAT;2
+fixed_live;1;2;9x19;171;2;2;0;REPAIRED;2
+fixed_live;1;3;11x21;231;2;2;0;REPAIRED;2
+fixed_live;1;4;13x23;299;2;2;0;REPAIRED;2

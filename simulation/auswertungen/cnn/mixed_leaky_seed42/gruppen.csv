@@ -1,0 +1,25 @@
+﻿rand;n;variante;bretter;einzeln;gemeinsam;zellen;fehler_einzeln;fehler_gemeinsam
+torus;5;Leaky ReLU;2004;457;726;50100;4786;2896
+torus;5;+ Zellkorrektur;2004;673;822;50100;2432;2175
+torus;5;+ lokale SAT-Reparatur;2004;723;854;50100;2378;2140
+torus;10;Leaky ReLU;3333;975;1130;333300;18275;14246
+torus;10;+ Zellkorrektur;3333;1273;1348;333300;10422;9936
+torus;10;+ lokale SAT-Reparatur;3333;1797;1812;333300;9652;9289
+torus;15;Leaky ReLU;3756;1137;1224;845100;32421;29530
+torus;15;+ Zellkorrektur;3756;1404;1443;845100;20859;20854
+torus;15;+ lokale SAT-Reparatur;3756;2105;2144;845100;19211;19149
+torus;20;Leaky ReLU;3941;1152;1170;1576400;53665;52453
+torus;20;+ Zellkorrektur;3941;1408;1394;1576400;36553;36869
+torus;20;+ lokale SAT-Reparatur;3941;2266;2262;1576400;33485;33718
+fixed_live;5;Leaky ReLU;1012;605;767;25300;607;301
+fixed_live;5;+ Zellkorrektur;1012;806;895;25300;229;119
+fixed_live;5;+ lokale SAT-Reparatur;1012;848;918;25300;186;95
+fixed_live;10;Leaky ReLU;3367;811;938;336700;14054;10121
+fixed_live;10;+ Zellkorrektur;3367;1363;1156;336700;5530;6344
+fixed_live;10;+ lokale SAT-Reparatur;3367;2355;1957;336700;3899;5058
+fixed_live;15;Leaky ReLU;3710;747;863;834750;32716;26306
+fixed_live;15;+ Zellkorrektur;3710;1000;1048;834750;17729;16476
+fixed_live;15;+ lokale SAT-Reparatur;3710;1798;1904;834750;15436;14002
+fixed_live;20;Leaky ReLU;3897;743;842;1558800;61243;48817
+fixed_live;20;+ Zellkorrektur;3897;1000;1035;1558800;34389;30966
+fixed_live;20;+ lokale SAT-Reparatur;3897;1872;1953;1558800;30791;27441

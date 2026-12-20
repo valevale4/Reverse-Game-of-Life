@@ -1,0 +1,76 @@
+{
+  "model_size": 20,
+  "gaps": [
+    2,
+    1
+  ],
+  "margin": 1,
+  "glyphs": {
+    "H": [
+      "101",
+      "101",
+      "111",
+      "101",
+      "101"
+    ],
+    "S": [
+      "111",
+      "100",
+      "111",
+      "001",
+      "111"
+    ],
+    "L": [
+      "100",
+      "100",
+      "100",
+      "100",
+      "111"
+    ],
+    "U": [
+      "101",
+      "101",
+      "101",
+      "101",
+      "111"
+    ]
+  },
+  "attempts_per_case": 1,
+  "threshold": 0.5,
+  "max_flips": 32,
+  "radii": [
+    1,
+    2,
+    3
+  ],
+  "max_free_fraction": 0.5,
+  "local_conflicts": 100,
+  "local_solver": "glucose3",
+  "timeout_seconds": 60,
+  "global_fallback": false,
+  "retrained": false,
+  "conditions": [
+    "torus",
+    "fixed_live"
+  ],
+  "checkpoints": {
+    "torus": {
+      "path": "simulation/auswertungen/cnn/results_cnn_leaky_seed42/N20/torus/best.pt",
+      "sha256": "e0cf26d1ca902058d918ecb3ca33604dc06109db7eb142a1833c323d10a45c7e"
+    },
+    "fixed_live": {
+      "path": "simulation/auswertungen/cnn/results_cnn_leaky_seed42/N20/fixed_live/best.pt",
+      "sha256": "2a04b856332dc1506d59acbe89d2d2961c8b97504134f5b1b45703f7a608fdf3"
+    }
+  },
+  "code_sha256": {
+    "run_hslu_cnn.py": "b2e519a1f92772053f9998ff058848f7624e772baec7eaf1150d6268b8f9fa86",
+    "cnn.py": "04d0a653b74eb332ad2cbb32df66ee20f8780f94f2e9e52e4813994b7e5c73e0",
+    "cell_repair.py": "61540fc9bff82b7811ec42ccb57ad1b4da11bc309d0f57a36f150530e90fb0a5",
+    "local_repair_v2.py": "129043b2f7c414178ed4c862cc49d51d1cd35b2364ebf5ea4ff497f3a6029abb",
+    "restricted_encoding.py": "9b7c0c22de570156590ff560e4722af9d218de485490aedc626b3d3e2c40000f",
+    "rect_grid.py": "1a7cd5f084a6f8c2566272e368535fd3484efd5c2ef1fdd205e848b30d0d25c9",
+    "local_repair.py": "674e05f70b2be689a0e77a1b2e89ff388cb7c1b2f66858d33150aebbaf2f1114",
+    "run_hslu_cases.py": "14e5d0638bbf95f8c05f02586ef2646ed9e0462f0ec34a8a7b48ad83e4796cf4"
+  }
+}

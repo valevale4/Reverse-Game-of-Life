@@ -1,0 +1,6 @@
+{
+  "epochs_completed": 100,
+  "training_seconds": 1413.9781593000516,
+  "best_validation_validity": 0.29031440162271804,
+  "test_evaluated": false
+}

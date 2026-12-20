@@ -1,0 +1,41 @@
+[
+  {
+    "variante": "Leaky ReLU",
+    "bretter": 25020,
+    "einzeln": 6627,
+    "gemeinsam": 7660,
+    "zellen": 5560450,
+    "fehler_einzeln": 217767,
+    "fehler_gemeinsam": 184670,
+    "quote_einzeln": 26.486810551558754,
+    "genauigkeit_einzeln": 96.08364430936345,
+    "quote_gemeinsam": 30.61550759392486,
+    "genauigkeit_gemeinsam": 96.67886591912524
+  },
+  {
+    "variante": "+ Zellkorrektur",
+    "bretter": 25020,
+    "einzeln": 8927,
+    "gemeinsam": 9141,
+    "zellen": 5560450,
+    "fehler_einzeln": 128143,
+    "fehler_gemeinsam": 123739,
+    "quote_einzeln": 35.67945643485212,
+    "genauigkeit_einzeln": 97.69545630299706,
+    "quote_gemeinsam": 36.534772182254194,
+    "genauigkeit_gemeinsam": 97.77465852583873
+  },
+  {
+    "variante": "+ lokale SAT-Reparatur",
+    "bretter": 25020,
+    "einzeln": 13764,
+    "gemeinsam": 13804,
+    "zellen": 5560450,
+    "fehler_einzeln": 115038,
+    "fehler_gemeinsam": 110892,
+    "quote_einzeln": 55.01199040767386,
+    "genauigkeit_einzeln": 97.93113866683451,
+    "quote_gemeinsam": 55.171862509992,
+    "genauigkeit_gemeinsam": 98.00570097743888
+  }
+]

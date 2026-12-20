@@ -1,0 +1,45 @@
+# Python-Umgebungen, lokale Paket- und Testdaten
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+build/
+dist/
+
+# Editor, Betriebssystem und lokale Konfiguration
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.tmp
+~$*
+/tmp/
+/lokal/
+/simulation/lokal/
+
+# Die Rohdaten liegen bereits in den versionierten ZIP-Dateien.
+/simulation/auswertungen/bruteforce/results/
+/simulation/auswertungen/bruteforce/results_batch/
+/simulation/auswertungen/results_density/bruteforce/
+/simulation/auswertungen/results_density/sat/
+/simulation/auswertungen/results_density_classification/bruteforce/
+/simulation/auswertungen/results_density_classification/sat/
+/simulation/auswertungen/sat/results_sat_measurements_w10/records/
+/simulation/auswertungen/sat/results_sat_N*/
+/simulation/auswertungen/cnn/leaky_repair_final_seed42/paired.csv
+/simulation/auswertungen/cnn/leaky_repair_final_seed42/greedy/records/
+/simulation/auswertungen/cnn/leaky_repair_final_seed42/greedy_local/records/

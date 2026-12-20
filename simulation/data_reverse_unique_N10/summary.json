@@ -1,0 +1,477 @@
+{
+  "schema_version": 2,
+  "n": 10,
+  "count_per_source_probability": 5000,
+  "source_probabilities": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9
+  ],
+  "generation_seed": 42,
+  "split_seed": 2026,
+  "requested_split_fractions": {
+    "train": 0.8,
+    "validation": 0.1,
+    "test": 0.1
+  },
+  "numpy_version": "2.4.6",
+  "rng": "PCG64/SeedSequence",
+  "forward_steps": 1,
+  "burn_in": 0,
+  "duplicates": "one sampled predecessor per exact target per boundary",
+  "split_method": "unique targets stratified by target density and boundary membership",
+  "conditions": {
+    "torus": {
+      "generated": {
+        "samples": 45000,
+        "unique_targets": 33353,
+        "empty_targets": 8632,
+        "mean_target_density": 0.16044533333333333,
+        "mean_predecessor_density": 0.5002448888888889,
+        "source_probability_counts": {
+          "0.1": 5000,
+          "0.2": 5000,
+          "0.3": 5000,
+          "0.4": 5000,
+          "0.5": 5000,
+          "0.6": 5000,
+          "0.7": 5000,
+          "0.8": 5000,
+          "0.9": 5000
+        },
+        "target_density_bin_edges": [
+          0.0,
+          0.1,
+          0.2,
+          0.30000000000000004,
+          0.4,
+          0.5,
+          0.6000000000000001,
+          0.7000000000000001,
+          0.8,
+          0.9,
+          1.0
+        ],
+        "target_density_histogram": [
+          20067,
+          6863,
+          7340,
+          7753,
+          2781,
+          195,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "duplicates_removed": 11647,
+      "total": {
+        "samples": 33353,
+        "unique_targets": 33353,
+        "empty_targets": 1,
+        "mean_target_density": 0.21522022007015862,
+        "mean_predecessor_density": 0.4192345516145474,
+        "source_probability_counts": {
+          "0.1": 3263,
+          "0.2": 4975,
+          "0.3": 5000,
+          "0.4": 5000,
+          "0.5": 5000,
+          "0.6": 4968,
+          "0.7": 4062,
+          "0.8": 1062,
+          "0.9": 23
+        },
+        "target_density_bin_edges": [
+          0.0,
+          0.1,
+          0.2,
+          0.30000000000000004,
+          0.4,
+          0.5,
+          0.6000000000000001,
+          0.7000000000000001,
+          0.8,
+          0.9,
+          1.0
+        ],
+        "target_density_histogram": [
+          8420,
+          6863,
+          7340,
+          7753,
+          2781,
+          195,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "splits": {
+        "train": {
+          "samples": 26684,
+          "unique_targets": 26684,
+          "empty_targets": 1,
+          "mean_target_density": 0.2151581472043172,
+          "mean_predecessor_density": 0.41900127417178834,
+          "source_probability_counts": {
+            "0.1": 2629,
+            "0.2": 3971,
+            "0.3": 3995,
+            "0.4": 4024,
+            "0.5": 3989,
+            "0.6": 3973,
+            "0.7": 3231,
+            "0.8": 858,
+            "0.9": 14
+          },
+          "target_density_bin_edges": [
+            0.0,
+            0.1,
+            0.2,
+            0.30000000000000004,
+            0.4,
+            0.5,
+            0.6000000000000001,
+            0.7000000000000001,
+            0.8,
+            0.9,
+            1.0
+          ],
+          "target_density_histogram": [
+            6736,
+            5491,
+            5872,
+            6203,
+            2225,
+            156,
+            1,
+            0,
+            0,
+            0
+          ],
+          "sample_fraction": 0.800047971696699
+        },
+        "validation": {
+          "samples": 3336,
+          "unique_targets": 3336,
+          "empty_targets": 0,
+          "mean_target_density": 0.21532374100719426,
+          "mean_predecessor_density": 0.42279676258992804,
+          "source_probability_counts": {
+            "0.1": 307,
+            "0.2": 509,
+            "0.3": 480,
+            "0.4": 497,
+            "0.5": 520,
+            "0.6": 492,
+            "0.7": 426,
+            "0.8": 100,
+            "0.9": 5
+          },
+          "target_density_bin_edges": [
+            0.0,
+            0.1,
+            0.2,
+            0.30000000000000004,
+            0.4,
+            0.5,
+            0.6000000000000001,
+            0.7000000000000001,
+            0.8,
+            0.9,
+            1.0
+          ],
+          "target_density_histogram": [
+            843,
+            686,
+            734,
+            775,
+            278,
+            20,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sample_fraction": 0.1000209876173058
+        },
+        "test": {
+          "samples": 3333,
+          "unique_targets": 3333,
+          "empty_targets": 0,
+          "mean_target_density": 0.2156135613561356,
+          "mean_predecessor_density": 0.4175367536753675,
+          "source_probability_counts": {
+            "0.1": 327,
+            "0.2": 495,
+            "0.3": 525,
+            "0.4": 479,
+            "0.5": 491,
+            "0.6": 503,
+            "0.7": 405,
+            "0.8": 104,
+            "0.9": 4
+          },
+          "target_density_bin_edges": [
+            0.0,
+            0.1,
+            0.2,
+            0.30000000000000004,
+            0.4,
+            0.5,
+            0.6000000000000001,
+            0.7000000000000001,
+            0.8,
+            0.9,
+            1.0
+          ],
+          "target_density_histogram": [
+            841,
+            686,
+            734,
+            775,
+            278,
+            19,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sample_fraction": 0.09993104068599526
+        }
+      }
+    },
+    "fixed_live": {
+      "generated": {
+        "samples": 45000,
+        "unique_targets": 33694,
+        "empty_targets": 8714,
+        "mean_target_density": 0.14557733333333334,
+        "mean_predecessor_density": 0.5002448888888889,
+        "source_probability_counts": {
+          "0.1": 5000,
+          "0.2": 5000,
+          "0.3": 5000,
+          "0.4": 5000,
+          "0.5": 5000,
+          "0.6": 5000,
+          "0.7": 5000,
+          "0.8": 5000,
+          "0.9": 5000
+        },
+        "target_density_bin_edges": [
+          0.0,
+          0.1,
+          0.2,
+          0.30000000000000004,
+          0.4,
+          0.5,
+          0.6000000000000001,
+          0.7000000000000001,
+          0.8,
+          0.9,
+          1.0
+        ],
+        "target_density_histogram": [
+          17622,
+          8693,
+          14671,
+          3939,
+          75,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "duplicates_removed": 11306,
+      "total": {
+        "samples": 33694,
+        "unique_targets": 33694,
+        "empty_targets": 1,
+        "mean_target_density": 0.193341544488633,
+        "mean_predecessor_density": 0.3884032765477533,
+        "source_probability_counts": {
+          "0.1": 4988,
+          "0.2": 5000,
+          "0.3": 5000,
+          "0.4": 5000,
+          "0.5": 4999,
+          "0.6": 4851,
+          "0.7": 3243,
+          "0.8": 602,
+          "0.9": 11
+        },
+        "target_density_bin_edges": [
+          0.0,
+          0.1,
+          0.2,
+          0.30000000000000004,
+          0.4,
+          0.5,
+          0.6000000000000001,
+          0.7000000000000001,
+          0.8,
+          0.9,
+          1.0
+        ],
+        "target_density_histogram": [
+          6328,
+          8693,
+          14664,
+          3934,
+          75,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "splits": {
+        "train": {
+          "samples": 26955,
+          "unique_targets": 26955,
+          "empty_targets": 1,
+          "mean_target_density": 0.19330588017065478,
+          "mean_predecessor_density": 0.3883554071600816,
+          "source_probability_counts": {
+            "0.1": 3947,
+            "0.2": 4034,
+            "0.3": 4046,
+            "0.4": 3973,
+            "0.5": 4000,
+            "0.6": 3858,
+            "0.7": 2612,
+            "0.8": 475,
+            "0.9": 10
+          },
+          "target_density_bin_edges": [
+            0.0,
+            0.1,
+            0.2,
+            0.30000000000000004,
+            0.4,
+            0.5,
+            0.6000000000000001,
+            0.7000000000000001,
+            0.8,
+            0.9,
+            1.0
+          ],
+          "target_density_histogram": [
+            5062,
+            6955,
+            11731,
+            3147,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sample_fraction": 0.7999940642250846
+        },
+        "validation": {
+          "samples": 3372,
+          "unique_targets": 3372,
+          "empty_targets": 0,
+          "mean_target_density": 0.19315539739027285,
+          "mean_predecessor_density": 0.3916488730723606,
+          "source_probability_counts": {
+            "0.1": 504,
+            "0.2": 459,
+            "0.3": 485,
+            "0.4": 537,
+            "0.5": 499,
+            "0.6": 520,
+            "0.7": 306,
+            "0.8": 61,
+            "0.9": 1
+          },
+          "target_density_bin_edges": [
+            0.0,
+            0.1,
+            0.2,
+            0.30000000000000004,
+            0.4,
+            0.5,
+            0.6000000000000001,
+            0.7000000000000001,
+            0.8,
+            0.9,
+            1.0
+          ],
+          "target_density_histogram": [
+            634,
+            869,
+            1467,
+            394,
+            8,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sample_fraction": 0.1000771650739004
+        },
+        "test": {
+          "samples": 3367,
+          "unique_targets": 3367,
+          "empty_targets": 0,
+          "mean_target_density": 0.19381348381348382,
+          "mean_predecessor_density": 0.38553608553608554,
+          "source_probability_counts": {
+            "0.1": 537,
+            "0.2": 507,
+            "0.3": 469,
+            "0.4": 490,
+            "0.5": 500,
+            "0.6": 473,
+            "0.7": 325,
+            "0.8": 66
+          },
+          "target_density_bin_edges": [
+            0.0,
+            0.1,
+            0.2,
+            0.30000000000000004,
+            0.4,
+            0.5,
+            0.6000000000000001,
+            0.7000000000000001,
+            0.8,
+            0.9,
+            1.0
+          ],
+          "target_density_histogram": [
+            632,
+            869,
+            1466,
+            393,
+            7,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sample_fraction": 0.09992877070101502
+        }
+      }
+    }
+  },
+  "warnings": []
+}

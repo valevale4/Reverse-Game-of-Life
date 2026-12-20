@@ -1,0 +1,49 @@
+﻿Rand;Abstand Buchstaben;Randabstand;Brett;Zieldichte %;Stufe;HSLU gültig;Kontrollen gültig von 100
+torus;2;1;7x20;28.57;CNN;0;1
+torus;2;1;7x20;28.57;+ Zellkorrektur;0;1
+torus;2;1;7x20;28.57;+ lokale SAT-Reparatur;0;17
+torus;2;2;9x22;20.2;CNN;0;1
+torus;2;2;9x22;20.2;+ Zellkorrektur;0;7
+torus;2;2;9x22;20.2;+ lokale SAT-Reparatur;1;79
+torus;2;3;11x24;15.15;CNN;0;21
+torus;2;3;11x24;15.15;+ Zellkorrektur;0;32
+torus;2;3;11x24;15.15;+ lokale SAT-Reparatur;1;100
+torus;2;4;13x26;11.83;CNN;0;33
+torus;2;4;13x26;11.83;+ Zellkorrektur;0;49
+torus;2;4;13x26;11.83;+ lokale SAT-Reparatur;1;98
+torus;1;1;7x17;33.61;CNN;0;0
+torus;1;1;7x17;33.61;+ Zellkorrektur;0;0
+torus;1;1;7x17;33.61;+ lokale SAT-Reparatur;0;1
+torus;1;2;9x19;23.39;CNN;0;1
+torus;1;2;9x19;23.39;+ Zellkorrektur;0;5
+torus;1;2;9x19;23.39;+ lokale SAT-Reparatur;1;61
+torus;1;3;11x21;17.32;CNN;0;8
+torus;1;3;11x21;17.32;+ Zellkorrektur;0;20
+torus;1;3;11x21;17.32;+ lokale SAT-Reparatur;1;91
+torus;1;4;13x23;13.38;CNN;0;19
+torus;1;4;13x23;13.38;+ Zellkorrektur;0;35
+torus;1;4;13x23;13.38;+ lokale SAT-Reparatur;1;100
+fixed_live;2;1;7x20;28.57;CNN;1;4
+fixed_live;2;1;7x20;28.57;+ Zellkorrektur;1;5
+fixed_live;2;1;7x20;28.57;+ lokale SAT-Reparatur;1;25
+fixed_live;2;2;9x22;20.2;CNN;0;3
+fixed_live;2;2;9x22;20.2;+ Zellkorrektur;1;6
+fixed_live;2;2;9x22;20.2;+ lokale SAT-Reparatur;1;50
+fixed_live;2;3;11x24;15.15;CNN;1;11
+fixed_live;2;3;11x24;15.15;+ Zellkorrektur;1;20
+fixed_live;2;3;11x24;15.15;+ lokale SAT-Reparatur;1;80
+fixed_live;2;4;13x26;11.83;CNN;0;28
+fixed_live;2;4;13x26;11.83;+ Zellkorrektur;0;42
+fixed_live;2;4;13x26;11.83;+ lokale SAT-Reparatur;1;94
+fixed_live;1;1;7x17;33.61;CNN;0;1
+fixed_live;1;1;7x17;33.61;+ Zellkorrektur;0;2
+fixed_live;1;1;7x17;33.61;+ lokale SAT-Reparatur;0;18
+fixed_live;1;2;9x19;23.39;CNN;0;0
+fixed_live;1;2;9x19;23.39;+ Zellkorrektur;0;2
+fixed_live;1;2;9x19;23.39;+ lokale SAT-Reparatur;1;25
+fixed_live;1;3;11x21;17.32;CNN;0;6
+fixed_live;1;3;11x21;17.32;+ Zellkorrektur;0;14
+fixed_live;1;3;11x21;17.32;+ lokale SAT-Reparatur;1;52
+fixed_live;1;4;13x23;13.38;CNN;0;19
+fixed_live;1;4;13x23;13.38;+ Zellkorrektur;0;30
+fixed_live;1;4;13x23;13.38;+ lokale SAT-Reparatur;1;83

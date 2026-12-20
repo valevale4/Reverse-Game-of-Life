@@ -1,0 +1,70 @@
+{
+  "condition": "torus",
+  "sizes": [
+    5,
+    10,
+    15,
+    20
+  ],
+  "seed": 42,
+  "depth": 12,
+  "width": 32,
+  "activation": "leaky_relu",
+  "negative_slope": 0.01,
+  "use_mask": true,
+  "batch_size": 128,
+  "lr": 0.001,
+  "objective": "rule",
+  "binary_weight": 0.01,
+  "epochs": 100,
+  "patience": 15,
+  "sources": {
+    "5": {
+      "train": "96cc7f37aa08e01cb95e160b06592bc7c162629e5745f97fb1813a12b6e85b8b",
+      "validation": "79973b9681034ffef6d5dea4774ebde8b8e4d912b03c8838ef78615e2c0fbba6",
+      "test": "02be23b0fce4f7078c9ee31dab9ee6e9d102f863809e78c71a528fd8f24ae248"
+    },
+    "10": {
+      "train": "a4a782df22643765fe5eeb9b31905d1785c646b71cb7ec21035c2492c748621c",
+      "validation": "4d5cde79a31b980a6522f72a18347c6d7b3079365aaaa90d0c3fe3dce2bb2505",
+      "test": "90a1bff6e1fdce8f7b4ad18e09fe573a89bd7b7f5bb2dc8d23caceb4b31c6110"
+    },
+    "15": {
+      "train": "671a7190b3f5133b8e1f22f8da5f46a4aa83966ad8b49f3313ce06602af1e4dd",
+      "validation": "2b9a368c78ca006fdd8e4c2cc37f5364c568f81697565ff30b609a5b6178949d",
+      "test": "89c5865264a58d49fc2987e7c381826265ba7b7abe79bedf737f3e29f19dc0ba"
+    },
+    "20": {
+      "train": "bed2b4f75d54d15ca0e074cbb73bf8d2996545dece49aa903703bc3799fa7dce",
+      "validation": "c63ed3ccf117d72692d09eff2c6b26ea0034640c775e1c2c3ed38e7bfaf12615",
+      "test": "ae91336c648fa48bc1922a661635d5fb71cdd7138ef0d9d504aa01c93942bee6"
+    }
+  },
+  "torch": "2.11.0+cu128",
+  "device": "cuda",
+  "parameters": 102369,
+  "code_sha256": "f3d8e29c9a6ff940380d07bc3b2786314147029b2c043b9912e3599498ab9a47",
+  "selection": "pooled validity, fewer wrong cells, lower mean validation loss",
+  "counts": {
+    "5": {
+      "train": 8099,
+      "validation": 2008,
+      "test": 2004
+    },
+    "10": {
+      "train": 8099,
+      "validation": 3336,
+      "test": 3333
+    },
+    "15": {
+      "train": 8099,
+      "validation": 3757,
+      "test": 3756
+    },
+    "20": {
+      "train": 8099,
+      "validation": 3944,
+      "test": 3941
+    }
+  }
+}

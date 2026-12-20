@@ -1,0 +1,11 @@
+Zieldichte und gültige Vorgänger bei Variante C
+
+Die Zieldichte ist der Anteil lebender Zellen im vorgegebenen Zielbrett. Jede Klasse enthält die untere Grenze und schliesst die obere aus. Die letzte Klasse umfasst alle Werte ab 40 %. Die Auswertung zählt ein Brett nur dann als gelöst, wenn ein exakter Life-Schritt alle Zellen reproduziert. Sämtliche 25’020 ursprünglichen Testfälle wurden nochmals vorwärts geprüft. Die drei Stufen sind aufeinander aufbauend. Das Training blieb unverändert.
+
+Für jeden der 16 HSLU-Fälle wurden zusätzlich 100 verschiedene Zielbretter mit genau 40 lebenden Zellen bei gleicher Höhe, Breite und Randbedingung gezogen. Der Schriftzug selbst wurde ausgeschlossen. Für jeden Zufallsvorgänger wurde die Startwahrscheinlichkeit gleichverteilt aus 0.1 bis 0.9 in Zehntelschritten gewählt und jede Zelle unabhängig mit dieser Wahrscheinlichkeit besetzt. Nach einem Life-Schritt wurden pro Gruppe die ersten 100 unterschiedlichen passenden Ziele behalten. Dadurch ist ein Vorgänger nachgewiesen. Dies ist keine Gleichverteilung über alle lösbaren Muster. Die Kontrollen haben keinen vorgeschriebenen leeren Rand. Die Verteilung der lebenden Zellen und die Form der Muster dürfen sich somit vom Schriftzug unterscheiden.
+
+Die beiden gespeicherten 20×20-Modelle wurden mit Schwellenwert 0.5 ausgewertet. Auf die Zellkorrektur folgte die kurze lokale SAT-Reparatur ohne globale Ersatzsuche. Die NPZ-Dateien enthalten Zufallsvorgänger, Ziele, drei Kandidaten und Fehlerzahlen. Alle 1’600 Zielbretter und Kandidaten wurden vorwärts geprüft. Die HSLU-Fälle verwenden denselben Schriftzug mehrfach und bilden keine unabhängige Zufallsstichprobe. Randabstand, Brettfläche und Dichte variieren bei HSLU gemeinsam.
+
+Reproduktion aus simulation mit Zufallsstartwert 120262 für die Kontrollen
+python density_controls_C.py
+python analyze_density_C.py

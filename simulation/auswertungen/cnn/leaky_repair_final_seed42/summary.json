@@ -1,0 +1,2014 @@
+{
+  "overall": [
+    {
+      "variant": "CNN BCE / 12",
+      "boards": 25020,
+      "valid": 680,
+      "validity": 0.02717825739408473,
+      "target_cell_accuracy": 0.843276713215657,
+      "mean_seconds": 0.0007049455652854663,
+      "median_seconds": 0.0006780000403523445,
+      "p95_seconds": 0.0010387051035650073,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 680,
+        "INVALID": 24340
+      }
+    },
+    {
+      "variant": "CNN Life / 6",
+      "boards": 25020,
+      "valid": 5188,
+      "validity": 0.2073541167066347,
+      "target_cell_accuracy": 0.9461921247381058,
+      "mean_seconds": 0.0003991276791172592,
+      "median_seconds": 0.0003825000021606684,
+      "p95_seconds": 0.0005924048600718378,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 5188,
+        "INVALID": 19832
+      }
+    },
+    {
+      "variant": "CNN Life / 12 ohne Maske",
+      "boards": 25020,
+      "valid": 6139,
+      "validity": 0.24536370903277377,
+      "target_cell_accuracy": 0.9548211026086019,
+      "mean_seconds": 0.000708953893950416,
+      "median_seconds": 0.0006594001315534115,
+      "p95_seconds": 0.0011255000717937946,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 6139,
+        "INVALID": 18881
+      }
+    },
+    {
+      "variant": "CNN Life / 12 ReLU",
+      "boards": 25020,
+      "valid": 6054,
+      "validity": 0.2419664268585132,
+      "target_cell_accuracy": 0.9558942171946515,
+      "mean_seconds": 0.000696324372662605,
+      "median_seconds": 0.00066990009509027,
+      "p95_seconds": 0.0010147049208171664,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 6054,
+        "INVALID": 18966
+      }
+    },
+    {
+      "variant": "CNN Life / 12 Leaky ReLU",
+      "boards": 25020,
+      "valid": 6627,
+      "validity": 0.26486810551558754,
+      "target_cell_accuracy": 0.9608364430936345,
+      "mean_seconds": 0.0007628560388482344,
+      "median_seconds": 0.0007007999811321497,
+      "p95_seconds": 0.0013400998548604548,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 6627,
+        "INVALID": 18393
+      }
+    },
+    {
+      "variant": "Leaky + Zellkorrektur ohne SAT",
+      "boards": 25020,
+      "valid": 8927,
+      "validity": 0.3567945643485212,
+      "target_cell_accuracy": 0.9769545630299706,
+      "mean_seconds": 0.0012986256786399512,
+      "median_seconds": 0.0011629997752606869,
+      "p95_seconds": 0.0024278050870634614,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "ALREADY_VALID": 6627,
+        "REPAIRED": 2300,
+        "IMPROVED": 14258,
+        "UNCHANGED": 1835
+      }
+    },
+    {
+      "variant": "Leaky + Zellkorrektur + lokale SAT-Reparatur",
+      "boards": 25020,
+      "valid": 13764,
+      "validity": 0.5501199040767386,
+      "target_cell_accuracy": 0.9793113866683452,
+      "mean_seconds": 0.028157591693949022,
+      "median_seconds": 0.009333700058050454,
+      "p95_seconds": 0.11626677486347034,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "ALREADY_VALID": 6627,
+        "REPAIRED": 7137,
+        "LOCAL_LIMIT": 1869,
+        "LOCAL_UNSAT": 9387
+      }
+    },
+    {
+      "variant": "SAT allein / CaDiCaL 3.0.0 (Bestand)",
+      "boards": 25020,
+      "valid": 24952,
+      "validity": 0.9972821742605915,
+      "target_cell_accuracy": null,
+      "mean_seconds": 0.9265048635014022,
+      "median_seconds": 0.17644119999022223,
+      "p95_seconds": 2.326761090017674,
+      "timeouts": 67,
+      "errors": 1,
+      "statuses": {
+        "SAT": 24952,
+        "TIMEOUT": 67,
+        "ERROR": 1
+      }
+    }
+  ],
+  "without5": [
+    {
+      "variant": "CNN BCE / 12",
+      "boards": 22004,
+      "valid": 435,
+      "validity": 0.019769132884930013,
+      "target_cell_accuracy": 0.8436329659711397,
+      "mean_seconds": 0.0007314659395789122,
+      "median_seconds": 0.0007203000131994486,
+      "p95_seconds": 0.0010549998842179775,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 21569,
+        "VALID": 435
+      }
+    },
+    {
+      "variant": "CNN Life / 6",
+      "boards": 22004,
+      "valid": 4211,
+      "validity": 0.19137429558262134,
+      "target_cell_accuracy": 0.9463705891468628,
+      "mean_seconds": 0.00041214714748490317,
+      "median_seconds": 0.0004009001422673464,
+      "p95_seconds": 0.0006061849766410886,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 17793,
+        "VALID": 4211
+      }
+    },
+    {
+      "variant": "CNN Life / 12 ohne Maske",
+      "boards": 22004,
+      "valid": 5115,
+      "validity": 0.2324577349572805,
+      "target_cell_accuracy": 0.9551962151666803,
+      "mean_seconds": 0.0007376604036678091,
+      "median_seconds": 0.0006973000708967447,
+      "p95_seconds": 0.0011345999897457658,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 16889,
+        "VALID": 5115
+      }
+    },
+    {
+      "variant": "CNN Life / 12 ReLU",
+      "boards": 22004,
+      "valid": 4969,
+      "validity": 0.22582257771314307,
+      "target_cell_accuracy": 0.9561411473003892,
+      "mean_seconds": 0.0007226719692551071,
+      "median_seconds": 0.0007052000146359205,
+      "p95_seconds": 0.0010417849989607928,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 17035,
+        "VALID": 4969
+      }
+    },
+    {
+      "variant": "CNN Life / 12 Leaky ReLU",
+      "boards": 22004,
+      "valid": 5565,
+      "validity": 0.25290856207962187,
+      "target_cell_accuracy": 0.9612813009908752,
+      "mean_seconds": 0.0007990515450098791,
+      "median_seconds": 0.0007339001167565584,
+      "p95_seconds": 0.0013481848407536745,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 16439,
+        "VALID": 5565
+      }
+    },
+    {
+      "variant": "Leaky + Zellkorrektur ohne SAT",
+      "boards": 22004,
+      "valid": 7448,
+      "validity": 0.3384839120159971,
+      "target_cell_accuracy": 0.9771229068103299,
+      "mean_seconds": 0.001378586519995616,
+      "median_seconds": 0.0012523999903351068,
+      "p95_seconds": 0.0024790697381831704,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "IMPROVED": 13410,
+        "ALREADY_VALID": 5565,
+        "REPAIRED": 1883,
+        "UNCHANGED": 1146
+      }
+    },
+    {
+      "variant": "Leaky + Zellkorrektur + lokale SAT-Reparatur",
+      "boards": 22004,
+      "valid": 12193,
+      "validity": 0.5541265224504636,
+      "target_cell_accuracy": 0.97949444398866,
+      "mean_seconds": 0.031848787792535575,
+      "median_seconds": 0.016031999955885112,
+      "p95_seconds": 0.12278649492654946,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "LOCAL_UNSAT": 8583,
+        "ALREADY_VALID": 5565,
+        "REPAIRED": 6628,
+        "LOCAL_LIMIT": 1228
+      }
+    },
+    {
+      "variant": "SAT allein / CaDiCaL 3.0.0 (Bestand)",
+      "boards": 22004,
+      "valid": 21936,
+      "validity": 0.9969096527904018,
+      "target_cell_accuracy": null,
+      "mean_seconds": 1.050422644646675,
+      "median_seconds": 0.2123425000172574,
+      "p95_seconds": 3.004551159994992,
+      "timeouts": 67,
+      "errors": 1,
+      "statuses": {
+        "SAT": 21936,
+        "TIMEOUT": 67,
+        "ERROR": 1
+      }
+    }
+  ],
+  "groups": [
+    {
+      "variant": "CNN BCE / 12",
+      "n": 5,
+      "condition": "torus",
+      "boards": 2004,
+      "valid": 83,
+      "validity": 0.04141716566866267,
+      "target_cell_accuracy": 0.7740518962075849,
+      "mean_seconds": 0.0005388469589797932,
+      "median_seconds": 0.0005150999641045928,
+      "p95_seconds": 0.0006720850942656398,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 83,
+        "INVALID": 1921
+      }
+    },
+    {
+      "variant": "CNN Life / 6",
+      "n": 5,
+      "condition": "torus",
+      "boards": 2004,
+      "valid": 507,
+      "validity": 0.25299401197604793,
+      "target_cell_accuracy": 0.9159281437125748,
+      "mean_seconds": 0.0003168884734018983,
+      "median_seconds": 0.00029450003057718277,
+      "p95_seconds": 0.00040417001582682133,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 507,
+        "INVALID": 1497
+      }
+    },
+    {
+      "variant": "CNN Life / 12 ohne Maske",
+      "n": 5,
+      "condition": "torus",
+      "boards": 2004,
+      "valid": 505,
+      "validity": 0.25199600798403193,
+      "target_cell_accuracy": 0.907185628742515,
+      "mean_seconds": 0.0005178550930281064,
+      "median_seconds": 0.00047910003922879696,
+      "p95_seconds": 0.0006652051582932471,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 505,
+        "INVALID": 1499
+      }
+    },
+    {
+      "variant": "CNN Life / 12 ReLU",
+      "n": 5,
+      "condition": "torus",
+      "boards": 2004,
+      "valid": 570,
+      "validity": 0.2844311377245509,
+      "target_cell_accuracy": 0.9237125748502995,
+      "mean_seconds": 0.0005217486002134854,
+      "median_seconds": 0.0004897000035271049,
+      "p95_seconds": 0.0006738000083714724,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 570,
+        "INVALID": 1434
+      }
+    },
+    {
+      "variant": "CNN Life / 12 Leaky ReLU",
+      "n": 5,
+      "condition": "torus",
+      "boards": 2004,
+      "valid": 457,
+      "validity": 0.2280439121756487,
+      "target_cell_accuracy": 0.9044710578842315,
+      "mean_seconds": 0.0005188991014516639,
+      "median_seconds": 0.000488300109282136,
+      "p95_seconds": 0.000669169973116368,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 457,
+        "INVALID": 1547
+      }
+    },
+    {
+      "variant": "Leaky + Zellkorrektur ohne SAT",
+      "n": 5,
+      "condition": "torus",
+      "boards": 2004,
+      "valid": 673,
+      "validity": 0.33582834331337325,
+      "target_cell_accuracy": 0.9514570858283433,
+      "mean_seconds": 0.0007597811859586237,
+      "median_seconds": 0.0007481500506401062,
+      "p95_seconds": 0.0009864701423794031,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "ALREADY_VALID": 457,
+        "REPAIRED": 216,
+        "IMPROVED": 791,
+        "UNCHANGED": 540
+      }
+    },
+    {
+      "variant": "Leaky + Zellkorrektur + lokale SAT-Reparatur",
+      "n": 5,
+      "condition": "torus",
+      "boards": 2004,
+      "valid": 723,
+      "validity": 0.36077844311377244,
+      "target_cell_accuracy": 0.9525349301397206,
+      "mean_seconds": 0.00140688068825034,
+      "median_seconds": 0.000939300050958991,
+      "p95_seconds": 0.003124809812288731,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "ALREADY_VALID": 457,
+        "REPAIRED": 266,
+        "LOCAL_LIMIT": 629,
+        "LOCAL_UNSAT": 652
+      }
+    },
+    {
+      "variant": "SAT allein / CaDiCaL 3.0.0 (Bestand)",
+      "n": 5,
+      "condition": "torus",
+      "boards": 2004,
+      "valid": 2004,
+      "validity": 1.0,
+      "target_cell_accuracy": null,
+      "mean_seconds": 0.028705343712588188,
+      "median_seconds": 0.0274541500111809,
+      "p95_seconds": 0.0434743600198999,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "SAT": 2004
+      }
+    },
+    {
+      "variant": "CNN BCE / 12",
+      "n": 5,
+      "condition": "fixed_live",
+      "boards": 1012,
+      "valid": 162,
+      "validity": 0.1600790513833992,
+      "target_cell_accuracy": 0.9031225296442688,
+      "mean_seconds": 0.0004572254971862428,
+      "median_seconds": 0.0004252998623996973,
+      "p95_seconds": 0.0005942550487816333,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 850,
+        "VALID": 162
+      }
+    },
+    {
+      "variant": "CNN Life / 6",
+      "n": 5,
+      "condition": "fixed_live",
+      "boards": 1012,
+      "valid": 470,
+      "validity": 0.4644268774703557,
+      "target_cell_accuracy": 0.9674308300395257,
+      "mean_seconds": 0.00027889742841760045,
+      "median_seconds": 0.0002622001338750124,
+      "p95_seconds": 0.00036039501428604116,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 470,
+        "INVALID": 542
+      }
+    },
+    {
+      "variant": "CNN Life / 12 ohne Maske",
+      "n": 5,
+      "condition": "fixed_live",
+      "boards": 1012,
+      "valid": 519,
+      "validity": 0.5128458498023716,
+      "target_cell_accuracy": 0.9678260869565217,
+      "mean_seconds": 0.0004632068161112753,
+      "median_seconds": 0.0004460499621927738,
+      "p95_seconds": 0.0005924299708567558,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 493,
+        "VALID": 519
+      }
+    },
+    {
+      "variant": "CNN Life / 12 ReLU",
+      "n": 5,
+      "condition": "fixed_live",
+      "boards": 1012,
+      "valid": 515,
+      "validity": 0.508893280632411,
+      "target_cell_accuracy": 0.9660869565217391,
+      "mean_seconds": 0.0004691478238153923,
+      "median_seconds": 0.0004292998928576708,
+      "p95_seconds": 0.0006051650154404337,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 515,
+        "INVALID": 497
+      }
+    },
+    {
+      "variant": "CNN Life / 12 Leaky ReLU",
+      "n": 5,
+      "condition": "fixed_live",
+      "boards": 1012,
+      "valid": 605,
+      "validity": 0.5978260869565217,
+      "target_cell_accuracy": 0.9760079051383399,
+      "mean_seconds": 0.0004589467354509022,
+      "median_seconds": 0.0004314000252634287,
+      "p95_seconds": 0.0005687900236807763,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 605,
+        "INVALID": 407
+      }
+    },
+    {
+      "variant": "Leaky + Zellkorrektur ohne SAT",
+      "n": 5,
+      "condition": "fixed_live",
+      "boards": 1012,
+      "valid": 806,
+      "validity": 0.7964426877470355,
+      "target_cell_accuracy": 0.9909486166007905,
+      "mean_seconds": 0.0006270703526946307,
+      "median_seconds": 0.0006216500187292695,
+      "p95_seconds": 0.0008432899019680917,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "ALREADY_VALID": 605,
+        "REPAIRED": 201,
+        "UNCHANGED": 149,
+        "IMPROVED": 57
+      }
+    },
+    {
+      "variant": "Leaky + Zellkorrektur + lokale SAT-Reparatur",
+      "n": 5,
+      "condition": "fixed_live",
+      "boards": 1012,
+      "valid": 848,
+      "validity": 0.8379446640316206,
+      "target_cell_accuracy": 0.9926482213438735,
+      "mean_seconds": 0.0008723603719348463,
+      "median_seconds": 0.0006095499265938997,
+      "p95_seconds": 0.0023091249517165117,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "ALREADY_VALID": 605,
+        "REPAIRED": 243,
+        "LOCAL_UNSAT": 152,
+        "LOCAL_LIMIT": 12
+      }
+    },
+    {
+      "variant": "SAT allein / CaDiCaL 3.0.0 (Bestand)",
+      "n": 5,
+      "condition": "fixed_live",
+      "boards": 1012,
+      "valid": 1012,
+      "validity": 1.0,
+      "target_cell_accuracy": null,
+      "mean_seconds": 0.010006228458122976,
+      "median_seconds": 0.009603950005839579,
+      "p95_seconds": 0.014401749991520772,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "SAT": 1012
+      }
+    },
+    {
+      "variant": "CNN BCE / 12",
+      "n": 10,
+      "condition": "torus",
+      "boards": 3333,
+      "valid": 64,
+      "validity": 0.019201920192019203,
+      "target_cell_accuracy": 0.7557095709570957,
+      "mean_seconds": 0.0006185796270675079,
+      "median_seconds": 0.0005719000473618507,
+      "p95_seconds": 0.0008332199417054651,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 3269,
+        "VALID": 64
+      }
+    },
+    {
+      "variant": "CNN Life / 6",
+      "n": 10,
+      "condition": "torus",
+      "boards": 3333,
+      "valid": 705,
+      "validity": 0.21152115211521152,
+      "target_cell_accuracy": 0.9291569156915691,
+      "mean_seconds": 0.00036122709285817703,
+      "median_seconds": 0.0003331000916659832,
+      "p95_seconds": 0.000487100053578615,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 2628,
+        "VALID": 705
+      }
+    },
+    {
+      "variant": "CNN Life / 12 ohne Maske",
+      "n": 10,
+      "condition": "torus",
+      "boards": 3333,
+      "valid": 823,
+      "validity": 0.24692469246924692,
+      "target_cell_accuracy": 0.9370447044704471,
+      "mean_seconds": 0.0005912739588487016,
+      "median_seconds": 0.0005552999209612608,
+      "p95_seconds": 0.0007698400877416134,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 2510,
+        "VALID": 823
+      }
+    },
+    {
+      "variant": "CNN Life / 12 ReLU",
+      "n": 10,
+      "condition": "torus",
+      "boards": 3333,
+      "valid": 825,
+      "validity": 0.24752475247524752,
+      "target_cell_accuracy": 0.9375937593759376,
+      "mean_seconds": 0.0006200032075517776,
+      "median_seconds": 0.000574599951505661,
+      "p95_seconds": 0.0008250599727034567,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 2508,
+        "VALID": 825
+      }
+    },
+    {
+      "variant": "CNN Life / 12 Leaky ReLU",
+      "n": 10,
+      "condition": "torus",
+      "boards": 3333,
+      "valid": 975,
+      "validity": 0.2925292529252925,
+      "target_cell_accuracy": 0.9451695169516952,
+      "mean_seconds": 0.0006102494440834211,
+      "median_seconds": 0.0005666001234203577,
+      "p95_seconds": 0.0007986000273376703,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 2358,
+        "VALID": 975
+      }
+    },
+    {
+      "variant": "Leaky + Zellkorrektur ohne SAT",
+      "n": 10,
+      "condition": "torus",
+      "boards": 3333,
+      "valid": 1273,
+      "validity": 0.38193819381938193,
+      "target_cell_accuracy": 0.9687308730873088,
+      "mean_seconds": 0.0009663565857087237,
+      "median_seconds": 0.0009593998547643423,
+      "p95_seconds": 0.0013492799364030357,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "IMPROVED": 1784,
+        "ALREADY_VALID": 975,
+        "REPAIRED": 298,
+        "UNCHANGED": 276
+      }
+    },
+    {
+      "variant": "Leaky + Zellkorrektur + lokale SAT-Reparatur",
+      "n": 10,
+      "condition": "torus",
+      "boards": 3333,
+      "valid": 1797,
+      "validity": 0.5391539153915391,
+      "target_cell_accuracy": 0.971041104110411,
+      "mean_seconds": 0.00915167482691084,
+      "median_seconds": 0.0015112999826669693,
+      "p95_seconds": 0.032225999934598806,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "LOCAL_UNSAT": 1010,
+        "ALREADY_VALID": 975,
+        "REPAIRED": 822,
+        "LOCAL_LIMIT": 526
+      }
+    },
+    {
+      "variant": "SAT allein / CaDiCaL 3.0.0 (Bestand)",
+      "n": 10,
+      "condition": "torus",
+      "boards": 3333,
+      "valid": 3333,
+      "validity": 1.0,
+      "target_cell_accuracy": null,
+      "mean_seconds": 0.1968476930396986,
+      "median_seconds": 0.09072959999321029,
+      "p95_seconds": 0.7561358600039946,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "SAT": 3333
+      }
+    },
+    {
+      "variant": "CNN BCE / 12",
+      "n": 10,
+      "condition": "fixed_live",
+      "boards": 3367,
+      "valid": 175,
+      "validity": 0.05197505197505198,
+      "target_cell_accuracy": 0.8912295812295812,
+      "mean_seconds": 0.0005671606190421876,
+      "median_seconds": 0.0005218998994678259,
+      "p95_seconds": 0.0007561000529676676,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 3192,
+        "VALID": 175
+      }
+    },
+    {
+      "variant": "CNN Life / 6",
+      "n": 10,
+      "condition": "fixed_live",
+      "boards": 3367,
+      "valid": 596,
+      "validity": 0.177012177012177,
+      "target_cell_accuracy": 0.945013365013365,
+      "mean_seconds": 0.0003268291062766972,
+      "median_seconds": 0.00030399998649954796,
+      "p95_seconds": 0.00043550005648285134,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 596,
+        "INVALID": 2771
+      }
+    },
+    {
+      "variant": "CNN Life / 12 ohne Maske",
+      "n": 10,
+      "condition": "fixed_live",
+      "boards": 3367,
+      "valid": 814,
+      "validity": 0.24175824175824176,
+      "target_cell_accuracy": 0.9587139887139887,
+      "mean_seconds": 0.0005440829216079681,
+      "median_seconds": 0.000502999871969223,
+      "p95_seconds": 0.0007217500591650604,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 814,
+        "INVALID": 2553
+      }
+    },
+    {
+      "variant": "CNN Life / 12 ReLU",
+      "n": 10,
+      "condition": "fixed_live",
+      "boards": 3367,
+      "valid": 744,
+      "validity": 0.22096822096822097,
+      "target_cell_accuracy": 0.9559281259281259,
+      "mean_seconds": 0.0005513367444754779,
+      "median_seconds": 0.0005090998020023108,
+      "p95_seconds": 0.0007343400036916136,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 2623,
+        "VALID": 744
+      }
+    },
+    {
+      "variant": "CNN Life / 12 Leaky ReLU",
+      "n": 10,
+      "condition": "fixed_live",
+      "boards": 3367,
+      "valid": 811,
+      "validity": 0.24086724086724087,
+      "target_cell_accuracy": 0.9582595782595783,
+      "mean_seconds": 0.0005291419951944994,
+      "median_seconds": 0.0005020000971853733,
+      "p95_seconds": 0.0006865299073979256,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 811,
+        "INVALID": 2556
+      }
+    },
+    {
+      "variant": "Leaky + Zellkorrektur ohne SAT",
+      "n": 10,
+      "condition": "fixed_live",
+      "boards": 3367,
+      "valid": 1363,
+      "validity": 0.4048114048114048,
+      "target_cell_accuracy": 0.9835758835758835,
+      "mean_seconds": 0.0009040902874216478,
+      "median_seconds": 0.0009051000233739614,
+      "p95_seconds": 0.001247150101698935,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "ALREADY_VALID": 811,
+        "IMPROVED": 1817,
+        "UNCHANGED": 187,
+        "REPAIRED": 552
+      }
+    },
+    {
+      "variant": "Leaky + Zellkorrektur + lokale SAT-Reparatur",
+      "n": 10,
+      "condition": "fixed_live",
+      "boards": 3367,
+      "valid": 2355,
+      "validity": 0.6994356994356994,
+      "target_cell_accuracy": 0.9884199584199584,
+      "mean_seconds": 0.011887262843010981,
+      "median_seconds": 0.008593300124630332,
+      "p95_seconds": 0.03846994994673878,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "ALREADY_VALID": 811,
+        "LOCAL_UNSAT": 998,
+        "REPAIRED": 1544,
+        "LOCAL_LIMIT": 14
+      }
+    },
+    {
+      "variant": "SAT allein / CaDiCaL 3.0.0 (Bestand)",
+      "n": 10,
+      "condition": "fixed_live",
+      "boards": 3367,
+      "valid": 3367,
+      "validity": 1.0,
+      "target_cell_accuracy": null,
+      "mean_seconds": 0.05384518167548102,
+      "median_seconds": 0.053175600012764335,
+      "p95_seconds": 0.07246810999058652,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "SAT": 3367
+      }
+    },
+    {
+      "variant": "CNN BCE / 12",
+      "n": 15,
+      "condition": "torus",
+      "boards": 3756,
+      "valid": 15,
+      "validity": 0.003993610223642172,
+      "target_cell_accuracy": 0.8093125073955745,
+      "mean_seconds": 0.0007471619046806963,
+      "median_seconds": 0.000695900060236454,
+      "p95_seconds": 0.0009822000283747911,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 3741,
+        "VALID": 15
+      }
+    },
+    {
+      "variant": "CNN Life / 6",
+      "n": 15,
+      "condition": "torus",
+      "boards": 3756,
+      "valid": 823,
+      "validity": 0.2191160809371672,
+      "target_cell_accuracy": 0.9447012187906757,
+      "mean_seconds": 0.0004172504555207853,
+      "median_seconds": 0.0003863999154418707,
+      "p95_seconds": 0.0005591000663116574,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 823,
+        "INVALID": 2933
+      }
+    },
+    {
+      "variant": "CNN Life / 12 ohne Maske",
+      "n": 15,
+      "condition": "torus",
+      "boards": 3756,
+      "valid": 1037,
+      "validity": 0.2760915867944622,
+      "target_cell_accuracy": 0.9572547627499705,
+      "mean_seconds": 0.0007341062041104665,
+      "median_seconds": 0.0006858500419184566,
+      "p95_seconds": 0.0009668500861153007,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 1037,
+        "INVALID": 2719
+      }
+    },
+    {
+      "variant": "CNN Life / 12 ReLU",
+      "n": 15,
+      "condition": "torus",
+      "boards": 3756,
+      "valid": 986,
+      "validity": 0.2625133120340788,
+      "target_cell_accuracy": 0.9541829369305408,
+      "mean_seconds": 0.0007396089197612537,
+      "median_seconds": 0.0006851499201729894,
+      "p95_seconds": 0.0009742000256665051,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 2770,
+        "VALID": 986
+      }
+    },
+    {
+      "variant": "CNN Life / 12 Leaky ReLU",
+      "n": 15,
+      "condition": "torus",
+      "boards": 3756,
+      "valid": 1137,
+      "validity": 0.3027156549520767,
+      "target_cell_accuracy": 0.9616364927227548,
+      "mean_seconds": 0.0008020456871032691,
+      "median_seconds": 0.0007214000215753913,
+      "p95_seconds": 0.0010067999828606844,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 1137,
+        "INVALID": 2619
+      }
+    },
+    {
+      "variant": "Leaky + Zellkorrektur ohne SAT",
+      "n": 15,
+      "condition": "torus",
+      "boards": 3756,
+      "valid": 1404,
+      "validity": 0.3738019169329074,
+      "target_cell_accuracy": 0.9753177138800142,
+      "mean_seconds": 0.0012933423559040554,
+      "median_seconds": 0.0012831001076847315,
+      "p95_seconds": 0.0018682251684367657,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "ALREADY_VALID": 1137,
+        "IMPROVED": 2136,
+        "REPAIRED": 267,
+        "UNCHANGED": 216
+      }
+    },
+    {
+      "variant": "Leaky + Zellkorrektur + lokale SAT-Reparatur",
+      "n": 15,
+      "condition": "torus",
+      "boards": 3756,
+      "valid": 2105,
+      "validity": 0.5604366347177849,
+      "target_cell_accuracy": 0.9772677789610696,
+      "mean_seconds": 0.02358754012091244,
+      "median_seconds": 0.015434350119903684,
+      "p95_seconds": 0.08058304985752329,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "ALREADY_VALID": 1137,
+        "LOCAL_UNSAT": 1313,
+        "REPAIRED": 968,
+        "LOCAL_LIMIT": 338
+      }
+    },
+    {
+      "variant": "SAT allein / CaDiCaL 3.0.0 (Bestand)",
+      "n": 15,
+      "condition": "torus",
+      "boards": 3756,
+      "valid": 3755,
+      "validity": 0.9997337593184239,
+      "target_cell_accuracy": null,
+      "mean_seconds": 1.2391511137115747,
+      "median_seconds": 0.22368959999585059,
+      "p95_seconds": 6.253076924978814,
+      "timeouts": 1,
+      "errors": 0,
+      "statuses": {
+        "SAT": 3755,
+        "TIMEOUT": 1
+      }
+    },
+    {
+      "variant": "CNN BCE / 12",
+      "n": 15,
+      "condition": "fixed_live",
+      "boards": 3710,
+      "valid": 39,
+      "validity": 0.010512129380053909,
+      "target_cell_accuracy": 0.8802132374962564,
+      "mean_seconds": 0.000676806172923338,
+      "median_seconds": 0.0006317500956356525,
+      "p95_seconds": 0.0008949550101533532,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 3671,
+        "VALID": 39
+      }
+    },
+    {
+      "variant": "CNN Life / 6",
+      "n": 15,
+      "condition": "fixed_live",
+      "boards": 3710,
+      "valid": 606,
+      "validity": 0.1633423180592992,
+      "target_cell_accuracy": 0.9460545073375262,
+      "mean_seconds": 0.00039100315618878506,
+      "median_seconds": 0.0003621000796556473,
+      "p95_seconds": 0.0005233600386418399,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 3104,
+        "VALID": 606
+      }
+    },
+    {
+      "variant": "CNN Life / 12 ohne Maske",
+      "n": 15,
+      "condition": "fixed_live",
+      "boards": 3710,
+      "valid": 748,
+      "validity": 0.20161725067385444,
+      "target_cell_accuracy": 0.9578891883797545,
+      "mean_seconds": 0.0006504609720841693,
+      "median_seconds": 0.0006097500445321202,
+      "p95_seconds": 0.0008688200963661073,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 2962,
+        "VALID": 748
+      }
+    },
+    {
+      "variant": "CNN Life / 12 ReLU",
+      "n": 15,
+      "condition": "fixed_live",
+      "boards": 3710,
+      "valid": 661,
+      "validity": 0.17816711590296497,
+      "target_cell_accuracy": 0.9516046720575022,
+      "mean_seconds": 0.0006661091108412314,
+      "median_seconds": 0.000616449979133904,
+      "p95_seconds": 0.000888174958527088,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 3049,
+        "VALID": 661
+      }
+    },
+    {
+      "variant": "CNN Life / 12 Leaky ReLU",
+      "n": 15,
+      "condition": "fixed_live",
+      "boards": 3710,
+      "valid": 747,
+      "validity": 0.2013477088948787,
+      "target_cell_accuracy": 0.9608074273734651,
+      "mean_seconds": 0.0007332224782927821,
+      "median_seconds": 0.0006647499976679683,
+      "p95_seconds": 0.0009259551181457936,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 2963,
+        "VALID": 747
+      }
+    },
+    {
+      "variant": "Leaky + Zellkorrektur ohne SAT",
+      "n": 15,
+      "condition": "fixed_live",
+      "boards": 3710,
+      "valid": 1000,
+      "validity": 0.2695417789757412,
+      "target_cell_accuracy": 0.9787613057801737,
+      "mean_seconds": 0.0012869290551271119,
+      "median_seconds": 0.0012757499935105443,
+      "p95_seconds": 0.0018442950327880678,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "IMPROVED": 2518,
+        "ALREADY_VALID": 747,
+        "REPAIRED": 253,
+        "UNCHANGED": 192
+      }
+    },
+    {
+      "variant": "Leaky + Zellkorrektur + lokale SAT-Reparatur",
+      "n": 15,
+      "condition": "fixed_live",
+      "boards": 3710,
+      "valid": 1798,
+      "validity": 0.48463611859838274,
+      "target_cell_accuracy": 0.981508235998802,
+      "mean_seconds": 0.03181573288180085,
+      "median_seconds": 0.026155050145462155,
+      "p95_seconds": 0.08984557491494335,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "LOCAL_UNSAT": 1885,
+        "ALREADY_VALID": 747,
+        "REPAIRED": 1051,
+        "LOCAL_LIMIT": 27
+      }
+    },
+    {
+      "variant": "SAT allein / CaDiCaL 3.0.0 (Bestand)",
+      "n": 15,
+      "condition": "fixed_live",
+      "boards": 3710,
+      "valid": 3710,
+      "validity": 1.0,
+      "target_cell_accuracy": null,
+      "mean_seconds": 0.1613531935042068,
+      "median_seconds": 0.15283664999878965,
+      "p95_seconds": 0.23969803998916175,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "SAT": 3710
+      }
+    },
+    {
+      "variant": "CNN BCE / 12",
+      "n": 20,
+      "condition": "torus",
+      "boards": 3941,
+      "valid": 111,
+      "validity": 0.028165440243592996,
+      "target_cell_accuracy": 0.8322265922354732,
+      "mean_seconds": 0.0009103354003513882,
+      "median_seconds": 0.0008433000184595585,
+      "p95_seconds": 0.0012008999474346638,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 3830,
+        "VALID": 111
+      }
+    },
+    {
+      "variant": "CNN Life / 6",
+      "n": 20,
+      "condition": "torus",
+      "boards": 3941,
+      "valid": 811,
+      "validity": 0.20578533367165694,
+      "target_cell_accuracy": 0.9476236995686373,
+      "mean_seconds": 0.0004980634869353038,
+      "median_seconds": 0.00046149990521371365,
+      "p95_seconds": 0.0006645999383181334,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 3130,
+        "VALID": 811
+      }
+    },
+    {
+      "variant": "CNN Life / 12 ohne Maske",
+      "n": 20,
+      "condition": "torus",
+      "boards": 3941,
+      "valid": 993,
+      "validity": 0.25196650596295356,
+      "target_cell_accuracy": 0.9566245876681045,
+      "mean_seconds": 0.0008965622948823401,
+      "median_seconds": 0.0008268000092357397,
+      "p95_seconds": 0.0012148998212069273,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 993,
+        "INVALID": 2948
+      }
+    },
+    {
+      "variant": "CNN Life / 12 ReLU",
+      "n": 20,
+      "condition": "torus",
+      "boards": 3941,
+      "valid": 990,
+      "validity": 0.25120527784826185,
+      "target_cell_accuracy": 0.9596745749809693,
+      "mean_seconds": 0.0009034506696451477,
+      "median_seconds": 0.0008354999590665102,
+      "p95_seconds": 0.0012238998897373676,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 990,
+        "INVALID": 2951
+      }
+    },
+    {
+      "variant": "CNN Life / 12 Leaky ReLU",
+      "n": 20,
+      "condition": "torus",
+      "boards": 3941,
+      "valid": 1152,
+      "validity": 0.29231159604161383,
+      "target_cell_accuracy": 0.9659572443542248,
+      "mean_seconds": 0.0010922296902373249,
+      "median_seconds": 0.0009949998930096626,
+      "p95_seconds": 0.0014229000080376863,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 1152,
+        "INVALID": 2789
+      }
+    },
+    {
+      "variant": "Leaky + Zellkorrektur ohne SAT",
+      "n": 20,
+      "condition": "torus",
+      "boards": 3941,
+      "valid": 1408,
+      "validity": 0.35726972849530575,
+      "target_cell_accuracy": 0.9768123572697285,
+      "mean_seconds": 0.0018019900307252121,
+      "median_seconds": 0.001755699748173356,
+      "p95_seconds": 0.0027384001296013594,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "ALREADY_VALID": 1152,
+        "IMPROVED": 2353,
+        "REPAIRED": 256,
+        "UNCHANGED": 180
+      }
+    },
+    {
+      "variant": "Leaky + Zellkorrektur + lokale SAT-Reparatur",
+      "n": 20,
+      "condition": "torus",
+      "boards": 3941,
+      "valid": 2266,
+      "validity": 0.5749809692971327,
+      "target_cell_accuracy": 0.9787585638162902,
+      "mean_seconds": 0.04848180967105415,
+      "median_seconds": 0.030900999903678894,
+      "p95_seconds": 0.1689193998463452,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "ALREADY_VALID": 1152,
+        "LOCAL_UNSAT": 1372,
+        "REPAIRED": 1114,
+        "LOCAL_LIMIT": 303
+      }
+    },
+    {
+      "variant": "SAT allein / CaDiCaL 3.0.0 (Bestand)",
+      "n": 20,
+      "condition": "torus",
+      "boards": 3941,
+      "valid": 3875,
+      "validity": 0.9832529814767825,
+      "target_cell_accuracy": null,
+      "mean_seconds": 3.8935129914237847,
+      "median_seconds": 0.42384360000141896,
+      "p95_seconds": 22.4674111000204,
+      "timeouts": 66,
+      "errors": 0,
+      "statuses": {
+        "SAT": 3875,
+        "TIMEOUT": 66
+      }
+    },
+    {
+      "variant": "CNN BCE / 12",
+      "n": 20,
+      "condition": "fixed_live",
+      "boards": 3897,
+      "valid": 31,
+      "validity": 0.007954837054144213,
+      "target_cell_accuracy": 0.862704644598409,
+      "mean_seconds": 0.0008259938426615949,
+      "median_seconds": 0.0007706999313086271,
+      "p95_seconds": 0.0011236799415200948,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 3866,
+        "VALID": 31
+      }
+    },
+    {
+      "variant": "CNN Life / 6",
+      "n": 20,
+      "condition": "fixed_live",
+      "boards": 3897,
+      "valid": 670,
+      "validity": 0.17192712342827815,
+      "target_cell_accuracy": 0.9501513985116756,
+      "mean_seconds": 0.00045773664601472195,
+      "median_seconds": 0.00041699991561472416,
+      "p95_seconds": 0.0006331000477075577,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 3227,
+        "VALID": 670
+      }
+    },
+    {
+      "variant": "CNN Life / 12 ohne Maske",
+      "n": 20,
+      "condition": "fixed_live",
+      "boards": 3897,
+      "valid": 700,
+      "validity": 0.1796253528355145,
+      "target_cell_accuracy": 0.9543148575827559,
+      "mean_seconds": 0.0009558560706202819,
+      "median_seconds": 0.0009755000937730074,
+      "p95_seconds": 0.001231119967997074,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 3197,
+        "VALID": 700
+      }
+    },
+    {
+      "variant": "CNN Life / 12 ReLU",
+      "n": 20,
+      "condition": "fixed_live",
+      "boards": 3897,
+      "valid": 763,
+      "validity": 0.1957916345907108,
+      "target_cell_accuracy": 0.9600705671028996,
+      "mean_seconds": 0.0008132197867987177,
+      "median_seconds": 0.0007551000453531742,
+      "p95_seconds": 0.0010984599590301513,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 3134,
+        "VALID": 763
+      }
+    },
+    {
+      "variant": "CNN Life / 12 Leaky ReLU",
+      "n": 20,
+      "condition": "fixed_live",
+      "boards": 3897,
+      "valid": 743,
+      "validity": 0.19065948165255325,
+      "target_cell_accuracy": 0.9607114447010521,
+      "mean_seconds": 0.0009570263015129741,
+      "median_seconds": 0.0008078000973910093,
+      "p95_seconds": 0.0013261201325803994,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 3154,
+        "VALID": 743
+      }
+    },
+    {
+      "variant": "Leaky + Zellkorrektur ohne SAT",
+      "n": 20,
+      "condition": "fixed_live",
+      "boards": 3897,
+      "valid": 1000,
+      "validity": 0.25660764690787785,
+      "target_cell_accuracy": 0.9779387990762125,
+      "mean_seconds": 0.0018823546044861152,
+      "median_seconds": 0.0018384000286459923,
+      "p95_seconds": 0.0029561800882220266,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "IMPROVED": 2802,
+        "REPAIRED": 257,
+        "ALREADY_VALID": 743,
+        "UNCHANGED": 95
+      }
+    },
+    {
+      "variant": "Leaky + Zellkorrektur + lokale SAT-Reparatur",
+      "n": 20,
+      "condition": "fixed_live",
+      "boards": 3897,
+      "valid": 1872,
+      "validity": 0.48036951501154734,
+      "target_cell_accuracy": 0.9802469848601488,
+      "mean_seconds": 0.05968072845706655,
+      "median_seconds": 0.049591500079259276,
+      "p95_seconds": 0.1632679800037294,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "LOCAL_UNSAT": 2005,
+        "REPAIRED": 1129,
+        "LOCAL_LIMIT": 20,
+        "ALREADY_VALID": 743
+      }
+    },
+    {
+      "variant": "SAT allein / CaDiCaL 3.0.0 (Bestand)",
+      "n": 20,
+      "condition": "fixed_live",
+      "boards": 3897,
+      "valid": 3896,
+      "validity": 0.9997433923530922,
+      "target_cell_accuracy": null,
+      "mean_seconds": 0.4308193879908536,
+      "median_seconds": 0.35506939998595044,
+      "p95_seconds": 0.7483874399971682,
+      "timeouts": 0,
+      "errors": 1,
+      "statuses": {
+        "SAT": 3896,
+        "ERROR": 1
+      }
+    }
+  ],
+  "by_size": [
+    {
+      "variant": "CNN BCE / 12",
+      "n": 5,
+      "boards": 3016,
+      "valid": 245,
+      "validity": 0.08123342175066313,
+      "target_cell_accuracy": 0.8173607427055702,
+      "mean_seconds": 0.0005114593862559627,
+      "median_seconds": 0.0004859999753534794,
+      "p95_seconds": 0.0006625999230891466,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 245,
+        "INVALID": 2771
+      }
+    },
+    {
+      "variant": "CNN Life / 6",
+      "n": 5,
+      "boards": 3016,
+      "valid": 977,
+      "validity": 0.3239389920424403,
+      "target_cell_accuracy": 0.933209549071618,
+      "mean_seconds": 0.00030414081507162326,
+      "median_seconds": 0.0002894001081585884,
+      "p95_seconds": 0.0003949248930439353,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 977,
+        "INVALID": 2039
+      }
+    },
+    {
+      "variant": "CNN Life / 12 ohne Maske",
+      "n": 5,
+      "boards": 3016,
+      "valid": 1024,
+      "validity": 0.3395225464190981,
+      "target_cell_accuracy": 0.9275331564986737,
+      "mean_seconds": 0.0004995182043544217,
+      "median_seconds": 0.0004738001152873039,
+      "p95_seconds": 0.0006479749572463334,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 1024,
+        "INVALID": 1992
+      }
+    },
+    {
+      "variant": "CNN Life / 12 ReLU",
+      "n": 5,
+      "boards": 3016,
+      "valid": 1085,
+      "validity": 0.35974801061007955,
+      "target_cell_accuracy": 0.9379310344827586,
+      "mean_seconds": 0.000504098737575929,
+      "median_seconds": 0.00048405001871287823,
+      "p95_seconds": 0.000663725018966943,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 1085,
+        "INVALID": 1931
+      }
+    },
+    {
+      "variant": "CNN Life / 12 Leaky ReLU",
+      "n": 5,
+      "boards": 3016,
+      "valid": 1062,
+      "validity": 0.3521220159151194,
+      "target_cell_accuracy": 0.928474801061008,
+      "mean_seconds": 0.0004987824587484906,
+      "median_seconds": 0.00048370007425546646,
+      "p95_seconds": 0.0006612999713979661,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 1062,
+        "INVALID": 1954
+      }
+    },
+    {
+      "variant": "Leaky + Zellkorrektur ohne SAT",
+      "n": 5,
+      "boards": 3016,
+      "valid": 1479,
+      "validity": 0.49038461538461536,
+      "target_cell_accuracy": 0.9647082228116711,
+      "mean_seconds": 0.0007152508930994855,
+      "median_seconds": 0.0007202998967841268,
+      "p95_seconds": 0.0009596250602044165,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "ALREADY_VALID": 1062,
+        "REPAIRED": 417,
+        "IMPROVED": 848,
+        "UNCHANGED": 689
+      }
+    },
+    {
+      "variant": "Leaky + Zellkorrektur + lokale SAT-Reparatur",
+      "n": 5,
+      "boards": 3016,
+      "valid": 1571,
+      "validity": 0.5208885941644562,
+      "target_cell_accuracy": 0.9659946949602122,
+      "mean_seconds": 0.001227525728001242,
+      "median_seconds": 0.0008382999803870916,
+      "p95_seconds": 0.002971425128635019,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "ALREADY_VALID": 1062,
+        "REPAIRED": 509,
+        "LOCAL_LIMIT": 641,
+        "LOCAL_UNSAT": 804
+      }
+    },
+    {
+      "variant": "SAT allein / CaDiCaL 3.0.0 (Bestand)",
+      "n": 5,
+      "boards": 3016,
+      "valid": 3016,
+      "validity": 1.0,
+      "target_cell_accuracy": null,
+      "mean_seconds": 0.02243097214842413,
+      "median_seconds": 0.022779349994380027,
+      "p95_seconds": 0.041428024997003376,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "SAT": 3016
+      }
+    },
+    {
+      "variant": "CNN BCE / 12",
+      "n": 10,
+      "boards": 6700,
+      "valid": 239,
+      "validity": 0.035671641791044775,
+      "target_cell_accuracy": 0.8238134328358209,
+      "mean_seconds": 0.000592739656915082,
+      "median_seconds": 0.0005586999468505383,
+      "p95_seconds": 0.0008020400418899948,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 6461,
+        "VALID": 239
+      }
+    },
+    {
+      "variant": "CNN Life / 6",
+      "n": 10,
+      "boards": 6700,
+      "valid": 1301,
+      "validity": 0.19417910447761194,
+      "target_cell_accuracy": 0.9371253731343283,
+      "mean_seconds": 0.00034394082109402143,
+      "median_seconds": 0.0003227499546483159,
+      "p95_seconds": 0.0004640999366529286,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 5399,
+        "VALID": 1301
+      }
+    },
+    {
+      "variant": "CNN Life / 12 ohne Maske",
+      "n": 10,
+      "boards": 6700,
+      "valid": 1637,
+      "validity": 0.24432835820895524,
+      "target_cell_accuracy": 0.9479343283582089,
+      "mean_seconds": 0.0005675587017756345,
+      "median_seconds": 0.0005423999391496181,
+      "p95_seconds": 0.0007463349844329054,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 5063,
+        "VALID": 1637
+      }
+    },
+    {
+      "variant": "CNN Life / 12 ReLU",
+      "n": 10,
+      "boards": 6700,
+      "valid": 1569,
+      "validity": 0.23417910447761195,
+      "target_cell_accuracy": 0.9468074626865671,
+      "mean_seconds": 0.000585495747674479,
+      "median_seconds": 0.0005548000335693359,
+      "p95_seconds": 0.0007998048095032572,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 5131,
+        "VALID": 1569
+      }
+    },
+    {
+      "variant": "CNN Life / 12 Leaky ReLU",
+      "n": 10,
+      "boards": 6700,
+      "valid": 1786,
+      "validity": 0.2665671641791045,
+      "target_cell_accuracy": 0.9517477611940298,
+      "mean_seconds": 0.0005694899246193913,
+      "median_seconds": 0.0005544000305235386,
+      "p95_seconds": 0.0007695049280300735,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 4914,
+        "VALID": 1786
+      }
+    },
+    {
+      "variant": "Leaky + Zellkorrektur ohne SAT",
+      "n": 10,
+      "boards": 6700,
+      "valid": 2636,
+      "validity": 0.3934328358208955,
+      "target_cell_accuracy": 0.9761910447761194,
+      "mean_seconds": 0.0009350654474501289,
+      "median_seconds": 0.0009310999885201454,
+      "p95_seconds": 0.0013022101367823778,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "IMPROVED": 3601,
+        "ALREADY_VALID": 1786,
+        "REPAIRED": 850,
+        "UNCHANGED": 463
+      }
+    },
+    {
+      "variant": "Leaky + Zellkorrektur + lokale SAT-Reparatur",
+      "n": 10,
+      "boards": 6700,
+      "valid": 4152,
+      "validity": 0.6197014925373134,
+      "target_cell_accuracy": 0.9797746268656716,
+      "mean_seconds": 0.010526409879180867,
+      "median_seconds": 0.005527449888177216,
+      "p95_seconds": 0.03589676466071978,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "LOCAL_UNSAT": 2008,
+        "ALREADY_VALID": 1786,
+        "REPAIRED": 2366,
+        "LOCAL_LIMIT": 540
+      }
+    },
+    {
+      "variant": "SAT allein / CaDiCaL 3.0.0 (Bestand)",
+      "n": 10,
+      "boards": 6700,
+      "valid": 6700,
+      "validity": 1.0,
+      "target_cell_accuracy": null,
+      "mean_seconds": 0.12498359516457613,
+      "median_seconds": 0.06605145000503398,
+      "p95_seconds": 0.502493874990612,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "SAT": 6700
+      }
+    },
+    {
+      "variant": "CNN BCE / 12",
+      "n": 15,
+      "boards": 7466,
+      "valid": 54,
+      "validity": 0.007232788641843022,
+      "target_cell_accuracy": 0.8445444533738131,
+      "mean_seconds": 0.0007122007789346745,
+      "median_seconds": 0.000674000009894371,
+      "p95_seconds": 0.0009690500446595252,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 7412,
+        "VALID": 54
+      }
+    },
+    {
+      "variant": "CNN Life / 6",
+      "n": 15,
+      "boards": 7466,
+      "valid": 1429,
+      "validity": 0.19140101794803108,
+      "target_cell_accuracy": 0.9453736940798285,
+      "mean_seconds": 0.0004042076641302521,
+      "median_seconds": 0.0003776000812649727,
+      "p95_seconds": 0.0005446999566629529,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 1429,
+        "INVALID": 6037
+      }
+    },
+    {
+      "variant": "CNN Life / 12 ohne Maske",
+      "n": 15,
+      "boards": 7466,
+      "valid": 1785,
+      "validity": 0.2390838467720332,
+      "target_cell_accuracy": 0.9575700211328393,
+      "mean_seconds": 0.0006925412682924164,
+      "median_seconds": 0.0006581000052392483,
+      "p95_seconds": 0.0009243499953299761,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 1785,
+        "INVALID": 5681
+      }
+    },
+    {
+      "variant": "CNN Life / 12 ReLU",
+      "n": 15,
+      "boards": 7466,
+      "valid": 1647,
+      "validity": 0.22060005357621215,
+      "target_cell_accuracy": 0.9529017471798077,
+      "mean_seconds": 0.0007030854411792442,
+      "median_seconds": 0.0006671000737696886,
+      "p95_seconds": 0.0009628999978303909,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 5819,
+        "VALID": 1647
+      }
+    },
+    {
+      "variant": "CNN Life / 12 Leaky ReLU",
+      "n": 15,
+      "boards": 7466,
+      "valid": 1884,
+      "validity": 0.25234395928207876,
+      "target_cell_accuracy": 0.9612245140935203,
+      "mean_seconds": 0.0007678461016911466,
+      "median_seconds": 0.0007114500040188432,
+      "p95_seconds": 0.0009966750512830913,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 1884,
+        "INVALID": 5582
+      }
+    },
+    {
+      "variant": "Leaky + Zellkorrektur ohne SAT",
+      "n": 15,
+      "boards": 7466,
+      "valid": 2404,
+      "validity": 0.32199303509241894,
+      "target_cell_accuracy": 0.9770289013900051,
+      "mean_seconds": 0.0012901554625364608,
+      "median_seconds": 0.0012788500171154737,
+      "p95_seconds": 0.001858124858699739,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "ALREADY_VALID": 1884,
+        "IMPROVED": 4654,
+        "REPAIRED": 520,
+        "UNCHANGED": 408
+      }
+    },
+    {
+      "variant": "Leaky + Zellkorrektur + lokale SAT-Reparatur",
+      "n": 15,
+      "boards": 7466,
+      "valid": 3903,
+      "validity": 0.5227698901687651,
+      "target_cell_accuracy": 0.9793749441914457,
+      "mean_seconds": 0.027676288465795375,
+      "median_seconds": 0.02164190006442368,
+      "p95_seconds": 0.08467342506628484,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "ALREADY_VALID": 1884,
+        "LOCAL_UNSAT": 3198,
+        "REPAIRED": 2019,
+        "LOCAL_LIMIT": 365
+      }
+    },
+    {
+      "variant": "SAT allein / CaDiCaL 3.0.0 (Bestand)",
+      "n": 15,
+      "boards": 7466,
+      "valid": 7465,
+      "validity": 0.9998660594695955,
+      "target_cell_accuracy": null,
+      "mean_seconds": 0.7035724525852239,
+      "median_seconds": 0.1785668499796884,
+      "p95_seconds": 2.7743215749942465,
+      "timeouts": 1,
+      "errors": 0,
+      "statuses": {
+        "SAT": 7465,
+        "TIMEOUT": 1
+      }
+    },
+    {
+      "variant": "CNN BCE / 12",
+      "n": 20,
+      "boards": 7838,
+      "valid": 142,
+      "validity": 0.01811686654758867,
+      "target_cell_accuracy": 0.8473800714467976,
+      "mean_seconds": 0.0008684013546360113,
+      "median_seconds": 0.0008155000396072865,
+      "p95_seconds": 0.0011739299749024211,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 7696,
+        "VALID": 142
+      }
+    },
+    {
+      "variant": "CNN Life / 6",
+      "n": 20,
+      "boards": 7838,
+      "valid": 1481,
+      "validity": 0.18895126307731563,
+      "target_cell_accuracy": 0.9488804541974993,
+      "mean_seconds": 0.0004780132574038535,
+      "median_seconds": 0.00045180018059909344,
+      "p95_seconds": 0.0006572001148015261,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "INVALID": 6357,
+        "VALID": 1481
+      }
+    },
+    {
+      "variant": "CNN Life / 12 ohne Maske",
+      "n": 20,
+      "boards": 7838,
+      "valid": 1693,
+      "validity": 0.21599897933146212,
+      "target_cell_accuracy": 0.9554762056647104,
+      "mean_seconds": 0.0009260427546999925,
+      "median_seconds": 0.0008573499508202076,
+      "p95_seconds": 0.0012227148981764913,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 1693,
+        "INVALID": 6145
+      }
+    },
+    {
+      "variant": "CNN Life / 12 ReLU",
+      "n": 20,
+      "boards": 7838,
+      "valid": 1753,
+      "validity": 0.2236539933656545,
+      "target_cell_accuracy": 0.9598714595560092,
+      "mean_seconds": 0.0008585884917359186,
+      "median_seconds": 0.0008095999946817756,
+      "p95_seconds": 0.0011782748741097746,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 1753,
+        "INVALID": 6085
+      }
+    },
+    {
+      "variant": "CNN Life / 12 Leaky ReLU",
+      "n": 20,
+      "boards": 7838,
+      "valid": 1895,
+      "validity": 0.24177085991324318,
+      "target_cell_accuracy": 0.9633490686399592,
+      "mean_seconds": 0.0010250074899491397,
+      "median_seconds": 0.0009145999792963266,
+      "p95_seconds": 0.001410400029271841,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "VALID": 1895,
+        "INVALID": 5943
+      }
+    },
+    {
+      "variant": "Leaky + Zellkorrektur ohne SAT",
+      "n": 20,
+      "boards": 7838,
+      "valid": 2408,
+      "validity": 0.30722122990558814,
+      "target_cell_accuracy": 0.9773724164327635,
+      "mean_seconds": 0.0018419467472276668,
+      "median_seconds": 0.0017944498686119914,
+      "p95_seconds": 0.002861730218864977,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "ALREADY_VALID": 1895,
+        "IMPROVED": 5155,
+        "REPAIRED": 513,
+        "UNCHANGED": 275
+      }
+    },
+    {
+      "variant": "Leaky + Zellkorrektur + lokale SAT-Reparatur",
+      "n": 20,
+      "boards": 7838,
+      "valid": 4138,
+      "validity": 0.5279408012248022,
+      "target_cell_accuracy": 0.9794985965807604,
+      "mean_seconds": 0.054049835507886286,
+      "median_seconds": 0.04366399999707937,
+      "p95_seconds": 0.16514936492312696,
+      "timeouts": 0,
+      "errors": 0,
+      "statuses": {
+        "ALREADY_VALID": 1895,
+        "LOCAL_UNSAT": 3377,
+        "REPAIRED": 2243,
+        "LOCAL_LIMIT": 323
+      }
+    },
+    {
+      "variant": "SAT allein / CaDiCaL 3.0.0 (Bestand)",
+      "n": 20,
+      "boards": 7838,
+      "valid": 7771,
+      "validity": 0.9914519009951518,
+      "target_cell_accuracy": null,
+      "mean_seconds": 2.171885411355128,
+      "median_seconds": 0.37956770000164397,
+      "p95_seconds": 9.290306295003392,
+      "timeouts": 66,
+      "errors": 1,
+      "statuses": {
+        "SAT": 7771,
+        "TIMEOUT": 66,
+        "ERROR": 1
+      }
+    }
+  ]
+}

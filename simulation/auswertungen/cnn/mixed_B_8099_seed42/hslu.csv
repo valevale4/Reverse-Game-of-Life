@@ -1,0 +1,5 @@
+﻿rand;abstand;cnn;zellkorrektur;lokal
+torus;2;15;5;5
+torus;1;12;5;5
+fixed_live;2;9;3;0
+fixed_live;1;5;2;2

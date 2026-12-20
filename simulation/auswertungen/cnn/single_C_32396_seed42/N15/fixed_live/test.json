@@ -1,0 +1,8 @@
+{
+  "n": 3710,
+  "valid_boards": 936,
+  "validity": 0.2522911051212938,
+  "mean_wrong_target_cells": 6.101078167115903,
+  "target_cell_accuracy": 0.9728840970350404,
+  "predecessor_label_cell_accuracy": 0.6537142857142857
+}

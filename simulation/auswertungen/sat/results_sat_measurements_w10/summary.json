@@ -1,0 +1,3885 @@
+{
+  "solver": "cadical300",
+  "timeout_seconds": 60,
+  "worker_count": 10,
+  "datasets": [
+    {
+      "n": 5,
+      "condition": "fixed_live",
+      "planned": 1012,
+      "recorded": 1012,
+      "missing": 0,
+      "SAT": 1012,
+      "UNSAT": 0,
+      "TIMEOUT": 0,
+      "UNKNOWN": 0,
+      "ERROR": 0,
+      "validated_sat": 1012,
+      "success_rate": 1.0,
+      "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+      "timing_samples": 1012,
+      "encoding_seconds": {
+        "median": 0.0050606500008143485,
+        "p90": 0.006471479978063144,
+        "mean": 0.005271096936951156,
+        "max": 0.021707499981857836
+      },
+      "solver_setup_seconds": {
+        "median": 0.0026057499926537275,
+        "p90": 0.0034307399910176173,
+        "mean": 0.002599489229073032,
+        "max": 0.004668299981858581
+      },
+      "solver_seconds": {
+        "median": 0.0019739000126719475,
+        "p90": 0.0033808299893280493,
+        "mean": 0.0018540730231359653,
+        "max": 0.006613599980482832
+      },
+      "validation_seconds": {
+        "median": 0.00012399998377077281,
+        "p90": 0.0001385000068694353,
+        "mean": 0.00012390079012296158,
+        "max": 0.0004619999963324517
+      },
+      "total_seconds": {
+        "median": 0.009603950005839579,
+        "p90": 0.013194559988914988,
+        "mean": 0.010006228458122976,
+        "max": 0.02791350000188686
+      },
+      "n_variables": {
+        "min": 25,
+        "median": 25.0,
+        "max": 25
+      },
+      "n_clauses": {
+        "min": 1429,
+        "median": 2073.0,
+        "max": 3225
+      },
+      "target_density_groups": [
+        {
+          "bin": 0,
+          "lower": 0.0,
+          "upper": 0.1,
+          "planned": 22,
+          "recorded": 22,
+          "missing": 0,
+          "SAT": 22,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 22,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 22,
+          "encoding_seconds": {
+            "median": 0.004118900003959425,
+            "p90": 0.0047841799940215425,
+            "mean": 0.004011322726992975,
+            "max": 0.004869700002018362
+          },
+          "solver_setup_seconds": {
+            "median": 0.0019161999953212216,
+            "p90": 0.0024990600242745134,
+            "mean": 0.0019371590923666108,
+            "max": 0.0030112999957054853
+          },
+          "solver_seconds": {
+            "median": 0.001667100004851818,
+            "p90": 0.003366969976923429,
+            "mean": 0.0015807499968848954,
+            "max": 0.004406399995787069
+          },
+          "validation_seconds": {
+            "median": 0.00012195001181680709,
+            "p90": 0.00013622999249491842,
+            "mean": 0.00013264090838757429,
+            "max": 0.00038660000427626073
+          },
+          "total_seconds": {
+            "median": 0.007101750001311302,
+            "p90": 0.010464919987134636,
+            "mean": 0.007816390905645676,
+            "max": 0.012724999978672713
+          },
+          "n_variables": {
+            "min": 25,
+            "median": 25.0,
+            "max": 25
+          },
+          "n_clauses": {
+            "min": 1429,
+            "median": 1601.0,
+            "max": 1773
+          }
+        },
+        {
+          "bin": 1,
+          "lower": 0.1,
+          "upper": 0.2,
+          "planned": 244,
+          "recorded": 244,
+          "missing": 0,
+          "SAT": 244,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 244,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 244,
+          "encoding_seconds": {
+            "median": 0.004710450011771172,
+            "p90": 0.0055308099894318735,
+            "mean": 0.004629932786958277,
+            "max": 0.016889199992874637
+          },
+          "solver_setup_seconds": {
+            "median": 0.00235505000455305,
+            "p90": 0.003002330014714971,
+            "mean": 0.0022939409839741304,
+            "max": 0.0037755999946966767
+          },
+          "solver_seconds": {
+            "median": 0.0020607000042218715,
+            "p90": 0.003374459993210621,
+            "mean": 0.0018683512283386053,
+            "max": 0.004493799991905689
+          },
+          "validation_seconds": {
+            "median": 0.00012374998186714947,
+            "p90": 0.0001378700020723045,
+            "mean": 0.00012488237660393485,
+            "max": 0.0004619999963324517
+          },
+          "total_seconds": {
+            "median": 0.008838200010359287,
+            "p90": 0.011889840016374364,
+            "mean": 0.009068087295731187,
+            "max": 0.0234063999960199
+          },
+          "n_variables": {
+            "min": 25,
+            "median": 25.0,
+            "max": 25
+          },
+          "n_clauses": {
+            "min": 1489,
+            "median": 1893.0,
+            "max": 2237
+          }
+        },
+        {
+          "bin": 2,
+          "lower": 0.2,
+          "upper": 0.3,
+          "planned": 596,
+          "recorded": 596,
+          "missing": 0,
+          "SAT": 596,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 596,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 596,
+          "encoding_seconds": {
+            "median": 0.0051961999997729436,
+            "p90": 0.0064602999918861315,
+            "mean": 0.005416879698061056,
+            "max": 0.021707499981857836
+          },
+          "solver_setup_seconds": {
+            "median": 0.002674000003025867,
+            "p90": 0.003423649992328137,
+            "mean": 0.002654987583712334,
+            "max": 0.004635300021618605
+          },
+          "solver_seconds": {
+            "median": 0.00203575000341516,
+            "p90": 0.0033824500133050606,
+            "mean": 0.0018895786908383312,
+            "max": 0.006613599980482832
+          },
+          "validation_seconds": {
+            "median": 0.00012409998453222215,
+            "p90": 0.00013970001600682735,
+            "mean": 0.00012364882486325457,
+            "max": 0.00028440001187846065
+          },
+          "total_seconds": {
+            "median": 0.009749349992489442,
+            "p90": 0.013408950006123632,
+            "mean": 0.010244617113826371,
+            "max": 0.02791350000188686
+          },
+          "n_variables": {
+            "min": 25,
+            "median": 25.0,
+            "max": 25
+          },
+          "n_clauses": {
+            "min": 1609,
+            "median": 2185.0,
+            "max": 2933
+          }
+        },
+        {
+          "bin": 3,
+          "lower": 0.3,
+          "upper": 0.4,
+          "planned": 131,
+          "recorded": 131,
+          "missing": 0,
+          "SAT": 131,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 131,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 131,
+          "encoding_seconds": {
+            "median": 0.005618900002446026,
+            "p90": 0.007348000013735145,
+            "mean": 0.005965192366581595,
+            "max": 0.017316000012215227
+          },
+          "solver_setup_seconds": {
+            "median": 0.0029685999907087535,
+            "p90": 0.003877100010868162,
+            "mean": 0.002953287021422275,
+            "max": 0.004668299981858581
+          },
+          "solver_seconds": {
+            "median": 0.0017266999930143356,
+            "p90": 0.0033164999913424253,
+            "mean": 0.0017931671757144385,
+            "max": 0.005883300007553771
+          },
+          "validation_seconds": {
+            "median": 0.00012429998605512083,
+            "p90": 0.00013620001845993102,
+            "mean": 0.00012251679436303675,
+            "max": 0.00015580002218484879
+          },
+          "total_seconds": {
+            "median": 0.010337299987440929,
+            "p90": 0.014743699983227998,
+            "mean": 0.0109937465629711,
+            "max": 0.023263100010808557
+          },
+          "n_variables": {
+            "min": 25,
+            "median": 25.0,
+            "max": 25
+          },
+          "n_clauses": {
+            "min": 1789,
+            "median": 2477.0,
+            "max": 3225
+          }
+        },
+        {
+          "bin": 4,
+          "lower": 0.4,
+          "upper": 0.5,
+          "planned": 19,
+          "recorded": 19,
+          "missing": 0,
+          "SAT": 19,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 19,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 19,
+          "encoding_seconds": {
+            "median": 0.0055269000004045665,
+            "p90": 0.007110360002843663,
+            "mean": 0.005605100006122436,
+            "max": 0.007991600024979562
+          },
+          "solver_setup_seconds": {
+            "median": 0.0033822999976109713,
+            "p90": 0.003937420004513114,
+            "mean": 0.0031100421053308403,
+            "max": 0.004537900007562712
+          },
+          "solver_seconds": {
+            "median": 0.0013681999989785254,
+            "p90": 0.0028952799970284105,
+            "mean": 0.0012933631583827694,
+            "max": 0.0034113999863620847
+          },
+          "validation_seconds": {
+            "median": 0.0001196000084746629,
+            "p90": 0.00013576000928878785,
+            "mean": 0.00011862105518383415,
+            "max": 0.00014329998521134257
+          },
+          "total_seconds": {
+            "median": 0.010907199990469962,
+            "p90": 0.01293159999186173,
+            "mean": 0.010302984207795051,
+            "max": 0.01629739999771118
+          },
+          "n_variables": {
+            "min": 25,
+            "median": 25.0,
+            "max": 25
+          },
+          "n_clauses": {
+            "min": 1909,
+            "median": 2657.0,
+            "max": 3061
+          }
+        },
+        {
+          "bin": 5,
+          "lower": 0.5,
+          "upper": 0.6,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        },
+        {
+          "bin": 6,
+          "lower": 0.6,
+          "upper": 0.7,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        },
+        {
+          "bin": 7,
+          "lower": 0.7,
+          "upper": 0.8,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        },
+        {
+          "bin": 8,
+          "lower": 0.8,
+          "upper": 0.9,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        },
+        {
+          "bin": 9,
+          "lower": 0.9,
+          "upper": 1.0,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "condition": "torus",
+      "planned": 2004,
+      "recorded": 2004,
+      "missing": 0,
+      "SAT": 2004,
+      "UNSAT": 0,
+      "TIMEOUT": 0,
+      "UNKNOWN": 0,
+      "ERROR": 0,
+      "validated_sat": 2004,
+      "success_rate": 1.0,
+      "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+      "timing_samples": 2004,
+      "encoding_seconds": {
+        "median": 0.012957500002812594,
+        "p90": 0.016650130011839792,
+        "mean": 0.013208851796379007,
+        "max": 0.030880699981935322
+      },
+      "solver_setup_seconds": {
+        "median": 0.006296299994573928,
+        "p90": 0.00832199998840224,
+        "mean": 0.006213300997904175,
+        "max": 0.012161199992988259
+      },
+      "solver_seconds": {
+        "median": 0.00687019998440519,
+        "p90": 0.01682662001112476,
+        "mean": 0.008863539171844076,
+        "max": 0.03140969999367371
+      },
+      "validation_seconds": {
+        "median": 0.00013359999866224825,
+        "p90": 0.00015216999454423786,
+        "mean": 0.00013416636752454052,
+        "max": 0.00046900002053007483
+      },
+      "total_seconds": {
+        "median": 0.0274541500111809,
+        "p90": 0.04015464000403881,
+        "mean": 0.028705343712588188,
+        "max": 0.06008660001680255
+      },
+      "n_variables": {
+        "min": 25,
+        "median": 25.0,
+        "max": 25
+      },
+      "n_clauses": {
+        "min": 3757,
+        "median": 5381.0,
+        "max": 7933
+      },
+      "target_density_groups": [
+        {
+          "bin": 0,
+          "lower": 0.0,
+          "upper": 0.1,
+          "planned": 31,
+          "recorded": 31,
+          "missing": 0,
+          "SAT": 31,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 31,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 31,
+          "encoding_seconds": {
+            "median": 0.00994289998197928,
+            "p90": 0.012406499998178333,
+            "mean": 0.010439341932895684,
+            "max": 0.021644399996148422
+          },
+          "solver_setup_seconds": {
+            "median": 0.00473809998948127,
+            "p90": 0.0056062999938149005,
+            "mean": 0.0043929032230329125,
+            "max": 0.005761599983088672
+          },
+          "solver_seconds": {
+            "median": 0.004071200004545972,
+            "p90": 0.0048744999803602695,
+            "mean": 0.0038678516106184333,
+            "max": 0.005456700018839911
+          },
+          "validation_seconds": {
+            "median": 0.00012969999806955457,
+            "p90": 0.00014560000272467732,
+            "mean": 0.0001306838680794763,
+            "max": 0.0001790999958757311
+          },
+          "total_seconds": {
+            "median": 0.019597500009695068,
+            "p90": 0.022914100001798943,
+            "mean": 0.0190609096832979,
+            "max": 0.03158940002322197
+          },
+          "n_variables": {
+            "min": 25,
+            "median": 25.0,
+            "max": 25
+          },
+          "n_clauses": {
+            "min": 3757,
+            "median": 3989.0,
+            "max": 3989
+          }
+        },
+        {
+          "bin": 1,
+          "lower": 0.1,
+          "upper": 0.2,
+          "planned": 263,
+          "recorded": 263,
+          "missing": 0,
+          "SAT": 263,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 263,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 263,
+          "encoding_seconds": {
+            "median": 0.011613500013481826,
+            "p90": 0.013501379988156259,
+            "mean": 0.011404557793645522,
+            "max": 0.022396400017896667
+          },
+          "solver_setup_seconds": {
+            "median": 0.005497500009369105,
+            "p90": 0.006336739979451523,
+            "mean": 0.005076063498425273,
+            "max": 0.007133800012525171
+          },
+          "solver_seconds": {
+            "median": 0.0042468000028748065,
+            "p90": 0.0055793000152334574,
+            "mean": 0.004310003042702666,
+            "max": 0.010913800011621788
+          },
+          "validation_seconds": {
+            "median": 0.0001303000026382506,
+            "p90": 0.00014790001441724598,
+            "mean": 0.00013200266148625898,
+            "max": 0.00034610001603141427
+          },
+          "total_seconds": {
+            "median": 0.0216593999939505,
+            "p90": 0.02571579999639653,
+            "mean": 0.021165825474384052,
+            "max": 0.034408200008329004
+          },
+          "n_variables": {
+            "min": 25,
+            "median": 25.0,
+            "max": 25
+          },
+          "n_clauses": {
+            "min": 4221,
+            "median": 4453.0,
+            "max": 4453
+          }
+        },
+        {
+          "bin": 2,
+          "lower": 0.2,
+          "upper": 0.3,
+          "planned": 584,
+          "recorded": 584,
+          "missing": 0,
+          "SAT": 584,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 584,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 584,
+          "encoding_seconds": {
+            "median": 0.012372400000458583,
+            "p90": 0.014752979992772452,
+            "mean": 0.012403209589225198,
+            "max": 0.029090600000927225
+          },
+          "solver_setup_seconds": {
+            "median": 0.006129950008471496,
+            "p90": 0.007129510008962825,
+            "mean": 0.005695900855729857,
+            "max": 0.00839629999245517
+          },
+          "solver_seconds": {
+            "median": 0.005221799990977161,
+            "p90": 0.010495429995353333,
+            "mean": 0.006190222945319065,
+            "max": 0.02627800000482239
+          },
+          "validation_seconds": {
+            "median": 0.00013354999828152359,
+            "p90": 0.0001514399889856577,
+            "mean": 0.00013367705499037322,
+            "max": 0.00031990002025850117
+          },
+          "total_seconds": {
+            "median": 0.024432999998680316,
+            "p90": 0.031452499993611126,
+            "mean": 0.024677005992948767,
+            "max": 0.0435861999867484
+          },
+          "n_variables": {
+            "min": 25,
+            "median": 25.0,
+            "max": 25
+          },
+          "n_clauses": {
+            "min": 4685,
+            "median": 4917.0,
+            "max": 5149
+          }
+        },
+        {
+          "bin": 3,
+          "lower": 0.3,
+          "upper": 0.4,
+          "planned": 426,
+          "recorded": 426,
+          "missing": 0,
+          "SAT": 426,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 426,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 426,
+          "encoding_seconds": {
+            "median": 0.013494899991201237,
+            "p90": 0.015796500010765158,
+            "mean": 0.013385932394653174,
+            "max": 0.029012500017415732
+          },
+          "solver_setup_seconds": {
+            "median": 0.006694750001770444,
+            "p90": 0.007860500016249716,
+            "mean": 0.006361074178540279,
+            "max": 0.009038299991516396
+          },
+          "solver_seconds": {
+            "median": 0.008865699986927211,
+            "p90": 0.016724050001357682,
+            "mean": 0.00990524929617488,
+            "max": 0.02524629997787997
+          },
+          "validation_seconds": {
+            "median": 0.00013434998982120305,
+            "p90": 0.00015350000467151403,
+            "mean": 0.00013601009301106694,
+            "max": 0.00046900002053007483
+          },
+          "total_seconds": {
+            "median": 0.029416849996778183,
+            "p90": 0.039227050001500174,
+            "mean": 0.030075227699699995,
+            "max": 0.054726699978346005
+          },
+          "n_variables": {
+            "min": 25,
+            "median": 25.0,
+            "max": 25
+          },
+          "n_clauses": {
+            "min": 5381,
+            "median": 5613.0,
+            "max": 5613
+          }
+        },
+        {
+          "bin": 4,
+          "lower": 0.4,
+          "upper": 0.5,
+          "planned": 502,
+          "recorded": 502,
+          "missing": 0,
+          "SAT": 502,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 502,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 502,
+          "encoding_seconds": {
+            "median": 0.014343749993713573,
+            "p90": 0.016867379989707845,
+            "mean": 0.01423383745000989,
+            "max": 0.030880699981935322
+          },
+          "solver_setup_seconds": {
+            "median": 0.007332250010222197,
+            "p90": 0.008560359993134625,
+            "mean": 0.006867664940532323,
+            "max": 0.009595599985914305
+          },
+          "solver_seconds": {
+            "median": 0.011718549998477101,
+            "p90": 0.019937360013136642,
+            "mean": 0.012265539641663213,
+            "max": 0.03140969999367371
+          },
+          "validation_seconds": {
+            "median": 0.00013434998982120305,
+            "p90": 0.0001533699774881825,
+            "mean": 0.00013493685418437514,
+            "max": 0.00033680000342428684
+          },
+          "total_seconds": {
+            "median": 0.033075449988245964,
+            "p90": 0.04347607001836878,
+            "mean": 0.03382683565804876,
+            "max": 0.06008660001680255
+          },
+          "n_variables": {
+            "min": 25,
+            "median": 25.0,
+            "max": 25
+          },
+          "n_clauses": {
+            "min": 5845,
+            "median": 6077.0,
+            "max": 6309
+          }
+        },
+        {
+          "bin": 5,
+          "lower": 0.5,
+          "upper": 0.6,
+          "planned": 147,
+          "recorded": 147,
+          "missing": 0,
+          "SAT": 147,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 147,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 147,
+          "encoding_seconds": {
+            "median": 0.015501699992455542,
+            "p90": 0.017768820002675056,
+            "mean": 0.015285161225644706,
+            "max": 0.028893600014271215
+          },
+          "solver_setup_seconds": {
+            "median": 0.00797239999519661,
+            "p90": 0.009197840007254853,
+            "mean": 0.00736688435268525,
+            "max": 0.012161199992988259
+          },
+          "solver_seconds": {
+            "median": 0.01193439998314716,
+            "p90": 0.02005584000144154,
+            "mean": 0.01267877210832049,
+            "max": 0.027807300008134916
+          },
+          "validation_seconds": {
+            "median": 0.00013340002624318004,
+            "p90": 0.0001498200057540089,
+            "mean": 0.00013293061273958104,
+            "max": 0.0001838000025600195
+          },
+          "total_seconds": {
+            "median": 0.0351096999947913,
+            "p90": 0.04629900000290945,
+            "mean": 0.03580509115514966,
+            "max": 0.057195200002752244
+          },
+          "n_variables": {
+            "min": 25,
+            "median": 25.0,
+            "max": 25
+          },
+          "n_clauses": {
+            "min": 6541,
+            "median": 6541.0,
+            "max": 6773
+          }
+        },
+        {
+          "bin": 6,
+          "lower": 0.6,
+          "upper": 0.7,
+          "planned": 49,
+          "recorded": 49,
+          "missing": 0,
+          "SAT": 49,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 49,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 49,
+          "encoding_seconds": {
+            "median": 0.01594509999267757,
+            "p90": 0.018707159999758007,
+            "mean": 0.01574327551037529,
+            "max": 0.02570009999908507
+          },
+          "solver_setup_seconds": {
+            "median": 0.008690499991644174,
+            "p90": 0.009733660012716427,
+            "mean": 0.00809751428563946,
+            "max": 0.010693900025216863
+          },
+          "solver_seconds": {
+            "median": 0.012351799989119172,
+            "p90": 0.019518420007079845,
+            "mean": 0.012898175509133357,
+            "max": 0.026288799999747425
+          },
+          "validation_seconds": {
+            "median": 0.00013359999866224825,
+            "p90": 0.00015114000998437405,
+            "mean": 0.00013385510205158165,
+            "max": 0.00017329998081550002
+          },
+          "total_seconds": {
+            "median": 0.03795669999090023,
+            "p90": 0.04515270000556484,
+            "mean": 0.0372095571424603,
+            "max": 0.05080080000334419
+          },
+          "n_variables": {
+            "min": 25,
+            "median": 25.0,
+            "max": 25
+          },
+          "n_clauses": {
+            "min": 7005,
+            "median": 7005.0,
+            "max": 7469
+          }
+        },
+        {
+          "bin": 7,
+          "lower": 0.7,
+          "upper": 0.8,
+          "planned": 2,
+          "recorded": 2,
+          "missing": 0,
+          "SAT": 2,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 2,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 2,
+          "encoding_seconds": {
+            "median": 0.018956749991048127,
+            "p90": 0.019335109984967857,
+            "mean": 0.018956749991048127,
+            "max": 0.01942969998344779
+          },
+          "solver_setup_seconds": {
+            "median": 0.008384400003706105,
+            "p90": 0.009865199998603202,
+            "mean": 0.008384400003706105,
+            "max": 0.010235399997327477
+          },
+          "solver_seconds": {
+            "median": 0.010640449996571988,
+            "p90": 0.01566440999740735,
+            "mean": 0.010640449996571988,
+            "max": 0.016920399997616187
+          },
+          "validation_seconds": {
+            "median": 0.00012790001346729696,
+            "p90": 0.00014094001962803305,
+            "mean": 0.00012790001346729696,
+            "max": 0.00014420002116821706
+          },
+          "total_seconds": {
+            "median": 0.03845089999958873,
+            "p90": 0.045419700001366435,
+            "mean": 0.03845089999958873,
+            "max": 0.047161900001810864
+          },
+          "n_variables": {
+            "min": 25,
+            "median": 25.0,
+            "max": 25
+          },
+          "n_clauses": {
+            "min": 7701,
+            "median": 7817.0,
+            "max": 7933
+          }
+        },
+        {
+          "bin": 8,
+          "lower": 0.8,
+          "upper": 0.9,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        },
+        {
+          "bin": 9,
+          "lower": 0.9,
+          "upper": 1.0,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "condition": "fixed_live",
+      "planned": 3367,
+      "recorded": 3367,
+      "missing": 0,
+      "SAT": 3367,
+      "UNSAT": 0,
+      "TIMEOUT": 0,
+      "UNKNOWN": 0,
+      "ERROR": 0,
+      "validated_sat": 3367,
+      "success_rate": 1.0,
+      "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+      "timing_samples": 3367,
+      "encoding_seconds": {
+        "median": 0.030496799998218194,
+        "p90": 0.03998353999340907,
+        "mean": 0.0309742794774668,
+        "max": 0.057525699987309054
+      },
+      "solver_setup_seconds": {
+        "median": 0.01325160000124015,
+        "p90": 0.01824557999498211,
+        "mean": 0.013421412741244053,
+        "max": 0.02651490000425838
+      },
+      "solver_seconds": {
+        "median": 0.008699700003489852,
+        "p90": 0.012566260003950449,
+        "mean": 0.008844922809412605,
+        "max": 0.02418579999357462
+      },
+      "validation_seconds": {
+        "median": 0.0001587000151630491,
+        "p90": 0.00018314001499675214,
+        "mean": 0.00015943569898008438,
+        "max": 0.0007141999958548695
+      },
+      "total_seconds": {
+        "median": 0.053175600012764335,
+        "p90": 0.0683820599981118,
+        "mean": 0.05384518167548102,
+        "max": 0.09436509999795817
+      },
+      "n_variables": {
+        "min": 100,
+        "median": 100.0,
+        "max": 100
+      },
+      "n_clauses": {
+        "min": 9356,
+        "median": 12516.0,
+        "max": 18008
+      },
+      "target_density_groups": [
+        {
+          "bin": 0,
+          "lower": 0.0,
+          "upper": 0.1,
+          "planned": 632,
+          "recorded": 632,
+          "missing": 0,
+          "SAT": 632,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 632,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 632,
+          "encoding_seconds": {
+            "median": 0.02611044999503065,
+            "p90": 0.03358791000209749,
+            "mean": 0.026807284019152482,
+            "max": 0.046608799981186166
+          },
+          "solver_setup_seconds": {
+            "median": 0.011265200009802356,
+            "p90": 0.01453252999635879,
+            "mean": 0.011188285917445613,
+            "max": 0.017156599991722032
+          },
+          "solver_seconds": {
+            "median": 0.007425749994581565,
+            "p90": 0.010410270010470412,
+            "mean": 0.00709402215146884,
+            "max": 0.012560300005134195
+          },
+          "validation_seconds": {
+            "median": 0.00015934999100863934,
+            "p90": 0.0001843900070525706,
+            "mean": 0.0001600237336316252,
+            "max": 0.0005043999990448356
+          },
+          "total_seconds": {
+            "median": 0.04560810001567006,
+            "p90": 0.055933380013448185,
+            "mean": 0.04563064288079578,
+            "max": 0.06973180000204593
+          },
+          "n_variables": {
+            "min": 100,
+            "median": 100.0,
+            "max": 100
+          },
+          "n_clauses": {
+            "min": 9356,
+            "median": 10284.0,
+            "max": 11212
+          }
+        },
+        {
+          "bin": 1,
+          "lower": 0.1,
+          "upper": 0.2,
+          "planned": 869,
+          "recorded": 869,
+          "missing": 0,
+          "SAT": 869,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 869,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 869,
+          "encoding_seconds": {
+            "median": 0.029291700018802658,
+            "p90": 0.037284319987520576,
+            "mean": 0.029747283889265556,
+            "max": 0.05142059997888282
+          },
+          "solver_setup_seconds": {
+            "median": 0.01284690000466071,
+            "p90": 0.01675026000593789,
+            "mean": 0.012750413924427778,
+            "max": 0.020767200010595843
+          },
+          "solver_seconds": {
+            "median": 0.008322600013343617,
+            "p90": 0.011208600009558723,
+            "mean": 0.008435448561714676,
+            "max": 0.014633200014941394
+          },
+          "validation_seconds": {
+            "median": 0.00015959999291226268,
+            "p90": 0.00018370000179857016,
+            "mean": 0.0001593659369605063,
+            "max": 0.0003271999885328114
+          },
+          "total_seconds": {
+            "median": 0.05136530002346262,
+            "p90": 0.06305226000258699,
+            "mean": 0.051526691024505154,
+            "max": 0.07825240000966005
+          },
+          "n_variables": {
+            "min": 100,
+            "median": 100.0,
+            "max": 100
+          },
+          "n_clauses": {
+            "min": 9784,
+            "median": 11968.0,
+            "max": 13532
+          }
+        },
+        {
+          "bin": 2,
+          "lower": 0.2,
+          "upper": 0.3,
+          "planned": 1466,
+          "recorded": 1466,
+          "missing": 0,
+          "SAT": 1466,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 1466,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 1466,
+          "encoding_seconds": {
+            "median": 0.0317930500023067,
+            "p90": 0.04080699999758508,
+            "mean": 0.032321240382387664,
+            "max": 0.057018599996808916
+          },
+          "solver_setup_seconds": {
+            "median": 0.01391150000563357,
+            "p90": 0.018799600002239458,
+            "mean": 0.014080478649206541,
+            "max": 0.023291799996513873
+          },
+          "solver_seconds": {
+            "median": 0.0088429500174243,
+            "p90": 0.013086199993267655,
+            "mean": 0.009190021418306613,
+            "max": 0.020712400000775233
+          },
+          "validation_seconds": {
+            "median": 0.00015819998225197196,
+            "p90": 0.00018239999189972878,
+            "mean": 0.00015987714859043943,
+            "max": 0.0007141999958548695
+          },
+          "total_seconds": {
+            "median": 0.05562339999596588,
+            "p90": 0.06982949998928234,
+            "mean": 0.056218690245920834,
+            "max": 0.09310949998325668
+          },
+          "n_variables": {
+            "min": 100,
+            "median": 100.0,
+            "max": 100
+          },
+          "n_clauses": {
+            "min": 10324,
+            "median": 13660.0,
+            "max": 15852
+          }
+        },
+        {
+          "bin": 3,
+          "lower": 0.3,
+          "upper": 0.4,
+          "planned": 393,
+          "recorded": 393,
+          "missing": 0,
+          "SAT": 393,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 393,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 393,
+          "encoding_seconds": {
+            "median": 0.03462970000691712,
+            "p90": 0.04308327998733148,
+            "mean": 0.03519343028033719,
+            "max": 0.057525699987309054
+          },
+          "solver_setup_seconds": {
+            "median": 0.015872999996645376,
+            "p90": 0.020826619997387753,
+            "mean": 0.01598720050853222,
+            "max": 0.02651490000425838
+          },
+          "solver_seconds": {
+            "median": 0.010818799986736849,
+            "p90": 0.015419419994577766,
+            "mean": 0.011209981170904755,
+            "max": 0.02418579999357462
+          },
+          "validation_seconds": {
+            "median": 0.00015740000526420772,
+            "p90": 0.0001799000019673258,
+            "mean": 0.00015712239123103576,
+            "max": 0.00037090000114403665
+          },
+          "total_seconds": {
+            "median": 0.0634151000122074,
+            "p90": 0.07568717999965884,
+            "mean": 0.06303928524158592,
+            "max": 0.09436509999795817
+          },
+          "n_variables": {
+            "min": 100,
+            "median": 100.0,
+            "max": 100
+          },
+          "n_clauses": {
+            "min": 10924,
+            "median": 15524.0,
+            "max": 17656
+          }
+        },
+        {
+          "bin": 4,
+          "lower": 0.4,
+          "upper": 0.5,
+          "planned": 7,
+          "recorded": 7,
+          "missing": 0,
+          "SAT": 7,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 7,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 7,
+          "encoding_seconds": {
+            "median": 0.03986379998968914,
+            "p90": 0.04616124000167474,
+            "mean": 0.0405499000002497,
+            "max": 0.05056230002082884
+          },
+          "solver_setup_seconds": {
+            "median": 0.014317900000605732,
+            "p90": 0.021311020007124173,
+            "mean": 0.016262685717915053,
+            "max": 0.022598500014282763
+          },
+          "solver_seconds": {
+            "median": 0.011504900001455098,
+            "p90": 0.0197757400048431,
+            "mean": 0.012704900004402069,
+            "max": 0.020159200008492917
+          },
+          "validation_seconds": {
+            "median": 0.00015539999003522098,
+            "p90": 0.00016682000714354217,
+            "mean": 0.00015242857209938978,
+            "max": 0.0001694000093266368
+          },
+          "total_seconds": {
+            "median": 0.06612419997691177,
+            "p90": 0.08773369999835268,
+            "mean": 0.07006098570335391,
+            "max": 0.09330619999673218
+          },
+          "n_variables": {
+            "min": 100,
+            "median": 100.0,
+            "max": 100
+          },
+          "n_clauses": {
+            "min": 14964,
+            "median": 16976.0,
+            "max": 18008
+          }
+        },
+        {
+          "bin": 5,
+          "lower": 0.5,
+          "upper": 0.6,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        },
+        {
+          "bin": 6,
+          "lower": 0.6,
+          "upper": 0.7,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        },
+        {
+          "bin": 7,
+          "lower": 0.7,
+          "upper": 0.8,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        },
+        {
+          "bin": 8,
+          "lower": 0.8,
+          "upper": 0.9,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        },
+        {
+          "bin": 9,
+          "lower": 0.9,
+          "upper": 1.0,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "condition": "torus",
+      "planned": 3333,
+      "recorded": 3333,
+      "missing": 0,
+      "SAT": 3333,
+      "UNSAT": 0,
+      "TIMEOUT": 0,
+      "UNKNOWN": 0,
+      "ERROR": 0,
+      "validated_sat": 3333,
+      "success_rate": 1.0,
+      "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+      "timing_samples": 3333,
+      "encoding_seconds": {
+        "median": 0.04880590000539087,
+        "p90": 0.06422801999142394,
+        "mean": 0.049699096969544186,
+        "max": 0.08735399998840876
+      },
+      "solver_setup_seconds": {
+        "median": 0.021565899980487302,
+        "p90": 0.0284530799894128,
+        "mean": 0.02174270453004593,
+        "max": 0.048969399998895824
+      },
+      "solver_seconds": {
+        "median": 0.014789499982725829,
+        "p90": 0.42054157999227765,
+        "mean": 0.12464066123594554,
+        "max": 2.352169799996773
+      },
+      "validation_seconds": {
+        "median": 0.00018280002404935658,
+        "p90": 0.00020325998193584387,
+        "mean": 0.00018088436852144442,
+        "max": 0.0007266000029630959
+      },
+      "total_seconds": {
+        "median": 0.09072959999321029,
+        "p90": 0.5059984199935572,
+        "mean": 0.1968476930396986,
+        "max": 2.4294410000147764
+      },
+      "n_variables": {
+        "min": 100,
+        "median": 100.0,
+        "max": 100
+      },
+      "n_clauses": {
+        "min": 14332,
+        "median": 19204.0,
+        "max": 26860
+      },
+      "target_density_groups": [
+        {
+          "bin": 0,
+          "lower": 0.0,
+          "upper": 0.1,
+          "planned": 841,
+          "recorded": 841,
+          "missing": 0,
+          "SAT": 841,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 841,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 841,
+          "encoding_seconds": {
+            "median": 0.04326690000016242,
+            "p90": 0.05187379999551922,
+            "mean": 0.04242173460169333,
+            "max": 0.06774839997524396
+          },
+          "solver_setup_seconds": {
+            "median": 0.01892760000191629,
+            "p90": 0.020869100000709295,
+            "mean": 0.01770527372120101,
+            "max": 0.02415889999247156
+          },
+          "solver_seconds": {
+            "median": 0.008058200008235872,
+            "p90": 0.00924220000160858,
+            "mean": 0.007832331985512617,
+            "max": 0.014392999990377575
+          },
+          "validation_seconds": {
+            "median": 0.0001824999926611781,
+            "p90": 0.00020310000400058925,
+            "mean": 0.00018142259169777458,
+            "max": 0.0007266000029630959
+          },
+          "total_seconds": {
+            "median": 0.07009530000505038,
+            "p90": 0.08086289998027496,
+            "mean": 0.0686397571935123,
+            "max": 0.09968359998310916
+          },
+          "n_variables": {
+            "min": 100,
+            "median": 100.0,
+            "max": 100
+          },
+          "n_clauses": {
+            "min": 14332,
+            "median": 15260.0,
+            "max": 16188
+          }
+        },
+        {
+          "bin": 1,
+          "lower": 0.1,
+          "upper": 0.2,
+          "planned": 686,
+          "recorded": 686,
+          "missing": 0,
+          "SAT": 686,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 686,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 686,
+          "encoding_seconds": {
+            "median": 0.047321750011178665,
+            "p90": 0.06076214999484364,
+            "mean": 0.04690236078737149,
+            "max": 0.07323450001422316
+          },
+          "solver_setup_seconds": {
+            "median": 0.021488100013812073,
+            "p90": 0.023670200011110865,
+            "mean": 0.020043565889689106,
+            "max": 0.027724099985789508
+          },
+          "solver_seconds": {
+            "median": 0.009212099990691058,
+            "p90": 0.01427384999988135,
+            "mean": 0.010017506996476506,
+            "max": 0.07149600001866929
+          },
+          "validation_seconds": {
+            "median": 0.00018225000530947,
+            "p90": 0.00020119998953305185,
+            "mean": 0.00017949577364778695,
+            "max": 0.0006352999771479517
+          },
+          "total_seconds": {
+            "median": 0.07854304999636952,
+            "p90": 0.09335719999216963,
+            "mean": 0.07770194898018547,
+            "max": 0.1424266000103671
+          },
+          "n_variables": {
+            "min": 100,
+            "median": 100.0,
+            "max": 100
+          },
+          "n_clauses": {
+            "min": 16420,
+            "median": 17348.0,
+            "max": 18508
+          }
+        },
+        {
+          "bin": 2,
+          "lower": 0.2,
+          "upper": 0.3,
+          "planned": 734,
+          "recorded": 734,
+          "missing": 0,
+          "SAT": 734,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 734,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 734,
+          "encoding_seconds": {
+            "median": 0.05148155002098065,
+            "p90": 0.0655806399852736,
+            "mean": 0.051121738282770134,
+            "max": 0.0830957000143826
+          },
+          "solver_setup_seconds": {
+            "median": 0.024212049989728257,
+            "p90": 0.02666560000507161,
+            "mean": 0.022641860081228028,
+            "max": 0.048969399998895824
+          },
+          "solver_seconds": {
+            "median": 0.023633450007764623,
+            "p90": 0.08314510000927842,
+            "mean": 0.04169057861038063,
+            "max": 0.9108723999815993
+          },
+          "validation_seconds": {
+            "median": 0.00018224999075755477,
+            "p90": 0.00020090999605599792,
+            "mean": 0.00017889604824614187,
+            "max": 0.00036460001138038933
+          },
+          "total_seconds": {
+            "median": 0.10215320000133943,
+            "p90": 0.16196329000522383,
+            "mean": 0.11619915190790095,
+            "max": 0.9912584999983665
+          },
+          "n_variables": {
+            "min": 100,
+            "median": 100.0,
+            "max": 100
+          },
+          "n_clauses": {
+            "min": 18740,
+            "median": 19900.0,
+            "max": 20828
+          }
+        },
+        {
+          "bin": 3,
+          "lower": 0.3,
+          "upper": 0.4,
+          "planned": 775,
+          "recorded": 775,
+          "missing": 0,
+          "SAT": 775,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 775,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 775,
+          "encoding_seconds": {
+            "median": 0.055517999979201704,
+            "p90": 0.07059561998466961,
+            "mean": 0.05518744670943688,
+            "max": 0.08263229997828603
+          },
+          "solver_setup_seconds": {
+            "median": 0.02676499998779036,
+            "p90": 0.02915830000420101,
+            "mean": 0.02482258477334624,
+            "max": 0.03717739999410696
+          },
+          "solver_seconds": {
+            "median": 0.16686169998138212,
+            "p90": 0.6377694200025872,
+            "mean": 0.2728761854193609,
+            "max": 2.352169799996773
+          },
+          "validation_seconds": {
+            "median": 0.00018440000712871552,
+            "p90": 0.00020376000902615486,
+            "mean": 0.00018178116169668013,
+            "max": 0.0005012000037822872
+          },
+          "total_seconds": {
+            "median": 0.24780000001192093,
+            "p90": 0.7233349199930673,
+            "mean": 0.3537243085166049,
+            "max": 2.4294410000147764
+          },
+          "n_variables": {
+            "min": 100,
+            "median": 100.0,
+            "max": 100
+          },
+          "n_clauses": {
+            "min": 21060,
+            "median": 21988.0,
+            "max": 23148
+          }
+        },
+        {
+          "bin": 4,
+          "lower": 0.4,
+          "upper": 0.5,
+          "planned": 278,
+          "recorded": 278,
+          "missing": 0,
+          "SAT": 278,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 278,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 278,
+          "encoding_seconds": {
+            "median": 0.059422549995360896,
+            "p90": 0.07462632999522611,
+            "mean": 0.05898116007139454,
+            "max": 0.08735399998840876
+          },
+          "solver_setup_seconds": {
+            "median": 0.029134850003174506,
+            "p90": 0.031729739985894415,
+            "mean": 0.026884729136032782,
+            "max": 0.03339409999898635
+          },
+          "solver_seconds": {
+            "median": 0.45057279999309685,
+            "p90": 1.028196829999797,
+            "mean": 0.533807408632966,
+            "max": 1.9365953999804333
+          },
+          "validation_seconds": {
+            "median": 0.00018604999058879912,
+            "p90": 0.00021026000031270086,
+            "mean": 0.00018543813029210345,
+            "max": 0.0005741000059060752
+          },
+          "total_seconds": {
+            "median": 0.5395542000042042,
+            "p90": 1.1025822900206552,
+            "mean": 0.6205933683467258,
+            "max": 2.017746099998476
+          },
+          "n_variables": {
+            "min": 100,
+            "median": 100.0,
+            "max": 100
+          },
+          "n_clauses": {
+            "min": 23380,
+            "median": 23844.0,
+            "max": 25468
+          }
+        },
+        {
+          "bin": 5,
+          "lower": 0.5,
+          "upper": 0.6,
+          "planned": 19,
+          "recorded": 19,
+          "missing": 0,
+          "SAT": 19,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 19,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 19,
+          "encoding_seconds": {
+            "median": 0.059672600007615983,
+            "p90": 0.07494990000850521,
+            "mean": 0.05815801579554222,
+            "max": 0.08430560000124387
+          },
+          "solver_setup_seconds": {
+            "median": 0.024044000019785017,
+            "p90": 0.03387465999112464,
+            "mean": 0.026201557894972593,
+            "max": 0.03522170000360347
+          },
+          "solver_seconds": {
+            "median": 0.6384688999969512,
+            "p90": 0.9797569599992126,
+            "mean": 0.6047334157904659,
+            "max": 1.4379907999827992
+          },
+          "validation_seconds": {
+            "median": 0.0001750000228639692,
+            "p90": 0.00021101998863741754,
+            "mean": 0.00018079999962968655,
+            "max": 0.00024930000654421747
+          },
+          "total_seconds": {
+            "median": 0.7351401000050828,
+            "p90": 1.066409219993511,
+            "mean": 0.6901218473687646,
+            "max": 1.5279380999854766
+          },
+          "n_variables": {
+            "min": 100,
+            "median": 100.0,
+            "max": 100
+          },
+          "n_clauses": {
+            "min": 25700,
+            "median": 25932.0,
+            "max": 26860
+          }
+        },
+        {
+          "bin": 6,
+          "lower": 0.6,
+          "upper": 0.7,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        },
+        {
+          "bin": 7,
+          "lower": 0.7,
+          "upper": 0.8,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        },
+        {
+          "bin": 8,
+          "lower": 0.8,
+          "upper": 0.9,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        },
+        {
+          "bin": 9,
+          "lower": 0.9,
+          "upper": 1.0,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "condition": "fixed_live",
+      "planned": 3710,
+      "recorded": 3710,
+      "missing": 0,
+      "SAT": 3710,
+      "UNSAT": 0,
+      "TIMEOUT": 0,
+      "UNKNOWN": 0,
+      "ERROR": 0,
+      "validated_sat": 3710,
+      "success_rate": 1.0,
+      "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+      "timing_samples": 3710,
+      "encoding_seconds": {
+        "median": 0.08674544999666978,
+        "p90": 0.11194312000880018,
+        "mean": 0.08836016307308495,
+        "max": 0.15227300001424737
+      },
+      "solver_setup_seconds": {
+        "median": 0.03694679998443462,
+        "p90": 0.04791834999632556,
+        "mean": 0.03756380342329115,
+        "max": 0.06845439999597147
+      },
+      "solver_seconds": {
+        "median": 0.024744499984080903,
+        "p90": 0.06879790000093634,
+        "mean": 0.034458019487770664,
+        "max": 0.21299299999373034
+      },
+      "validation_seconds": {
+        "median": 0.0002182000025641173,
+        "p90": 0.00024230998242273926,
+        "mean": 0.00021780363872874467,
+        "max": 0.0042818000074476
+      },
+      "total_seconds": {
+        "median": 0.15283664999878965,
+        "p90": 0.21903725000447594,
+        "mean": 0.1613531935042068,
+        "max": 0.37618699998711236
+      },
+      "n_variables": {
+        "min": 225,
+        "median": 225.0,
+        "max": 225
+      },
+      "n_clauses": {
+        "min": 24221,
+        "median": 32073.0,
+        "max": 44241
+      },
+      "target_density_groups": [
+        {
+          "bin": 0,
+          "lower": 0.0,
+          "upper": 0.1,
+          "planned": 895,
+          "recorded": 895,
+          "missing": 0,
+          "SAT": 895,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 895,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 895,
+          "encoding_seconds": {
+            "median": 0.07567120000021532,
+            "p90": 0.09401616001268849,
+            "mean": 0.07655941541947284,
+            "max": 0.13192179999896325
+          },
+          "solver_setup_seconds": {
+            "median": 0.032225500006461516,
+            "p90": 0.03653402000200003,
+            "mean": 0.031167213519477134,
+            "max": 0.05682850000448525
+          },
+          "solver_seconds": {
+            "median": 0.019797599990852177,
+            "p90": 0.02231192000908777,
+            "mean": 0.018509583240381426,
+            "max": 0.038363800005754456
+          },
+          "validation_seconds": {
+            "median": 0.00021949998335912824,
+            "p90": 0.0002421600103843957,
+            "mean": 0.000217789831778097,
+            "max": 0.0005742000066675246
+          },
+          "total_seconds": {
+            "median": 0.12682659999700263,
+            "p90": 0.14762798000010663,
+            "mean": 0.12723504033547114,
+            "max": 0.20138010001392104
+          },
+          "n_variables": {
+            "min": 225,
+            "median": 225.0,
+            "max": 225
+          },
+          "n_clauses": {
+            "min": 24221,
+            "median": 26077.0,
+            "max": 29093
+          }
+        },
+        {
+          "bin": 1,
+          "lower": 0.1,
+          "upper": 0.2,
+          "planned": 1014,
+          "recorded": 1014,
+          "missing": 0,
+          "SAT": 1014,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 1014,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 1014,
+          "encoding_seconds": {
+            "median": 0.08170709999103565,
+            "p90": 0.10227302998537198,
+            "mean": 0.08338324723900038,
+            "max": 0.1303081999940332
+          },
+          "solver_setup_seconds": {
+            "median": 0.035482200008118525,
+            "p90": 0.04167927000380587,
+            "mean": 0.03482494664699812,
+            "max": 0.04664519999641925
+          },
+          "solver_seconds": {
+            "median": 0.021447299994179048,
+            "p90": 0.02826231999497395,
+            "mean": 0.02164216952660067,
+            "max": 0.04924499997287057
+          },
+          "validation_seconds": {
+            "median": 0.00021825000294484198,
+            "p90": 0.00024257000477518887,
+            "mean": 0.0002158213016970627,
+            "max": 0.00040439999429509044
+          },
+          "total_seconds": {
+            "median": 0.1399216499994509,
+            "p90": 0.167067789984867,
+            "mean": 0.1408999675546848,
+            "max": 0.20642360000056215
+          },
+          "n_variables": {
+            "min": 225,
+            "median": 225.0,
+            "max": 225
+          },
+          "n_clauses": {
+            "min": 25369,
+            "median": 29885.0,
+            "max": 34197
+          }
+        },
+        {
+          "bin": 2,
+          "lower": 0.2,
+          "upper": 0.3,
+          "planned": 1330,
+          "recorded": 1330,
+          "missing": 0,
+          "SAT": 1330,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 1330,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 1330,
+          "encoding_seconds": {
+            "median": 0.09404914997867309,
+            "p90": 0.11610737001756206,
+            "mean": 0.09495944263156647,
+            "max": 0.15227300001424737
+          },
+          "solver_setup_seconds": {
+            "median": 0.042105599990463816,
+            "p90": 0.047973790008109064,
+            "mean": 0.04096307744374026,
+            "max": 0.06845439999597147
+          },
+          "solver_seconds": {
+            "median": 0.0369570499897236,
+            "p90": 0.06922464001982011,
+            "mean": 0.04133945834578743,
+            "max": 0.13614349998533726
+          },
+          "validation_seconds": {
+            "median": 0.00021719999494962394,
+            "p90": 0.00024145000206772245,
+            "mean": 0.0002166962411466468,
+            "max": 0.0007630000181961805
+          },
+          "total_seconds": {
+            "median": 0.1750550500000827,
+            "p90": 0.21855169998598287,
+            "mean": 0.1781828636088876,
+            "max": 0.2992089999897871
+          },
+          "n_variables": {
+            "min": 225,
+            "median": 225.0,
+            "max": 225
+          },
+          "n_clauses": {
+            "min": 26921,
+            "median": 35785.0,
+            "max": 39533
+          }
+        },
+        {
+          "bin": 3,
+          "lower": 0.3,
+          "upper": 0.4,
+          "planned": 468,
+          "recorded": 468,
+          "missing": 0,
+          "SAT": 468,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 468,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 468,
+          "encoding_seconds": {
+            "median": 0.10143610001250636,
+            "p90": 0.12476785001636018,
+            "mean": 0.10283506153922271,
+            "max": 0.1474115000164602
+          },
+          "solver_setup_seconds": {
+            "median": 0.04774325001926627,
+            "p90": 0.05233735001529567,
+            "mean": 0.04601113888942268,
+            "max": 0.06391440000152215
+          },
+          "solver_seconds": {
+            "median": 0.06877860000531655,
+            "p90": 0.10929413000994828,
+            "mean": 0.07290833717868533,
+            "max": 0.21299299999373034
+          },
+          "validation_seconds": {
+            "median": 0.0002182000025641173,
+            "p90": 0.00024292000744026155,
+            "mean": 0.0002253594008920133,
+            "max": 0.0042818000074476
+          },
+          "total_seconds": {
+            "median": 0.22090085000672843,
+            "p90": 0.27056916000437925,
+            "mean": 0.22264764017105088,
+            "max": 0.37618699998711236
+          },
+          "n_variables": {
+            "min": 225,
+            "median": 225.0,
+            "max": 225
+          },
+          "n_clauses": {
+            "min": 34777,
+            "median": 39661.0,
+            "max": 43889
+          }
+        },
+        {
+          "bin": 4,
+          "lower": 0.4,
+          "upper": 0.5,
+          "planned": 3,
+          "recorded": 3,
+          "missing": 0,
+          "SAT": 3,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 3,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 3,
+          "encoding_seconds": {
+            "median": 0.11101680001593195,
+            "p90": 0.12728455999749713,
+            "mean": 0.10734933334363934,
+            "max": 0.13135149999288842
+          },
+          "solver_setup_seconds": {
+            "median": 0.053145800018683076,
+            "p90": 0.054184679989703,
+            "mean": 0.04681756666589839,
+            "max": 0.05444439998245798
+          },
+          "solver_seconds": {
+            "median": 0.08164029999170452,
+            "p90": 0.09495365999173373,
+            "mean": 0.07514466666422474,
+            "max": 0.09828199999174103
+          },
+          "validation_seconds": {
+            "median": 0.00019279998377896845,
+            "p90": 0.0002203199837822467,
+            "mean": 0.0002041999929739783,
+            "max": 0.00022719998378306627
+          },
+          "total_seconds": {
+            "median": 0.24660470001981594,
+            "p90": 0.27719806000241076,
+            "mean": 0.23003850001259707,
+            "max": 0.2848463999980595
+          },
+          "n_variables": {
+            "min": 225,
+            "median": 225.0,
+            "max": 225
+          },
+          "n_clauses": {
+            "min": 43389,
+            "median": 43493.0,
+            "max": 44241
+          }
+        },
+        {
+          "bin": 5,
+          "lower": 0.5,
+          "upper": 0.6,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        },
+        {
+          "bin": 6,
+          "lower": 0.6,
+          "upper": 0.7,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        },
+        {
+          "bin": 7,
+          "lower": 0.7,
+          "upper": 0.8,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        },
+        {
+          "bin": 8,
+          "lower": 0.8,
+          "upper": 0.9,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        },
+        {
+          "bin": 9,
+          "lower": 0.9,
+          "upper": 1.0,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "condition": "torus",
+      "planned": 3756,
+      "recorded": 3756,
+      "missing": 0,
+      "SAT": 3755,
+      "UNSAT": 0,
+      "TIMEOUT": 1,
+      "UNKNOWN": 0,
+      "ERROR": 0,
+      "validated_sat": 3755,
+      "success_rate": 0.9997337593184239,
+      "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+      "timing_samples": 3755,
+      "encoding_seconds": {
+        "median": 0.12047259998507798,
+        "p90": 0.15986920000868848,
+        "mean": 0.12286158205031233,
+        "max": 0.27408120001200587
+      },
+      "solver_setup_seconds": {
+        "median": 0.04859540000325069,
+        "p90": 0.06249584000906907,
+        "mean": 0.049009450412730186,
+        "max": 0.12405690000741743
+      },
+      "solver_seconds": {
+        "median": 0.04126099997665733,
+        "p90": 2.5444549399951923,
+        "mean": 1.0499821818373092,
+        "max": 46.52311330000521
+      },
+      "validation_seconds": {
+        "median": 0.00024480000138282776,
+        "p90": 0.00029756000731140375,
+        "mean": 0.00025310620498755445,
+        "max": 0.0020483999978750944
+      },
+      "total_seconds": {
+        "median": 0.22366829999373294,
+        "p90": 2.7451598199957514,
+        "mean": 1.2235024189349335,
+        "max": 46.76501969998935
+      },
+      "n_variables": {
+        "min": 225,
+        "median": 225.0,
+        "max": 225
+      },
+      "n_clauses": {
+        "min": 31957,
+        "median": 41469.0,
+        "max": 57941
+      },
+      "target_density_groups": [
+        {
+          "bin": 0,
+          "lower": 0.0,
+          "upper": 0.1,
+          "planned": 1275,
+          "recorded": 1275,
+          "missing": 0,
+          "SAT": 1275,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 1275,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 1275,
+          "encoding_seconds": {
+            "median": 0.10043469999800436,
+            "p90": 0.13658732000039892,
+            "mean": 0.10582675788216019,
+            "max": 0.20730029998230748
+          },
+          "solver_setup_seconds": {
+            "median": 0.04139120000763796,
+            "p90": 0.04657568000839092,
+            "mean": 0.04019093827422087,
+            "max": 0.10011739999754354
+          },
+          "solver_seconds": {
+            "median": 0.019385799998417497,
+            "p90": 0.02703101999941282,
+            "mean": 0.01981868070575372,
+            "max": 0.06599449997884221
+          },
+          "validation_seconds": {
+            "median": 0.00024280001525767148,
+            "p90": 0.00028850000235252087,
+            "mean": 0.00024959631341819964,
+            "max": 0.0010996999917551875
+          },
+          "total_seconds": {
+            "median": 0.1646830000099726,
+            "p90": 0.20519549998571165,
+            "mean": 0.1676621755294721,
+            "max": 0.3055973000009544
+          },
+          "n_variables": {
+            "min": 225,
+            "median": 225.0,
+            "max": 225
+          },
+          "n_clauses": {
+            "min": 31957,
+            "median": 33813.0,
+            "max": 36829
+          }
+        },
+        {
+          "bin": 1,
+          "lower": 0.1,
+          "upper": 0.2,
+          "planned": 676,
+          "recorded": 676,
+          "missing": 0,
+          "SAT": 676,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 676,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 676,
+          "encoding_seconds": {
+            "median": 0.11160930000187363,
+            "p90": 0.1473392000043532,
+            "mean": 0.11806898831317343,
+            "max": 0.24998140000388958
+          },
+          "solver_setup_seconds": {
+            "median": 0.047957100003259256,
+            "p90": 0.05361099999572616,
+            "mean": 0.046491733283473016,
+            "max": 0.10468879999825731
+          },
+          "solver_seconds": {
+            "median": 0.028798300001653843,
+            "p90": 0.05288190000283066,
+            "mean": 0.03280250014754986,
+            "max": 0.3323541000136174
+          },
+          "validation_seconds": {
+            "median": 0.00024145000497810543,
+            "p90": 0.00029630000062752515,
+            "mean": 0.00024925591721173276,
+            "max": 0.0009062000026460737
+          },
+          "total_seconds": {
+            "median": 0.19595395000942517,
+            "p90": 0.24323120000190102,
+            "mean": 0.199051568786801,
+            "max": 0.5036292999866419
+          },
+          "n_variables": {
+            "min": 225,
+            "median": 225.0,
+            "max": 225
+          },
+          "n_clauses": {
+            "min": 37061,
+            "median": 39381.0,
+            "max": 41933
+          }
+        },
+        {
+          "bin": 2,
+          "lower": 0.2,
+          "upper": 0.3,
+          "planned": 760,
+          "recorded": 760,
+          "missing": 0,
+          "SAT": 760,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 760,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 760,
+          "encoding_seconds": {
+            "median": 0.12386209999385756,
+            "p90": 0.15933457999781242,
+            "mean": 0.1297230438156571,
+            "max": 0.25150939999730326
+          },
+          "solver_setup_seconds": {
+            "median": 0.05393950000870973,
+            "p90": 0.060156709997681905,
+            "mean": 0.05278021473683398,
+            "max": 0.09157650000997819
+          },
+          "solver_seconds": {
+            "median": 0.1180121500074165,
+            "p90": 0.3552783999970417,
+            "mean": 0.17243612697355656,
+            "max": 1.948896500020055
+          },
+          "validation_seconds": {
+            "median": 0.0002452000044286251,
+            "p90": 0.00030046998872421685,
+            "mean": 0.00025453223696738286,
+            "max": 0.0006263999966904521
+          },
+          "total_seconds": {
+            "median": 0.30265855000470765,
+            "p90": 0.5555507399927593,
+            "mean": 0.35610749815834997,
+            "max": 2.1003221000137273
+          },
+          "n_variables": {
+            "min": 225,
+            "median": 225.0,
+            "max": 225
+          },
+          "n_clauses": {
+            "min": 42165,
+            "median": 44949.0,
+            "max": 47269
+          }
+        },
+        {
+          "bin": 3,
+          "lower": 0.3,
+          "upper": 0.4,
+          "planned": 873,
+          "recorded": 873,
+          "missing": 0,
+          "SAT": 872,
+          "UNSAT": 0,
+          "TIMEOUT": 1,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 872,
+          "success_rate": 0.9988545246277205,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 872,
+          "encoding_seconds": {
+            "median": 0.1401466499955859,
+            "p90": 0.1691000899998471,
+            "mean": 0.14067787694902434,
+            "max": 0.2560261000180617
+          },
+          "solver_setup_seconds": {
+            "median": 0.059298199994373135,
+            "p90": 0.0655885200103512,
+            "mean": 0.05795050802788272,
+            "max": 0.12405690000741743
+          },
+          "solver_seconds": {
+            "median": 1.2179450999974506,
+            "p90": 6.858475259999976,
+            "mean": 2.756646212155545,
+            "max": 45.50468280000496
+          },
+          "validation_seconds": {
+            "median": 0.00024855000083334744,
+            "p90": 0.0003025900048669428,
+            "mean": 0.00025935447240812244,
+            "max": 0.0020483999978750944
+          },
+          "total_seconds": {
+            "median": 1.4056953500112286,
+            "p90": 7.054662189999362,
+            "mean": 2.956959686239174,
+            "max": 45.68804429998272
+          },
+          "n_variables": {
+            "min": 225,
+            "median": 225.0,
+            "max": 225
+          },
+          "n_clauses": {
+            "min": 47501,
+            "median": 49821.0,
+            "max": 52373
+          }
+        },
+        {
+          "bin": 4,
+          "lower": 0.4,
+          "upper": 0.5,
+          "planned": 171,
+          "recorded": 171,
+          "missing": 0,
+          "SAT": 171,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 171,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 171,
+          "encoding_seconds": {
+            "median": 0.14925659997970797,
+            "p90": 0.174556499987375,
+            "mean": 0.14725342690069854,
+            "max": 0.27408120001200587
+          },
+          "solver_setup_seconds": {
+            "median": 0.06344280001940206,
+            "p90": 0.07118980001541786,
+            "mean": 0.06222992690197704,
+            "max": 0.09453949998714961
+          },
+          "solver_seconds": {
+            "median": 5.845489100000123,
+            "p90": 17.80487700001686,
+            "mean": 7.946195118713373,
+            "max": 46.52311330000521
+          },
+          "validation_seconds": {
+            "median": 0.0002486000012140721,
+            "p90": 0.00029960001120343804,
+            "mean": 0.0002563596493428388,
+            "max": 0.0005976000102236867
+          },
+          "total_seconds": {
+            "median": 6.053383399994345,
+            "p90": 18.04628650000086,
+            "mean": 8.157813785963777,
+            "max": 46.76501969998935
+          },
+          "n_variables": {
+            "min": 225,
+            "median": 225.0,
+            "max": 225
+          },
+          "n_clauses": {
+            "min": 52605,
+            "median": 53533.0,
+            "max": 57013
+          }
+        },
+        {
+          "bin": 5,
+          "lower": 0.5,
+          "upper": 0.6,
+          "planned": 1,
+          "recorded": 1,
+          "missing": 0,
+          "SAT": 1,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 1,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 1,
+          "encoding_seconds": {
+            "median": 0.1605301999952644,
+            "p90": 0.1605301999952644,
+            "mean": 0.1605301999952644,
+            "max": 0.1605301999952644
+          },
+          "solver_setup_seconds": {
+            "median": 0.07150459999684244,
+            "p90": 0.07150459999684244,
+            "mean": 0.07150459999684244,
+            "max": 0.07150459999684244
+          },
+          "solver_seconds": {
+            "median": 1.5934659999911673,
+            "p90": 1.5934659999911673,
+            "mean": 1.5934659999911673,
+            "max": 1.5934659999911673
+          },
+          "validation_seconds": {
+            "median": 0.00024240001221187413,
+            "p90": 0.00024240001221187413,
+            "mean": 0.00024240001221187413,
+            "max": 0.00024240001221187413
+          },
+          "total_seconds": {
+            "median": 1.8267464000091422,
+            "p90": 1.8267464000091422,
+            "mean": 1.8267464000091422,
+            "max": 1.8267464000091422
+          },
+          "n_variables": {
+            "min": 225,
+            "median": 225.0,
+            "max": 225
+          },
+          "n_clauses": {
+            "min": 57941,
+            "median": 57941.0,
+            "max": 57941
+          }
+        },
+        {
+          "bin": 6,
+          "lower": 0.6,
+          "upper": 0.7,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        },
+        {
+          "bin": 7,
+          "lower": 0.7,
+          "upper": 0.8,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        },
+        {
+          "bin": 8,
+          "lower": 0.8,
+          "upper": 0.9,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        },
+        {
+          "bin": 9,
+          "lower": 0.9,
+          "upper": 1.0,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "condition": "fixed_live",
+      "planned": 3897,
+      "recorded": 3897,
+      "missing": 0,
+      "SAT": 3896,
+      "UNSAT": 0,
+      "TIMEOUT": 0,
+      "UNKNOWN": 0,
+      "ERROR": 1,
+      "validated_sat": 3896,
+      "success_rate": 0.9997433923530922,
+      "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+      "timing_samples": 3896,
+      "encoding_seconds": {
+        "median": 0.18692529998952523,
+        "p90": 0.2311741500016069,
+        "mean": 0.18742346183271047,
+        "max": 0.35855269999592565
+      },
+      "solver_setup_seconds": {
+        "median": 0.07218270000885241,
+        "p90": 0.0914141999965068,
+        "mean": 0.0733448672743243,
+        "max": 0.17715580001822673
+      },
+      "solver_seconds": {
+        "median": 0.08701300001121126,
+        "p90": 0.3694186000066111,
+        "mean": 0.15258266465611034,
+        "max": 1.2819255000213161
+      },
+      "validation_seconds": {
+        "median": 0.00029835000168532133,
+        "p90": 0.0003588999970816076,
+        "mean": 0.0003096161194130022,
+        "max": 0.002432899986160919
+      },
+      "total_seconds": {
+        "median": 0.3549903499952052,
+        "p90": 0.6772204500011867,
+        "mean": 0.4155295572382845,
+        "max": 1.6050877000088803
+      },
+      "n_variables": {
+        "min": 400,
+        "median": 400.0,
+        "max": 400
+      },
+      "n_clauses": {
+        "min": 45964,
+        "median": 60056.0,
+        "max": 81648
+      },
+      "target_density_groups": [
+        {
+          "bin": 0,
+          "lower": 0.0,
+          "upper": 0.1,
+          "planned": 1006,
+          "recorded": 1006,
+          "missing": 0,
+          "SAT": 1006,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 1006,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 1006,
+          "encoding_seconds": {
+            "median": 0.15778739999223035,
+            "p90": 0.19346404999669176,
+            "mean": 0.16181419741575953,
+            "max": 0.3010389000119176
+          },
+          "solver_setup_seconds": {
+            "median": 0.060622099990723655,
+            "p90": 0.06888330001675058,
+            "mean": 0.06080783518919051,
+            "max": 0.11069189998670481
+          },
+          "solver_seconds": {
+            "median": 0.049070549983298406,
+            "p90": 0.06452475000696722,
+            "mean": 0.04943448200807527,
+            "max": 0.11422030001995154
+          },
+          "validation_seconds": {
+            "median": 0.0002986000035889447,
+            "p90": 0.00035274999390821904,
+            "mean": 0.00030952475182286225,
+            "max": 0.002432899986160919
+          },
+          "total_seconds": {
+            "median": 0.27225485000235494,
+            "p90": 0.31992039999749977,
+            "mean": 0.2749833315110103,
+            "max": 0.4816434000094887
+          },
+          "n_variables": {
+            "min": 400,
+            "median": 400.0,
+            "max": 400
+          },
+          "n_clauses": {
+            "min": 45964,
+            "median": 48688.0,
+            "max": 54952
+          }
+        },
+        {
+          "bin": 1,
+          "lower": 0.1,
+          "upper": 0.2,
+          "planned": 1095,
+          "recorded": 1095,
+          "missing": 0,
+          "SAT": 1095,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 1095,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 1095,
+          "encoding_seconds": {
+            "median": 0.17470539998612367,
+            "p90": 0.2103908799996134,
+            "mean": 0.17603161789983995,
+            "max": 0.31271229998674244
+          },
+          "solver_setup_seconds": {
+            "median": 0.06742320000194013,
+            "p90": 0.07803746000863612,
+            "mean": 0.06759694283110511,
+            "max": 0.1392403999925591
+          },
+          "solver_seconds": {
+            "median": 0.06782019999809563,
+            "p90": 0.10063172000227497,
+            "mean": 0.07153709360757698,
+            "max": 0.1966913000214845
+          },
+          "validation_seconds": {
+            "median": 0.0002936999953817576,
+            "p90": 0.0003484400047454983,
+            "mean": 0.000304741918196536,
+            "max": 0.0021997999865561724
+          },
+          "total_seconds": {
+            "median": 0.3150838000001386,
+            "p90": 0.37722905999980866,
+            "mean": 0.31765119771719763,
+            "max": 0.5867492999823298
+          },
+          "n_variables": {
+            "min": 400,
+            "median": 400.0,
+            "max": 400
+          },
+          "n_clauses": {
+            "min": 48364,
+            "median": 55768.0,
+            "max": 64232
+          }
+        },
+        {
+          "bin": 2,
+          "lower": 0.2,
+          "upper": 0.3,
+          "planned": 1161,
+          "recorded": 1161,
+          "missing": 0,
+          "SAT": 1161,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 1161,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 1161,
+          "encoding_seconds": {
+            "median": 0.2049006000161171,
+            "p90": 0.2335775000101421,
+            "mean": 0.20277108087808635,
+            "max": 0.35855269999592565
+          },
+          "solver_setup_seconds": {
+            "median": 0.0814354999747593,
+            "p90": 0.09149210000759922,
+            "mean": 0.08104486873405076,
+            "max": 0.17715580001822673
+          },
+          "solver_seconds": {
+            "median": 0.16964050001115538,
+            "p90": 0.3237438999931328,
+            "mean": 0.19045435943106623,
+            "max": 0.6953249000071082
+          },
+          "validation_seconds": {
+            "median": 0.0002986000035889447,
+            "p90": 0.00036570001975633204,
+            "mean": 0.0003088377264723772,
+            "max": 0.001066299999365583
+          },
+          "total_seconds": {
+            "median": 0.4555306999827735,
+            "p90": 0.6322714000125416,
+            "mean": 0.4758199183461102,
+            "max": 1.0897961999871768
+          },
+          "n_variables": {
+            "min": 400,
+            "median": 400.0,
+            "max": 400
+          },
+          "n_clauses": {
+            "min": 55416,
+            "median": 67196.0,
+            "max": 73512
+          }
+        },
+        {
+          "bin": 3,
+          "lower": 0.3,
+          "upper": 0.4,
+          "planned": 634,
+          "recorded": 634,
+          "missing": 0,
+          "SAT": 633,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 1,
+          "validated_sat": 633,
+          "success_rate": 0.998422712933754,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 633,
+          "encoding_seconds": {
+            "median": 0.2217452000186313,
+            "p90": 0.24787661998998375,
+            "mean": 0.21958178293871572,
+            "max": 0.33983209999860264
+          },
+          "solver_setup_seconds": {
+            "median": 0.08966850000433624,
+            "p90": 0.09881487999809907,
+            "mean": 0.08906129921038339,
+            "max": 0.12863370002014562
+          },
+          "solver_seconds": {
+            "median": 0.37240779999410734,
+            "p90": 0.5820116400136618,
+            "mean": 0.38604723965291393,
+            "max": 1.2819255000213161
+          },
+          "validation_seconds": {
+            "median": 0.000305800000205636,
+            "p90": 0.00037152001168578875,
+            "mean": 0.00031964897323770545,
+            "max": 0.0016300000133924186
+          },
+          "total_seconds": {
+            "median": 0.6805761000141501,
+            "p90": 0.8984928600024432,
+            "mean": 0.69630378894175,
+            "max": 1.6050877000088803
+          },
+          "n_variables": {
+            "min": 400,
+            "median": 400.0,
+            "max": 400
+          },
+          "n_clauses": {
+            "min": 69100,
+            "median": 74280.0,
+            "max": 80248
+          }
+        },
+        {
+          "bin": 4,
+          "lower": 0.4,
+          "upper": 0.5,
+          "planned": 1,
+          "recorded": 1,
+          "missing": 0,
+          "SAT": 1,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 1,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 1,
+          "encoding_seconds": {
+            "median": 0.2496095999958925,
+            "p90": 0.2496095999958925,
+            "mean": 0.2496095999958925,
+            "max": 0.2496095999958925
+          },
+          "solver_setup_seconds": {
+            "median": 0.09137329997611232,
+            "p90": 0.09137329997611232,
+            "mean": 0.09137329997611232,
+            "max": 0.09137329997611232
+          },
+          "solver_seconds": {
+            "median": 0.9124411000229884,
+            "p90": 0.9124411000229884,
+            "mean": 0.9124411000229884,
+            "max": 0.9124411000229884
+          },
+          "validation_seconds": {
+            "median": 0.0002916999801527709,
+            "p90": 0.0002916999801527709,
+            "mean": 0.0002916999801527709,
+            "max": 0.0002916999801527709
+          },
+          "total_seconds": {
+            "median": 1.2546383999870159,
+            "p90": 1.2546383999870159,
+            "mean": 1.2546383999870159,
+            "max": 1.2546383999870159
+          },
+          "n_variables": {
+            "min": 400,
+            "median": 400.0,
+            "max": 400
+          },
+          "n_clauses": {
+            "min": 81648,
+            "median": 81648.0,
+            "max": 81648
+          }
+        },
+        {
+          "bin": 5,
+          "lower": 0.5,
+          "upper": 0.6,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        },
+        {
+          "bin": 6,
+          "lower": 0.6,
+          "upper": 0.7,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        },
+        {
+          "bin": 7,
+          "lower": 0.7,
+          "upper": 0.8,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        },
+        {
+          "bin": 8,
+          "lower": 0.8,
+          "upper": 0.9,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        },
+        {
+          "bin": 9,
+          "lower": 0.9,
+          "upper": 1.0,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "condition": "torus",
+      "planned": 3941,
+      "recorded": 3941,
+      "missing": 0,
+      "SAT": 3875,
+      "UNSAT": 0,
+      "TIMEOUT": 66,
+      "UNKNOWN": 0,
+      "ERROR": 0,
+      "validated_sat": 3875,
+      "success_rate": 0.9832529814767825,
+      "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+      "timing_samples": 3875,
+      "encoding_seconds": {
+        "median": 0.21408340000198223,
+        "p90": 0.2583219800202642,
+        "mean": 0.21335505365174745,
+        "max": 0.44550979998894036
+      },
+      "solver_setup_seconds": {
+        "median": 0.0811561000009533,
+        "p90": 0.10444152000709436,
+        "mean": 0.08276834144501857,
+        "max": 0.18319219999830239
+      },
+      "solver_seconds": {
+        "median": 0.12047150000580586,
+        "p90": 6.868168119998877,
+        "mean": 2.6387310606967884,
+        "max": 59.53521600001841
+      },
+      "validation_seconds": {
+        "median": 0.00030750001315027475,
+        "p90": 0.0003743199980817735,
+        "mean": 0.000318451845312431,
+        "max": 0.0024188999959733337
+      },
+      "total_seconds": {
+        "median": 0.417589400021825,
+        "p90": 7.202427700010593,
+        "mean": 2.937892825600293,
+        "max": 59.912626299978
+      },
+      "n_variables": {
+        "min": 400,
+        "median": 400.0,
+        "max": 400
+      },
+      "n_clauses": {
+        "min": 56632,
+        "median": 73104.0,
+        "max": 99088
+      },
+      "target_density_groups": [
+        {
+          "bin": 0,
+          "lower": 0.0,
+          "upper": 0.1,
+          "planned": 1449,
+          "recorded": 1449,
+          "missing": 0,
+          "SAT": 1449,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 1449,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 1449,
+          "encoding_seconds": {
+            "median": 0.18356350000249222,
+            "p90": 0.21418397999368607,
+            "mean": 0.1829497906834699,
+            "max": 0.25876480000442825
+          },
+          "solver_setup_seconds": {
+            "median": 0.06879530000151135,
+            "p90": 0.07696381999412552,
+            "mean": 0.06803146287076367,
+            "max": 0.10541389998979867
+          },
+          "solver_seconds": {
+            "median": 0.03292719999444671,
+            "p90": 0.048854300018865614,
+            "mean": 0.03547204761889463,
+            "max": 0.12050109999836423
+          },
+          "validation_seconds": {
+            "median": 0.00030280000646598637,
+            "p90": 0.00037219998193904763,
+            "mean": 0.00031302953771237743,
+            "max": 0.0009583999926690012
+          },
+          "total_seconds": {
+            "median": 0.28975110000465065,
+            "p90": 0.33396713999682104,
+            "mean": 0.2907263059355246,
+            "max": 0.4390287999995053
+          },
+          "n_variables": {
+            "min": 400,
+            "median": 400.0,
+            "max": 400
+          },
+          "n_clauses": {
+            "min": 56632,
+            "median": 59880.0,
+            "max": 65448
+          }
+        },
+        {
+          "bin": 1,
+          "lower": 0.1,
+          "upper": 0.2,
+          "planned": 698,
+          "recorded": 698,
+          "missing": 0,
+          "SAT": 698,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 698,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 698,
+          "encoding_seconds": {
+            "median": 0.20953130000270903,
+            "p90": 0.23895155001082458,
+            "mean": 0.2088263673355678,
+            "max": 0.30655330000445247
+          },
+          "solver_setup_seconds": {
+            "median": 0.08105414999590721,
+            "p90": 0.08982329999853392,
+            "mean": 0.08037117363856358,
+            "max": 0.15684099998907186
+          },
+          "solver_seconds": {
+            "median": 0.08960464998381212,
+            "p90": 0.1827910400024848,
+            "mean": 0.10612967636102322,
+            "max": 0.36377679998986423
+          },
+          "validation_seconds": {
+            "median": 0.00030440000409726053,
+            "p90": 0.00036699002084787945,
+            "mean": 0.00031403868242679296,
+            "max": 0.0006867999909445643
+          },
+          "total_seconds": {
+            "median": 0.38676619999750983,
+            "p90": 0.4890898599929643,
+            "mean": 0.3973695351007107,
+            "max": 0.6943313999800012
+          },
+          "n_variables": {
+            "min": 400,
+            "median": 400.0,
+            "max": 400
+          },
+          "n_clauses": {
+            "min": 65680,
+            "median": 71248.0,
+            "max": 74728
+          }
+        },
+        {
+          "bin": 2,
+          "lower": 0.2,
+          "upper": 0.3,
+          "planned": 731,
+          "recorded": 731,
+          "missing": 0,
+          "SAT": 731,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 731,
+          "success_rate": 1.0,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 731,
+          "encoding_seconds": {
+            "median": 0.22925829997984692,
+            "p90": 0.25824890000512823,
+            "mean": 0.22924374979440532,
+            "max": 0.37114269999437965
+          },
+          "solver_setup_seconds": {
+            "median": 0.09053639997728169,
+            "p90": 0.10086230002343655,
+            "mean": 0.09015221491123349,
+            "max": 0.135523299977649
+          },
+          "solver_seconds": {
+            "median": 0.37922520001302473,
+            "p90": 0.9727921000157949,
+            "mean": 0.4826138645693056,
+            "max": 3.9828414999938104
+          },
+          "validation_seconds": {
+            "median": 0.00030980000155977905,
+            "p90": 0.00037730002077296376,
+            "mean": 0.0003222131330622475,
+            "max": 0.0016349999932572246
+          },
+          "total_seconds": {
+            "median": 0.6830978999787476,
+            "p90": 1.3097003999864683,
+            "mean": 0.8037781830372307,
+            "max": 4.308473600016441
+          },
+          "n_variables": {
+            "min": 400,
+            "median": 400.0,
+            "max": 400
+          },
+          "n_clauses": {
+            "min": 74960,
+            "median": 79368.0,
+            "max": 84008
+          }
+        },
+        {
+          "bin": 3,
+          "lower": 0.3,
+          "upper": 0.4,
+          "planned": 967,
+          "recorded": 967,
+          "missing": 0,
+          "SAT": 923,
+          "UNSAT": 0,
+          "TIMEOUT": 44,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 923,
+          "success_rate": 0.954498448810755,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 923,
+          "encoding_seconds": {
+            "median": 0.24618119999649934,
+            "p90": 0.27632564000668935,
+            "mean": 0.24778465482150028,
+            "max": 0.44550979998894036
+          },
+          "solver_setup_seconds": {
+            "median": 0.10083339997800067,
+            "p90": 0.11050227999803611,
+            "mean": 0.09977295612123642,
+            "max": 0.18319219999830239
+          },
+          "solver_seconds": {
+            "median": 4.593914900004165,
+            "p90": 22.335616459976908,
+            "mean": 8.597791690682653,
+            "max": 59.53521600001841
+          },
+          "validation_seconds": {
+            "median": 0.0003148999821860343,
+            "p90": 0.000381499994546175,
+            "mean": 0.00032738938219825116,
+            "max": 0.0024188999959733337
+          },
+          "total_seconds": {
+            "median": 4.929035200009821,
+            "p90": 22.718948739988285,
+            "mean": 8.948160919501605,
+            "max": 59.912626299978
+          },
+          "n_variables": {
+            "min": 400,
+            "median": 400.0,
+            "max": 400
+          },
+          "n_clauses": {
+            "min": 84240,
+            "median": 88648.0,
+            "max": 93288
+          }
+        },
+        {
+          "bin": 4,
+          "lower": 0.4,
+          "upper": 0.5,
+          "planned": 96,
+          "recorded": 96,
+          "missing": 0,
+          "SAT": 74,
+          "UNSAT": 0,
+          "TIMEOUT": 22,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 74,
+          "success_rate": 0.7708333333333334,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 74,
+          "encoding_seconds": {
+            "median": 0.25952869998582173,
+            "p90": 0.2974640900007216,
+            "mean": 0.26504546351340674,
+            "max": 0.3393876000191085
+          },
+          "solver_setup_seconds": {
+            "median": 0.10895000000891741,
+            "p90": 0.12077571001718752,
+            "mean": 0.1089046837835151,
+            "max": 0.16190410000854172
+          },
+          "solver_seconds": {
+            "median": 22.502619799997774,
+            "p90": 41.372062670002926,
+            "mean": 24.473687616216626,
+            "max": 57.902522099990165
+          },
+          "validation_seconds": {
+            "median": 0.0003160499909427017,
+            "p90": 0.00035888000275008386,
+            "mean": 0.0003176202712033095,
+            "max": 0.0004563999827951193
+          },
+          "total_seconds": {
+            "median": 22.87656775000505,
+            "p90": 41.77251077999536,
+            "mean": 24.85126980946036,
+            "max": 58.23036590000265
+          },
+          "n_variables": {
+            "min": 400,
+            "median": 400.0,
+            "max": 400
+          },
+          "n_clauses": {
+            "min": 93520,
+            "median": 94680.0,
+            "max": 99088
+          }
+        },
+        {
+          "bin": 5,
+          "lower": 0.5,
+          "upper": 0.6,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        },
+        {
+          "bin": 6,
+          "lower": 0.6,
+          "upper": 0.7,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        },
+        {
+          "bin": 7,
+          "lower": 0.7,
+          "upper": 0.8,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        },
+        {
+          "bin": 8,
+          "lower": 0.8,
+          "upper": 0.9,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        },
+        {
+          "bin": 9,
+          "lower": 0.9,
+          "upper": 1.0,
+          "planned": 0,
+          "recorded": 0,
+          "missing": 0,
+          "SAT": 0,
+          "UNSAT": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "ERROR": 0,
+          "validated_sat": 0,
+          "success_rate": null,
+          "timing_population": "nur erfolgreich geloeste und vorwaerts validierte Boards",
+          "timing_samples": 0,
+          "encoding_seconds": null,
+          "solver_setup_seconds": null,
+          "solver_seconds": null,
+          "validation_seconds": null,
+          "total_seconds": null,
+          "n_variables": null,
+          "n_clauses": null
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Zeitstatistik nur fuer validierte SAT-Ergebnisse; Timeouts nicht als schnelle Ergebnisse zaehlen.",
+    "TIMEOUT ist weder UNSAT noch ein bewiesener Garden-of-Eden-Zustand.",
+    "Alle Eingaben besitzen einen bekannten vorwaerts validierten Vorgaenger.",
+    "Dichtegruppen beziehen sich bei Teilresultaten nur auf vorhandene Ergebnisdateien.",
+    "Encoding-Klauselzahl ist die erzeugte CNF inklusive Variablen-Tautologien, vor Solver-Vorverarbeitung.",
+    "total_seconds ohne Prozessstart, Datei-I/O und Datenvorpruefung; observed_wall_seconds inkl. Kommunikation.",
+    "Worker: 10. Parallele Suchen teilen sich CPU und Speicher; Laufzeiten nicht mit seriellen Messungen vermischen."
+  ]
+}

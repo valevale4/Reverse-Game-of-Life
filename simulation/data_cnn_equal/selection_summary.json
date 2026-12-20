@@ -1,0 +1,670 @@
+{
+  "schema_version": 1,
+  "seed": 42,
+  "selected_train_count": 8099,
+  "minimum_available_train_count": 8099,
+  "selection": "proportional target-density strata; no replacement",
+  "target_density_bin_edges": [
+    0.0,
+    0.1,
+    0.2,
+    0.30000000000000004,
+    0.4,
+    0.5,
+    0.6000000000000001,
+    0.7000000000000001,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "datasets": [
+    {
+      "n": 5,
+      "condition": "fixed_live",
+      "source": "simulation/data_reverse_unique_N5/fixed_live",
+      "available_train_count": 8099,
+      "splits": {
+        "train": {
+          "before": {
+            "samples": 8099,
+            "unique_targets": 8099,
+            "target_density_counts": [
+              177,
+              1952,
+              4768,
+              1053,
+              149,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_target_density": 0.2266106926781084
+          },
+          "after": {
+            "samples": 8099,
+            "unique_targets": 8099,
+            "target_density_counts": [
+              177,
+              1952,
+              4768,
+              1053,
+              149,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_target_density": 0.2266106926781084
+          },
+          "source_sha256": "34ae436dbc9e87e103f0801e03d471adda15ebef7d8c14288b57346675589a8b"
+        },
+        "validation": {
+          "samples": 1014,
+          "unique_targets": 1014,
+          "target_density_counts": [
+            22,
+            244,
+            597,
+            132,
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean_target_density": 0.22627218934911242,
+          "source_sha256": "5d67bd33b0dafded4d7c5fc0c796db7042628d4281fcb55e254dee21bd7801ae"
+        },
+        "test": {
+          "samples": 1012,
+          "unique_targets": 1012,
+          "target_density_counts": [
+            22,
+            244,
+            596,
+            131,
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean_target_density": 0.22640316205533598,
+          "source_sha256": "bba70cd95c06661237523c026dfface4ec87b1e7067803c43cd24403a09ec22c"
+        }
+      }
+    },
+    {
+      "n": 5,
+      "condition": "torus",
+      "source": "simulation/data_reverse_unique_N5/torus",
+      "available_train_count": 16053,
+      "splits": {
+        "train": {
+          "before": {
+            "samples": 16053,
+            "unique_targets": 16053,
+            "target_density_counts": [
+              250,
+              2106,
+              4674,
+              3414,
+              4016,
+              1178,
+              394,
+              21,
+              0,
+              0
+            ],
+            "mean_target_density": 0.32681243381299446
+          },
+          "after": {
+            "samples": 8099,
+            "unique_targets": 8099,
+            "target_density_counts": [
+              126,
+              1063,
+              2358,
+              1722,
+              2026,
+              594,
+              199,
+              11,
+              0,
+              0
+            ],
+            "mean_target_density": 0.32662303988146685
+          },
+          "source_sha256": "ac7fa6d97d60ff62a81587b683bee69a69b8690eb006daadaf4844d75d145119"
+        },
+        "validation": {
+          "samples": 2008,
+          "unique_targets": 2008,
+          "target_density_counts": [
+            31,
+            264,
+            585,
+            427,
+            502,
+            147,
+            49,
+            3,
+            0,
+            0
+          ],
+          "mean_target_density": 0.32729083665338643,
+          "source_sha256": "79973b9681034ffef6d5dea4774ebde8b8e4d912b03c8838ef78615e2c0fbba6"
+        },
+        "test": {
+          "samples": 2004,
+          "unique_targets": 2004,
+          "target_density_counts": [
+            31,
+            263,
+            584,
+            426,
+            502,
+            147,
+            49,
+            2,
+            0,
+            0
+          ],
+          "mean_target_density": 0.32716566866267466,
+          "source_sha256": "02be23b0fce4f7078c9ee31dab9ee6e9d102f863809e78c71a528fd8f24ae248"
+        }
+      }
+    },
+    {
+      "n": 10,
+      "condition": "fixed_live",
+      "source": "simulation/data_reverse_unique_N10/fixed_live",
+      "available_train_count": 26955,
+      "splits": {
+        "train": {
+          "before": {
+            "samples": 26955,
+            "unique_targets": 26955,
+            "target_density_counts": [
+              5062,
+              6955,
+              11731,
+              3147,
+              60,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_target_density": 0.19330588017065478
+          },
+          "after": {
+            "samples": 8099,
+            "unique_targets": 8099,
+            "target_density_counts": [
+              1521,
+              2090,
+              3525,
+              945,
+              18,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_target_density": 0.19385726632917644
+          },
+          "source_sha256": "6b0281bf7487d32da6b902cd46d20a64d28884fa39c94a69275e736df0f4ad7b"
+        },
+        "validation": {
+          "samples": 3372,
+          "unique_targets": 3372,
+          "target_density_counts": [
+            634,
+            869,
+            1467,
+            394,
+            8,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean_target_density": 0.19315539739027285,
+          "source_sha256": "072cc4c7b023307b7dc20613431594c9b4cface2d35bde2d36d5633f86c2ddd5"
+        },
+        "test": {
+          "samples": 3367,
+          "unique_targets": 3367,
+          "target_density_counts": [
+            632,
+            869,
+            1466,
+            393,
+            7,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean_target_density": 0.19381348381348382,
+          "source_sha256": "2f294003a7d33194db3626f2730866ed735b66bdcecb01af23ba942340920c8a"
+        }
+      }
+    },
+    {
+      "n": 10,
+      "condition": "torus",
+      "source": "simulation/data_reverse_unique_N10/torus",
+      "available_train_count": 26684,
+      "splits": {
+        "train": {
+          "before": {
+            "samples": 26684,
+            "unique_targets": 26684,
+            "target_density_counts": [
+              6736,
+              5491,
+              5872,
+              6203,
+              2225,
+              156,
+              1,
+              0,
+              0,
+              0
+            ],
+            "mean_target_density": 0.2151581472043172
+          },
+          "after": {
+            "samples": 8099,
+            "unique_targets": 8099,
+            "target_density_counts": [
+              2045,
+              1667,
+              1782,
+              1883,
+              675,
+              47,
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_target_density": 0.2151833559698728
+          },
+          "source_sha256": "9b8ee6835017e5d1974df1988422b02af19cef3329b4dbec43ca309560f33e1c"
+        },
+        "validation": {
+          "samples": 3336,
+          "unique_targets": 3336,
+          "target_density_counts": [
+            843,
+            686,
+            734,
+            775,
+            278,
+            20,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean_target_density": 0.21532374100719426,
+          "source_sha256": "4d5cde79a31b980a6522f72a18347c6d7b3079365aaaa90d0c3fe3dce2bb2505"
+        },
+        "test": {
+          "samples": 3333,
+          "unique_targets": 3333,
+          "target_density_counts": [
+            841,
+            686,
+            734,
+            775,
+            278,
+            19,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean_target_density": 0.2156135613561356,
+          "source_sha256": "90a1bff6e1fdce8f7b4ad18e09fe573a89bd7b7f5bb2dc8d23caceb4b31c6110"
+        }
+      }
+    },
+    {
+      "n": 15,
+      "condition": "fixed_live",
+      "source": "simulation/data_reverse_unique_N15/fixed_live",
+      "available_train_count": 29687,
+      "splits": {
+        "train": {
+          "before": {
+            "samples": 29687,
+            "unique_targets": 29687,
+            "target_density_counts": [
+              7157,
+              8113,
+              10646,
+              3745,
+              26,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_target_density": 0.18342903552995513
+          },
+          "after": {
+            "samples": 8099,
+            "unique_targets": 8099,
+            "target_density_counts": [
+              1953,
+              2213,
+              2904,
+              1022,
+              7,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_target_density": 0.18320890096170994
+          },
+          "source_sha256": "847153d6c0551c6468af99423ea41525c70c7cb4392261ce28f21c681c2073bf"
+        },
+        "validation": {
+          "samples": 3712,
+          "unique_targets": 3712,
+          "target_density_counts": [
+            895,
+            1015,
+            1331,
+            468,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean_target_density": 0.18385536398467434,
+          "source_sha256": "511a23bb3b628e81c9dd27aba7f95fddc4fb31354a87d28d8d0a2ed0ad076c83"
+        },
+        "test": {
+          "samples": 3710,
+          "unique_targets": 3710,
+          "target_density_counts": [
+            895,
+            1014,
+            1330,
+            468,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean_target_density": 0.18419047619047618,
+          "source_sha256": "99ab39054332386f8b2a8ca5c6d23062302f563d072c745a93a58ae488e9a983"
+        }
+      }
+    },
+    {
+      "n": 15,
+      "condition": "torus",
+      "source": "simulation/data_reverse_unique_N15/torus",
+      "available_train_count": 30049,
+      "splits": {
+        "train": {
+          "before": {
+            "samples": 30049,
+            "unique_targets": 30049,
+            "target_density_counts": [
+              10200,
+              5409,
+              6082,
+              6986,
+              1367,
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_target_density": 0.19207605355696805
+          },
+          "after": {
+            "samples": 8099,
+            "unique_targets": 8099,
+            "target_density_counts": [
+              2749,
+              1458,
+              1639,
+              1883,
+              369,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_target_density": 0.1921598002496879
+          },
+          "source_sha256": "d286ac146b733880158cf57c9f4eca43665bcfffb8d017960fd07b5fdd12b735"
+        },
+        "validation": {
+          "samples": 3757,
+          "unique_targets": 3757,
+          "target_density_counts": [
+            1275,
+            677,
+            760,
+            873,
+            171,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean_target_density": 0.1924194836305563,
+          "source_sha256": "2b9a368c78ca006fdd8e4c2cc37f5364c568f81697565ff30b609a5b6178949d"
+        },
+        "test": {
+          "samples": 3756,
+          "unique_targets": 3756,
+          "target_density_counts": [
+            1275,
+            676,
+            760,
+            873,
+            171,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean_target_density": 0.1920021299254526,
+          "source_sha256": "89c5865264a58d49fc2987e7c381826265ba7b7abe79bedf737f3e29f19dc0ba"
+        }
+      }
+    },
+    {
+      "n": 20,
+      "condition": "fixed_live",
+      "source": "simulation/data_reverse_unique_N20/fixed_live",
+      "available_train_count": 31184,
+      "splits": {
+        "train": {
+          "before": {
+            "samples": 31184,
+            "unique_targets": 31184,
+            "target_density_counts": [
+              8045,
+              8763,
+              9291,
+              5075,
+              10,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_target_density": 0.1777923775012827
+          },
+          "after": {
+            "samples": 8099,
+            "unique_targets": 8099,
+            "target_density_counts": [
+              2089,
+              2276,
+              2413,
+              1318,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_target_density": 0.17769076429188788
+          },
+          "source_sha256": "f538171c8583a6c343e31395e8be219201fac68fd5170e968ffd4382aa2dc4fd"
+        },
+        "validation": {
+          "samples": 3898,
+          "unique_targets": 3898,
+          "target_density_counts": [
+            1006,
+            1095,
+            1162,
+            634,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean_target_density": 0.17848832734735762,
+          "source_sha256": "1690aed50400a8c5b2ff3a2a636363833093dc6e16c2612c5ee30b23cc0e581e"
+        },
+        "test": {
+          "samples": 3897,
+          "unique_targets": 3897,
+          "target_density_counts": [
+            1006,
+            1095,
+            1161,
+            634,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean_target_density": 0.17790479856299718,
+          "source_sha256": "063dd735d537911a6642bf01bf1aea6de9d1ed7d296c01739d9debdd3fb73377"
+        }
+      }
+    },
+    {
+      "n": 20,
+      "condition": "torus",
+      "source": "simulation/data_reverse_unique_N20/torus",
+      "available_train_count": 31541,
+      "splits": {
+        "train": {
+          "before": {
+            "samples": 31541,
+            "unique_targets": 31541,
+            "target_density_counts": [
+              11592,
+              5587,
+              5851,
+              7740,
+              771,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_target_density": 0.18304492565232555
+          },
+          "after": {
+            "samples": 8099,
+            "unique_targets": 8099,
+            "target_density_counts": [
+              2977,
+              1435,
+              1502,
+              1987,
+              198,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_target_density": 0.18299419681442153
+          },
+          "source_sha256": "971e7c9376c3daf51f9cf4757882dc2d236f178c936a438de8cc6a00b0899115"
+        },
+        "validation": {
+          "samples": 3944,
+          "unique_targets": 3944,
+          "target_density_counts": [
+            1449,
+            698,
+            732,
+            968,
+            97,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean_target_density": 0.18360991379310346,
+          "source_sha256": "c63ed3ccf117d72692d09eff2c6b26ea0034640c775e1c2c3ed38e7bfaf12615"
+        },
+        "test": {
+          "samples": 3941,
+          "unique_targets": 3941,
+          "target_density_counts": [
+            1449,
+            698,
+            731,
+            967,
+            96,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean_target_density": 0.1832466379091601,
+          "source_sha256": "ae91336c648fa48bc1922a661635d5fb71cdd7138ef0d9d504aa01c93942bee6"
+        }
+      }
+    }
+  ]
+}

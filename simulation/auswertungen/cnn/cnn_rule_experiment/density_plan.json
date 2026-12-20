@@ -1,0 +1,904 @@
+{
+  "schema": "cnn_rule_density_plan_v1",
+  "exploratory": true,
+  "selection_rule": {
+    "bins": "actual target density [b/10,(b+1)/10)",
+    "minimum_classified_unique_targets_per_bin_per_size": 50,
+    "minimum_reachable_fraction_per_bin_per_size": 0.2,
+    "same_range_across_sizes": true,
+    "contiguous_from_zero": true,
+    "unknown_blocks_selection": true
+  },
+  "maximum_target_density_exclusive": {
+    "torus": 0.4,
+    "fixed_live": 0.2
+  },
+  "matched_train_count": 2129,
+  "sources": [
+    {
+      "folder": "simulation/auswertungen/sat/results_sat_N5",
+      "files": 18000,
+      "result_set_sha256": "fd2d01b1a5c99122b6904776dca6f3da5f51549e80c4b789ed982b70180a1e67"
+    },
+    {
+      "folder": "simulation/auswertungen/sat/results_sat_N10",
+      "files": 18000,
+      "result_set_sha256": "505ea9646a0950054a205923e6df0e429a653a425837d237a84aef4275b126ee"
+    },
+    {
+      "folder": "simulation/auswertungen/sat/results_sat_N15",
+      "files": 18000,
+      "result_set_sha256": "accca16fcd3ecad4e53f4b80f986ee388ea795e2a3b408c345f9e5e56e0b5dbf"
+    },
+    {
+      "folder": "simulation/auswertungen/sat/results_sat_N20",
+      "files": 18000,
+      "result_set_sha256": "efb9cb1906a48d1f6f0d9076177d6f1ec7d08949280d5e5d94f29fd2a5be5a41"
+    }
+  ],
+  "groups": [
+    {
+      "n": 5,
+      "condition": "torus",
+      "bin": 0,
+      "classified_unique_targets": 225,
+      "unknown_unique_targets": 0,
+      "SAT": 225,
+      "UNSAT": 0,
+      "reachable_fraction": 1.0
+    },
+    {
+      "n": 5,
+      "condition": "torus",
+      "bin": 1,
+      "classified_unique_targets": 694,
+      "unknown_unique_targets": 0,
+      "SAT": 694,
+      "UNSAT": 0,
+      "reachable_fraction": 1.0
+    },
+    {
+      "n": 5,
+      "condition": "torus",
+      "bin": 2,
+      "classified_unique_targets": 1099,
+      "unknown_unique_targets": 0,
+      "SAT": 1041,
+      "UNSAT": 58,
+      "reachable_fraction": 0.9472247497725205
+    },
+    {
+      "n": 5,
+      "condition": "torus",
+      "bin": 3,
+      "classified_unique_targets": 731,
+      "unknown_unique_targets": 0,
+      "SAT": 485,
+      "UNSAT": 246,
+      "reachable_fraction": 0.6634746922024624
+    },
+    {
+      "n": 5,
+      "condition": "torus",
+      "bin": 4,
+      "classified_unique_targets": 1070,
+      "unknown_unique_targets": 0,
+      "SAT": 338,
+      "UNSAT": 732,
+      "reachable_fraction": 0.31588785046728973
+    },
+    {
+      "n": 5,
+      "condition": "torus",
+      "bin": 5,
+      "classified_unique_targets": 716,
+      "unknown_unique_targets": 0,
+      "SAT": 103,
+      "UNSAT": 613,
+      "reachable_fraction": 0.14385474860335196
+    },
+    {
+      "n": 5,
+      "condition": "torus",
+      "bin": 6,
+      "classified_unique_targets": 1078,
+      "unknown_unique_targets": 0,
+      "SAT": 76,
+      "UNSAT": 1002,
+      "reachable_fraction": 0.07050092764378478
+    },
+    {
+      "n": 5,
+      "condition": "torus",
+      "bin": 7,
+      "classified_unique_targets": 718,
+      "unknown_unique_targets": 0,
+      "SAT": 28,
+      "UNSAT": 690,
+      "reachable_fraction": 0.03899721448467967
+    },
+    {
+      "n": 5,
+      "condition": "torus",
+      "bin": 8,
+      "classified_unique_targets": 1067,
+      "unknown_unique_targets": 0,
+      "SAT": 21,
+      "UNSAT": 1046,
+      "reachable_fraction": 0.019681349578256794
+    },
+    {
+      "n": 5,
+      "condition": "torus",
+      "bin": 9,
+      "classified_unique_targets": 225,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 225,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 5,
+      "condition": "fixed_live",
+      "bin": 0,
+      "classified_unique_targets": 189,
+      "unknown_unique_targets": 0,
+      "SAT": 189,
+      "UNSAT": 0,
+      "reachable_fraction": 1.0
+    },
+    {
+      "n": 5,
+      "condition": "fixed_live",
+      "bin": 1,
+      "classified_unique_targets": 774,
+      "unknown_unique_targets": 0,
+      "SAT": 705,
+      "UNSAT": 69,
+      "reachable_fraction": 0.9108527131782945
+    },
+    {
+      "n": 5,
+      "condition": "fixed_live",
+      "bin": 2,
+      "classified_unique_targets": 1236,
+      "unknown_unique_targets": 0,
+      "SAT": 481,
+      "UNSAT": 755,
+      "reachable_fraction": 0.38915857605177995
+    },
+    {
+      "n": 5,
+      "condition": "fixed_live",
+      "bin": 3,
+      "classified_unique_targets": 829,
+      "unknown_unique_targets": 0,
+      "SAT": 52,
+      "UNSAT": 777,
+      "reachable_fraction": 0.06272617611580217
+    },
+    {
+      "n": 5,
+      "condition": "fixed_live",
+      "bin": 4,
+      "classified_unique_targets": 1243,
+      "unknown_unique_targets": 0,
+      "SAT": 6,
+      "UNSAT": 1237,
+      "reachable_fraction": 0.004827031375703942
+    },
+    {
+      "n": 5,
+      "condition": "fixed_live",
+      "bin": 5,
+      "classified_unique_targets": 790,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 790,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 5,
+      "condition": "fixed_live",
+      "bin": 6,
+      "classified_unique_targets": 1264,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 1264,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 5,
+      "condition": "fixed_live",
+      "bin": 7,
+      "classified_unique_targets": 512,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 512,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 5,
+      "condition": "fixed_live",
+      "bin": 8,
+      "classified_unique_targets": 22,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 22,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 5,
+      "condition": "fixed_live",
+      "bin": 9,
+      "classified_unique_targets": 0,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 0,
+      "reachable_fraction": 0
+    },
+    {
+      "n": 10,
+      "condition": "torus",
+      "bin": 0,
+      "classified_unique_targets": 449,
+      "unknown_unique_targets": 0,
+      "SAT": 449,
+      "UNSAT": 0,
+      "reachable_fraction": 1.0
+    },
+    {
+      "n": 10,
+      "condition": "torus",
+      "bin": 1,
+      "classified_unique_targets": 1010,
+      "unknown_unique_targets": 0,
+      "SAT": 1010,
+      "UNSAT": 0,
+      "reachable_fraction": 1.0
+    },
+    {
+      "n": 10,
+      "condition": "torus",
+      "bin": 2,
+      "classified_unique_targets": 1037,
+      "unknown_unique_targets": 0,
+      "SAT": 1033,
+      "UNSAT": 4,
+      "reachable_fraction": 0.996142719382835
+    },
+    {
+      "n": 10,
+      "condition": "torus",
+      "bin": 3,
+      "classified_unique_targets": 986,
+      "unknown_unique_targets": 0,
+      "SAT": 501,
+      "UNSAT": 485,
+      "reachable_fraction": 0.5081135902636917
+    },
+    {
+      "n": 10,
+      "condition": "torus",
+      "bin": 4,
+      "classified_unique_targets": 1001,
+      "unknown_unique_targets": 0,
+      "SAT": 39,
+      "UNSAT": 962,
+      "reachable_fraction": 0.03896103896103896
+    },
+    {
+      "n": 10,
+      "condition": "torus",
+      "bin": 5,
+      "classified_unique_targets": 990,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 990,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 10,
+      "condition": "torus",
+      "bin": 6,
+      "classified_unique_targets": 956,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 956,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 10,
+      "condition": "torus",
+      "bin": 7,
+      "classified_unique_targets": 1002,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 1002,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 10,
+      "condition": "torus",
+      "bin": 8,
+      "classified_unique_targets": 989,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 989,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 10,
+      "condition": "torus",
+      "bin": 9,
+      "classified_unique_targets": 580,
+      "unknown_unique_targets": 0,
+      "SAT": 9,
+      "UNSAT": 571,
+      "reachable_fraction": 0.015517241379310345
+    },
+    {
+      "n": 10,
+      "condition": "fixed_live",
+      "bin": 0,
+      "classified_unique_targets": 495,
+      "unknown_unique_targets": 0,
+      "SAT": 485,
+      "UNSAT": 10,
+      "reachable_fraction": 0.9797979797979798
+    },
+    {
+      "n": 10,
+      "condition": "fixed_live",
+      "bin": 1,
+      "classified_unique_targets": 1050,
+      "unknown_unique_targets": 0,
+      "SAT": 794,
+      "UNSAT": 256,
+      "reachable_fraction": 0.7561904761904762
+    },
+    {
+      "n": 10,
+      "condition": "fixed_live",
+      "bin": 2,
+      "classified_unique_targets": 1044,
+      "unknown_unique_targets": 0,
+      "SAT": 163,
+      "UNSAT": 881,
+      "reachable_fraction": 0.15613026819923373
+    },
+    {
+      "n": 10,
+      "condition": "fixed_live",
+      "bin": 3,
+      "classified_unique_targets": 1067,
+      "unknown_unique_targets": 0,
+      "SAT": 2,
+      "UNSAT": 1065,
+      "reachable_fraction": 0.0018744142455482662
+    },
+    {
+      "n": 10,
+      "condition": "fixed_live",
+      "bin": 4,
+      "classified_unique_targets": 1024,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 1024,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 10,
+      "condition": "fixed_live",
+      "bin": 5,
+      "classified_unique_targets": 1027,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 1027,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 10,
+      "condition": "fixed_live",
+      "bin": 6,
+      "classified_unique_targets": 1023,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 1023,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 10,
+      "condition": "fixed_live",
+      "bin": 7,
+      "classified_unique_targets": 1031,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 1031,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 10,
+      "condition": "fixed_live",
+      "bin": 8,
+      "classified_unique_targets": 1099,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 1099,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 10,
+      "condition": "fixed_live",
+      "bin": 9,
+      "classified_unique_targets": 140,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 140,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 15,
+      "condition": "torus",
+      "bin": 0,
+      "classified_unique_targets": 509,
+      "unknown_unique_targets": 0,
+      "SAT": 509,
+      "UNSAT": 0,
+      "reachable_fraction": 1.0
+    },
+    {
+      "n": 15,
+      "condition": "torus",
+      "bin": 1,
+      "classified_unique_targets": 968,
+      "unknown_unique_targets": 0,
+      "SAT": 968,
+      "UNSAT": 0,
+      "reachable_fraction": 1.0
+    },
+    {
+      "n": 15,
+      "condition": "torus",
+      "bin": 2,
+      "classified_unique_targets": 1019,
+      "unknown_unique_targets": 0,
+      "SAT": 1017,
+      "UNSAT": 2,
+      "reachable_fraction": 0.9980372914622179
+    },
+    {
+      "n": 15,
+      "condition": "torus",
+      "bin": 3,
+      "classified_unique_targets": 979,
+      "unknown_unique_targets": 0,
+      "SAT": 452,
+      "UNSAT": 527,
+      "reachable_fraction": 0.4616956077630235
+    },
+    {
+      "n": 15,
+      "condition": "torus",
+      "bin": 4,
+      "classified_unique_targets": 1038,
+      "unknown_unique_targets": 0,
+      "SAT": 4,
+      "UNSAT": 1034,
+      "reachable_fraction": 0.0038535645472061657
+    },
+    {
+      "n": 15,
+      "condition": "torus",
+      "bin": 5,
+      "classified_unique_targets": 964,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 964,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 15,
+      "condition": "torus",
+      "bin": 6,
+      "classified_unique_targets": 1000,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 1000,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 15,
+      "condition": "torus",
+      "bin": 7,
+      "classified_unique_targets": 978,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 978,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 15,
+      "condition": "torus",
+      "bin": 8,
+      "classified_unique_targets": 1048,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 1048,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 15,
+      "condition": "torus",
+      "bin": 9,
+      "classified_unique_targets": 497,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 497,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 15,
+      "condition": "fixed_live",
+      "bin": 0,
+      "classified_unique_targets": 552,
+      "unknown_unique_targets": 0,
+      "SAT": 525,
+      "UNSAT": 27,
+      "reachable_fraction": 0.9510869565217391
+    },
+    {
+      "n": 15,
+      "condition": "fixed_live",
+      "bin": 1,
+      "classified_unique_targets": 965,
+      "unknown_unique_targets": 0,
+      "SAT": 601,
+      "UNSAT": 364,
+      "reachable_fraction": 0.6227979274611399
+    },
+    {
+      "n": 15,
+      "condition": "fixed_live",
+      "bin": 2,
+      "classified_unique_targets": 1046,
+      "unknown_unique_targets": 0,
+      "SAT": 85,
+      "UNSAT": 961,
+      "reachable_fraction": 0.08126195028680688
+    },
+    {
+      "n": 15,
+      "condition": "fixed_live",
+      "bin": 3,
+      "classified_unique_targets": 989,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 989,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 15,
+      "condition": "fixed_live",
+      "bin": 4,
+      "classified_unique_targets": 1062,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 1062,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 15,
+      "condition": "fixed_live",
+      "bin": 5,
+      "classified_unique_targets": 993,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 993,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 15,
+      "condition": "fixed_live",
+      "bin": 6,
+      "classified_unique_targets": 1046,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 1046,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 15,
+      "condition": "fixed_live",
+      "bin": 7,
+      "classified_unique_targets": 1008,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 1008,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 15,
+      "condition": "fixed_live",
+      "bin": 8,
+      "classified_unique_targets": 1130,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 1130,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 15,
+      "condition": "fixed_live",
+      "bin": 9,
+      "classified_unique_targets": 209,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 209,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 20,
+      "condition": "torus",
+      "bin": 0,
+      "classified_unique_targets": 495,
+      "unknown_unique_targets": 0,
+      "SAT": 495,
+      "UNSAT": 0,
+      "reachable_fraction": 1.0
+    },
+    {
+      "n": 20,
+      "condition": "torus",
+      "bin": 1,
+      "classified_unique_targets": 992,
+      "unknown_unique_targets": 0,
+      "SAT": 992,
+      "UNSAT": 0,
+      "reachable_fraction": 1.0
+    },
+    {
+      "n": 20,
+      "condition": "torus",
+      "bin": 2,
+      "classified_unique_targets": 991,
+      "unknown_unique_targets": 0,
+      "SAT": 991,
+      "UNSAT": 0,
+      "reachable_fraction": 1.0
+    },
+    {
+      "n": 20,
+      "condition": "torus",
+      "bin": 3,
+      "classified_unique_targets": 1010,
+      "unknown_unique_targets": 0,
+      "SAT": 471,
+      "UNSAT": 539,
+      "reachable_fraction": 0.46633663366336636
+    },
+    {
+      "n": 20,
+      "condition": "torus",
+      "bin": 4,
+      "classified_unique_targets": 1011,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 1011,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 20,
+      "condition": "torus",
+      "bin": 5,
+      "classified_unique_targets": 990,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 990,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 20,
+      "condition": "torus",
+      "bin": 6,
+      "classified_unique_targets": 986,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 986,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 20,
+      "condition": "torus",
+      "bin": 7,
+      "classified_unique_targets": 990,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 990,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 20,
+      "condition": "torus",
+      "bin": 8,
+      "classified_unique_targets": 1037,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 1037,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 20,
+      "condition": "torus",
+      "bin": 9,
+      "classified_unique_targets": 498,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 498,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 20,
+      "condition": "fixed_live",
+      "bin": 0,
+      "classified_unique_targets": 531,
+      "unknown_unique_targets": 0,
+      "SAT": 470,
+      "UNSAT": 61,
+      "reachable_fraction": 0.8851224105461394
+    },
+    {
+      "n": 20,
+      "condition": "fixed_live",
+      "bin": 1,
+      "classified_unique_targets": 997,
+      "unknown_unique_targets": 0,
+      "SAT": 557,
+      "UNSAT": 440,
+      "reachable_fraction": 0.5586760280842528
+    },
+    {
+      "n": 20,
+      "condition": "fixed_live",
+      "bin": 2,
+      "classified_unique_targets": 1005,
+      "unknown_unique_targets": 0,
+      "SAT": 66,
+      "UNSAT": 939,
+      "reachable_fraction": 0.06567164179104477
+    },
+    {
+      "n": 20,
+      "condition": "fixed_live",
+      "bin": 3,
+      "classified_unique_targets": 1013,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 1013,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 20,
+      "condition": "fixed_live",
+      "bin": 4,
+      "classified_unique_targets": 1044,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 1044,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 20,
+      "condition": "fixed_live",
+      "bin": 5,
+      "classified_unique_targets": 1013,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 1013,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 20,
+      "condition": "fixed_live",
+      "bin": 6,
+      "classified_unique_targets": 998,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 998,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 20,
+      "condition": "fixed_live",
+      "bin": 7,
+      "classified_unique_targets": 1031,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 1031,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 20,
+      "condition": "fixed_live",
+      "bin": 8,
+      "classified_unique_targets": 1091,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 1091,
+      "reachable_fraction": 0.0
+    },
+    {
+      "n": 20,
+      "condition": "fixed_live",
+      "bin": 9,
+      "classified_unique_targets": 277,
+      "unknown_unique_targets": 0,
+      "SAT": 0,
+      "UNSAT": 277,
+      "reachable_fraction": 0.0
+    }
+  ],
+  "training_counts": [
+    {
+      "n": 5,
+      "condition": "torus",
+      "original_train_count": 8099,
+      "eligible_train_count": 5269,
+      "train_sha256": "96cc7f37aa08e01cb95e160b06592bc7c162629e5745f97fb1813a12b6e85b8b"
+    },
+    {
+      "n": 5,
+      "condition": "fixed_live",
+      "original_train_count": 8099,
+      "eligible_train_count": 2129,
+      "train_sha256": "791d0f25b677e3c71e3600b2d371feb9c4983bdfc41bd6264482c80cf6b3bfe1"
+    },
+    {
+      "n": 10,
+      "condition": "torus",
+      "original_train_count": 8099,
+      "eligible_train_count": 7377,
+      "train_sha256": "a4a782df22643765fe5eeb9b31905d1785c646b71cb7ec21035c2492c748621c"
+    },
+    {
+      "n": 10,
+      "condition": "fixed_live",
+      "original_train_count": 8099,
+      "eligible_train_count": 3611,
+      "train_sha256": "909128b34ca811c59f73c72f0c2f7c4bdf17cfdc584063a84653571d27ab66d1"
+    },
+    {
+      "n": 15,
+      "condition": "torus",
+      "original_train_count": 8099,
+      "eligible_train_count": 7729,
+      "train_sha256": "671a7190b3f5133b8e1f22f8da5f46a4aa83966ad8b49f3313ce06602af1e4dd"
+    },
+    {
+      "n": 15,
+      "condition": "fixed_live",
+      "original_train_count": 8099,
+      "eligible_train_count": 4166,
+      "train_sha256": "3edce51eb9126f391f6bb40241510a3bcc36f441c3f7e861ff19ac19815f74a0"
+    },
+    {
+      "n": 20,
+      "condition": "torus",
+      "original_train_count": 8099,
+      "eligible_train_count": 7901,
+      "train_sha256": "bed2b4f75d54d15ca0e074cbb73bf8d2996545dece49aa903703bc3799fa7dce"
+    },
+    {
+      "n": 20,
+      "condition": "fixed_live",
+      "original_train_count": 8099,
+      "eligible_train_count": 4365,
+      "train_sha256": "fb36c32acaf1ae536ff6861746588cd37a8a51b29ea0db498e6909d4fb60c2aa"
+    }
+  ],
+  "limitations": [
+    "20% und 50 Faelle sind explorative Projektentscheidungen, keine Naturkonstanten.",
+    "SAT-Verteilung zufaelliger Ziele unterscheidet sich von Forward-generierten CNN-Zielen.",
+    "Validations- und Testdaten beeinflussen diese Grenzwahl nicht."
+  ]
+}
